@@ -1,29 +1,27 @@
-// XO Calendar Component Styles
-// Based on Figma design: Fayette County Clerk Calendar
+// =============================================================================
+// Calendar
+// Demo:  calendar.html
+// JS:    calendar.js (also renders the day cells)
+// Note:  Based on the Figma design "Fayette County Clerk Calendar".
+//
+// Layout, spacing and alignment use Bootstrap utilities in the markup. This file
+// holds only what Bootstrap can't express: brand colours, type, sizes and states.
+// =============================================================================
 
 .ex-calendar-container {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
   gap: 16px;
-  margin: 0 auto;
   font-family: "Geist Mono", "Montagu Slab", sans-serif;
 }
 
 // Calendar Component
 .ex-calendar {
-  display: flex;
-  flex-direction: column;
   gap: 12px;
   padding: 30px;
-  background: #ffffff;
   box-shadow: 0px 16px 32px 0px rgba(0, 0, 0, 0.04);
   max-width: 507px;
-  width: 100%;
   box-sizing: border-box;
 
   @media (max-width: 768px) {
-    width: 100%;
     padding: 20px;
     height: auto;
     min-height: 450px;
@@ -37,13 +35,7 @@
 
 // Calendar Header
 .ex-calendar-header {
-  display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-  align-items: center;
-  align-self: stretch;
   gap: 73px;
-  width: 100%;
   height: fit-content;
   box-sizing: border-box;
 
@@ -58,34 +50,23 @@
 
 .ex-calendar-month-year {
   font-family: "Montagu Slab", serif;
-  font-weight: 400;
   font-size: 23px;
   line-height: 1.4em;
-  text-align: left;
   color: #0e1a32;
-  margin: 0;
   flex: 1;
 }
 
 .ex-calendar-navigation {
-  display: flex;
-  flex-direction: row;
-  gap: 8px;
   width: fit-content;
   height: fit-content;
   box-sizing: border-box;
 }
 
 .ex-calendar-nav-btn {
-  display: flex;
-  flex-direction: row;
-  justify-content: center;
-  align-items: center;
   gap: 10px;
   padding: 16px;
   background: #ffffff;
   border: none;
-  border-radius: 4px;
   cursor: pointer;
   transition: all 0.2s ease;
   width: 46px;
@@ -129,64 +110,40 @@
 
 // Calendar Grid
 .ex-calendar-grid {
-  display: flex;
-  flex-direction: column;
   box-sizing: border-box;
 }
 
 // Weekday Headers
 .ex-calendar-weekdays {
-  display: flex;
-  justify-content: space-around;
-  align-items: center;
   gap: -1px;
-  width: 100%;
   height: 64px;
   box-sizing: border-box;
 }
 
 .ex-calendar-weekday {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
   font-family: "Geist Mono", monospace;
-  font-weight: 500;
   font-size: 18px;
   line-height: 1.7em;
-  text-align: center;
   color: #0e1a32;
-  width: 100%;
   height: 64px;
   box-sizing: border-box;
 }
 
 // Calendar Days Container
 .ex-calendar-days {
-  display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
-  align-items: center;
-  width: 100%;
   height: fit-content;
   box-sizing: border-box;
 }
 
 // Individual Day Cells
 .ex-calendar-day {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
   background: #ffffff;
   border: 1px solid #d9d9d9;
   cursor: pointer;
   transition: all 0.3s ease;
   width: calc(1 / 7 * 100%);
-  height: 100%;
   aspect-ratio: 1/1;
   box-sizing: border-box;
-  position: relative;
 
   &:hover {
     background: #f8f9fa;
@@ -240,43 +197,29 @@
 
   &.ex-calendar-day-has-events {
     .ex-calendar-day-indicator {
-      position: absolute;
       bottom: 8px;
-      left: 50%;
-      transform: translateX(-50%);
       width: 4px;
       height: 4px;
       background: #1f4971;
-      border-radius: 50%;
     }
   }
 }
 
 .ex-calendar-day-number {
   font-family: "Geist Mono", monospace;
-  font-weight: 500;
   font-size: 16px;
   line-height: 1.5em;
-  text-align: center;
   color: #0e1a32;
   width: 24px;
   height: 24px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
 }
 
 // Event Display Component - Separate white section below calendar
 .ex-event-display {
   display: flex;
-  flex-direction: column;
-  align-self: stretch;
-  gap: 24px;
-  width: 100%;
   max-width: 507px;
   height: fit-content;
   box-sizing: border-box;
-  background: #ffffff;
   box-shadow: 0px 16px 32px 0px rgba(0, 0, 0, 0.04);
   min-height: 120px;
 }
@@ -284,17 +227,12 @@
 .ex-event-card {
   display: flex;
   gap: 32px;
-  width: 100%;
   box-sizing: border-box;
 }
 
 // Event Date Badge
 .ex-event-date-badge {
   display: flex;
-  flex-direction: row;
-  justify-content: center;
-  align-items: center;
-  align-self: stretch;
   padding: 2.5rem 2rem;
   background: #1f4971;
   width: 115px;
@@ -304,10 +242,6 @@
 
 .ex-event-date-content {
   display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  gap: 8px;
   width: fit-content;
   height: fit-content;
   box-sizing: border-box;
@@ -315,23 +249,13 @@
 
 .ex-event-month {
   font-family: "Geist Mono", monospace;
-  font-weight: 500;
-  font-size: 16px;
   line-height: 1.3em;
-  text-transform: uppercase;
-  text-align: center;
-  color: #ffffff;
-  margin: 0;
 }
 
 .ex-event-day {
   font-family: "Montagu Slab", serif;
-  font-weight: 500;
   font-size: 55px;
   line-height: 1.2em;
-  text-align: center;
-  color: #ffffff;
-  margin: 0;
 
   @media (max-width: 768px) {
     font-size: 33px;
@@ -341,10 +265,8 @@
 // Event Details
 .ex-event-details {
   display: flex;
-  flex-direction: column;
   gap: 0px;
   padding: 24px 32px 24px 0px;
-  width: 100%;
   height: fit-content;
   box-sizing: border-box;
 
@@ -360,13 +282,9 @@
 
 .ex-event-title {
   font-family: "Montagu Slab", serif;
-  font-weight: 400;
   font-size: 23px;
   line-height: 1.4em;
-  text-align: left;
   color: #0e1a32;
-  margin: 0;
-  width: 100%;
   height: fit-content;
   box-sizing: border-box;
 
@@ -378,10 +296,7 @@
 
 .ex-event-meta {
   display: flex;
-  flex-direction: column;
-  align-self: stretch;
   gap: 16px;
-  width: 100%;
   height: fit-content;
   box-sizing: border-box;
 
@@ -393,19 +308,12 @@
 .ex-event-time,
 .ex-event-location {
   display: flex;
-  flex-direction: row;
-  align-items: center;
-  align-self: stretch;
-  gap: 8px;
-  width: 100%;
   height: fit-content;
   box-sizing: border-box;
 }
 
 .ex-event-icon {
   display: flex;
-  align-items: center;
-  justify-content: center;
   width: 22px;
   height: 22px;
   color: #0e1a32;
@@ -429,12 +337,9 @@
 .ex-event-time-text,
 .ex-event-location-text {
   font-family: "Geist Mono", monospace;
-  font-weight: 500;
   font-size: 16px;
   line-height: 1.5em;
-  text-align: left;
   color: #0e1a32;
-  margin: 0;
 
   @media (max-width: 480px) {
     font-size: 14px;
@@ -598,6 +503,7 @@
       gap: 16px;
     }
   }
+
   .ex-event-date,
   .ex-event-time,
   .ex-event-location {
@@ -701,12 +607,14 @@
       --bs-gutter-y: 64px !important;
     }
   }
+
   .col-lg-7 {
     .meeting-title {
       @media (max-width: 480px) {
         margin-bottom: 32px;
       }
     }
+
     a.btn.btn-primary.mt-4 {
       @media (max-width: 480px) {
         margin-top: 64px !important;

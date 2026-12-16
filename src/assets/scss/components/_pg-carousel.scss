@@ -1,11 +1,19 @@
+// =============================================================================
+// Carousel v2 (PG marquee)
+// Demo:  carousel-v2.html
+// JS:    pg-carousel.js
+//
+// Layout, spacing and alignment use Bootstrap utilities in the markup. This file
+// holds only what Bootstrap can't express: brand colours, type, sizes and states.
+// =============================================================================
+
 @import "../utils/rem-convert";
 
 .pg-carousel {
-  position: relative;
-  overflow: hidden;
   @include media-breakpoint-down(md) {
     margin-bottom: rem-convert(24px);
   }
+
   .pg-slick {
     width: 100vw;
     overflow: hidden;
@@ -21,10 +29,12 @@
       @media (max-width: 1024px) {
         width: 90px;
       }
+
       @media (max-width: 768px) {
         width: 60px;
       }
     }
+
     &:before {
       left: 0;
       background: linear-gradient(
@@ -33,6 +43,7 @@
         rgba(255, 255, 255, 0) 100%
       );
     }
+
     &:after {
       right: 0;
       background: linear-gradient(
@@ -41,6 +52,7 @@
         rgba(255, 255, 255, 1) 100%
       );
     }
+
     .slick-list {
       margin: 0 -8px;
       .slick-slide {
@@ -75,20 +87,13 @@
       }
     }
   }
+
   > .overlay-mask {
-    position: absolute;
-    width: 100%;
-    height: 100%;
-    left: 0;
-    top: 0;
-    pointer-events: none;
     z-index: 10;
     > img {
       width: 100%;
       height: 100%;
-      @media screen and (min-width: 768px) {
-        object-fit: cover;
-      }
+
       @media screen and (max-width: 768px) {
         width: 120%;
         height: 292px;

@@ -1,4 +1,11 @@
-// Icon & Text- v1
+// =============================================================================
+// Icon and text v1
+// Demo:  icon-and-text-v1.html
+// JS:    icon-with-text.js
+//
+// Layout, spacing and alignment use Bootstrap utilities in the markup. This file
+// holds only what Bootstrap can't express: brand colours, type, sizes and states.
+// =============================================================================
 
 // Utility class for screen reader only content
 .sr-only {
@@ -14,12 +21,8 @@
 }
 
 .icon-text-section {
-  padding: 0;
-  width: 100%;
-
   .icon-text-container {
     max-width: 1200px;
-    margin: 0 auto;
 
     @include media-breakpoint-down(xl) {
       max-width: 960px; // Adjust container width for xl devices
@@ -56,11 +59,7 @@
   }
 
   .icon-text-header {
-    margin-bottom: 16px;
-
     .date-icon {
-      display: flex;
-      align-items: center;
       gap: 16px;
 
       @include media-breakpoint-down(md) {
@@ -70,10 +69,6 @@
       .calendar-icon {
         width: 30px;
         height: 30px;
-        position: relative;
-        display: flex;
-        align-items: center;
-        justify-content: center;
 
         @include media-breakpoint-down(md) {
           width: 24px; // Slightly reduce icon size on tablet
@@ -84,7 +79,6 @@
       .date {
         font-family: "Inter", sans-serif;
         font-size: 32px;
-        font-weight: 600;
         line-height: 130%;
         letter-spacing: 0.03em;
         color: #0079fe;
@@ -105,7 +99,6 @@
   }
 
   .icon-text-content {
-    background: #ffffff;
     border: 1px solid #90b0d7;
     border-radius: 12px;
     padding: 12px;
@@ -120,20 +113,13 @@
     }
 
     .content-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
       margin-bottom: 12px;
 
       @include media-breakpoint-down(sm) {
-        flex-direction: column; // Stack elements on mobile
-        align-items: flex-end;
         gap: 8px;
       }
 
       .event-info {
-        display: flex;
-        align-items: center;
         gap: 12px;
 
         @include media-breakpoint-down(md) {
@@ -153,10 +139,8 @@
         .event-title {
           font-family: "Inter", sans-serif;
           font-size: 16px;
-          font-weight: 700;
           line-height: 137.5%;
           color: #314459;
-          margin: 0;
 
           @include media-breakpoint-down(sm) {
             font-size: 14px; // Reduce font size on mobile
@@ -165,8 +149,6 @@
       }
 
       .view-more {
-        display: flex;
-        align-items: center;
         gap: 12px;
         cursor: pointer;
 
@@ -177,7 +159,6 @@
         span {
           font-family: "Inter", sans-serif;
           font-size: 16px;
-          font-weight: 600;
           line-height: 130%;
           color: #314459;
 
@@ -190,10 +171,6 @@
           width: 32px;
           height: 32px;
           background: #459dff;
-          border-radius: 50%;
-          display: flex;
-          align-items: center;
-          justify-content: center;
 
           img {
             width: 13.5px;
@@ -219,21 +196,15 @@
     }
 
     .content-details {
-      display: flex;
-      align-items: center;
       gap: 12px;
       margin-bottom: 12px;
 
       @include media-breakpoint-down(sm) {
-        flex-direction: column; // Stack on mobile
-        align-items: flex-start;
         gap: 8px;
       }
 
       .time-info,
       .event-type {
-        display: flex;
-        align-items: center;
         gap: 12px;
 
         @include media-breakpoint-down(md) {
@@ -274,6 +245,7 @@
         }
       }
     }
+
     .content-hidden {
       max-height: 0;
       overflow: hidden;
@@ -287,58 +259,44 @@
         opacity: 1;
       }
     }
+
     .content-description,
     .content-description p,
     .content-location,
     .content-location p {
       font-family: "Inter", sans-serif;
-      font-size: 16px;
-      font-weight: 500;
       line-height: 22px;
       color: $gray;
     }
+
     .content-description {
-      display: flex;
-      align-items: center;
       gap: 12px;
       margin-bottom: 12px;
       .info-icon {
         width: 24px;
         height: 24px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
       }
     }
+
     .content-location {
-      display: flex;
-      align-items: center;
       gap: 12px;
       margin-bottom: 12px;
       .location-icon {
         width: 24px;
         height: 24px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
       }
     }
+
     .content-map-link {
-      display: flex;
-      align-items: center;
       gap: 12px;
       margin-bottom: 12px;
       .map-icon {
         width: 24px;
         height: 24px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
       }
+
       .map-link {
         font-family: "Inter", sans-serif;
-        font-size: 16px;
-        font-weight: 500;
         line-height: 22px;
         color: $light-blue;
       }
@@ -353,6 +311,7 @@
       .arrow-circle {
         background: darken(#459dff, 10%);
       }
+
       span {
         color: #0079fe;
       }

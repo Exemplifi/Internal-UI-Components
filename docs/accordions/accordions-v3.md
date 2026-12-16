@@ -45,7 +45,7 @@ Root section:
 ```html
 <section class="internal-accordion v3" aria-label="Frequently asked questions">
   <div class="container">
-    <div class="accordion-wrapper is-group-open" data-internal-accordion-group>
+    <div class="accordion-wrapper is-group-open overflow-hidden rounded-4" data-internal-accordion-group>
       <!-- group header + group collapse + accordion-list -->
     </div>
   </div>
@@ -55,11 +55,11 @@ Root section:
 ### Group header
 
 ```html
-<div class="accordion-group-header">
+<div class="accordion-group-header d-flex justify-content-between align-items-center gap-3 gap-lg-4">
   <h2 class="accordion-group-title">FAQ’s</h2>
-  <button type="button" class="accordion-group-trigger" aria-expanded="true"
+  <button type="button" class="accordion-group-trigger d-inline-flex flex-shrink-0 justify-content-center align-items-center p-0 bg-transparent border-0" aria-expanded="true"
     aria-label="Collapse FAQ section">
-    <span class="accordion-toggle" aria-hidden="true">
+    <span class="accordion-toggle d-inline-flex flex-shrink-0 justify-content-center align-items-center" aria-hidden="true">
       <i data-lucide="chevron-down" class="accordion-icon accordion-icon--closed"></i>
       <i data-lucide="chevron-up" class="accordion-icon accordion-icon--open"></i>
     </span>
@@ -72,20 +72,20 @@ Start open: add `is-group-open` on `.accordion-wrapper`, `show` on `.accordion-g
 ### FAQ panel (one item)
 
 ```html
-<div class="accordion-panel">
+<div class="accordion-panel overflow-hidden bg-white rounded-4">
   <h3 class="accordion-heading">
-    <button type="button" class="accordion-trigger" aria-expanded="true">
-      <span class="accordion-header-copy">
+    <button type="button" class="accordion-trigger d-flex justify-content-between align-items-center gap-3 w-100 text-start border-0" aria-expanded="true">
+      <span class="accordion-header-copy d-flex align-items-center">
         <span class="title">Q: How does the program work?</span>
       </span>
-      <span class="accordion-toggle" aria-hidden="true">
+      <span class="accordion-toggle d-inline-flex flex-shrink-0 justify-content-center align-items-center" aria-hidden="true">
         <i data-lucide="chevron-down" class="accordion-icon accordion-icon--closed"></i>
         <i data-lucide="chevron-up" class="accordion-icon accordion-icon--open"></i>
       </span>
     </button>
   </h3>
   <div class="accordion-collapse collapse show" aria-hidden="false">
-    <div class="accordion-collapse-inner">
+    <div class="accordion-collapse-inner overflow-hidden">
       <div class="accordion-body">
         <div class="content-wrapper">
           <p>A: Answer text…</p>

@@ -39,28 +39,28 @@ Centered **section header**, **pill tab track**, and **panels**. Ported from ARR
 
 ```html
 <section class="internal-tabs v1 bg-white" aria-labelledby="tabs-heading">
-  <div class="container">
-    <div class="section-header-wrapper layout-center">
-      <div class="section-header-body">
+  <div class="container d-flex flex-column">
+    <div class="section-header-wrapper layout-center mx-auto text-center">
+      <div class="section-header-body d-flex flex-column gap-3">
         <h2 id="tabs-heading">Explore Our Services</h2>
         <p>Short intro for all tabs.</p>
       </div>
     </div>
 
-    <div class="tab-bar" data-tab-bar aria-label="Explore our services">
-      <div class="tab-list">
-        <div class="tab-list-items" role="tablist">
-          <button type="button" class="tab-btn is-active" role="tab"
+    <div class="tab-bar d-flex flex-column" data-tab-bar aria-label="Explore our services">
+      <div class="tab-list position-relative overflow-hidden mw-100 mx-auto">
+        <div class="tab-list-items d-flex align-items-center gap-1 overflow-x-auto mw-100" role="tablist">
+          <button type="button" class="tab-btn is-active d-inline-flex justify-content-center align-items-center fw-semibold lh-sm text-nowrap border-0" role="tab"
             aria-selected="true" data-tab-bar-tab>Overview</button>
-          <button type="button" class="tab-btn" role="tab"
+          <button type="button" class="tab-btn d-inline-flex justify-content-center align-items-center fw-semibold lh-sm text-nowrap border-0" role="tab"
             aria-selected="false" data-tab-bar-tab tabindex="-1">Programs</button>
         </div>
       </div>
       <div class="tab-panels">
-        <div class="tab-panel is-active" role="tabpanel" aria-label="Overview" data-tab-bar-panel>
+        <div class="tab-panel is-active flex-column align-items-center" role="tabpanel" aria-label="Overview" data-tab-bar-panel>
           <!-- panel content -->
         </div>
-        <div class="tab-panel" role="tabpanel" aria-label="Programs" data-tab-bar-panel hidden>
+        <div class="tab-panel flex-column align-items-center" role="tabpanel" aria-label="Programs" data-tab-bar-panel hidden>
           <!-- panel content -->
         </div>
       </div>

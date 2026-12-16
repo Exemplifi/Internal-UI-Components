@@ -1,21 +1,29 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Image and Text Components (v1, v2, v3)</title>
+  <title>Image and text v1, v2 and v3</title>
   <link rel="stylesheet" href="../assets/dist/style.min.css">
 </head>
 
 <body class="image-text-page">
-  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <!--
+    Component: Image and text (three layouts)
+    Styles:    src/assets/scss/components/_image-and-text.scss
+    Script:    none
+    Docs:      docs/components.md
+    Bootstrap: container, btn, flex, flex-lg-row-reverse, object-fit and spacing utilities
+    Usage:     Copy one <section>. The three versions are independent.
+  -->
+  <a class="skip-link start-0 top-0 text-decoration-none" href="#main-content">Skip to main content</a>
 
+  <!-- Page introduction (demo only) -->
   <header class="page-header" role="banner">
     <div class="container text-center">
-      <p class="page-header__eyebrow">Component Library</p>
-      <h1 class="page-header__title">Image &amp; Text Variations</h1>
-      <p class="page-header__desc">
+      <p class="page-header__eyebrow fw-semibold text-uppercase">Component Library</p>
+      <h1 class="mb-2 mx-0">Image &amp; Text Variations</h1>
+      <p class="page-header__desc mt-2 mb-0 mx-auto">
         Three responsive layouts showcasing how feature images and supporting copy can work together.
         Each section below is labeled for screen reader clarity and keeps critical actions reachable
         with both mouse and keyboard.
@@ -24,113 +32,123 @@
   </header>
 
   <main id="main-content" tabindex="-1">
-  <!-- Version 1 -->
-    <section class="image-text image-text--v1" role="region" aria-labelledby="image-text-v1-title">
-    <div class="container">
-        <header class="image-text__header">
-          <h2 id="image-text-v1-title" class="image-text__title text-center">Northern Water: Securing Colorado's Water
+    <!-- Version 1: centred heading, image left, bullets -->
+    <section class="image-text image-text--v1 d-flex justify-content-center bg-white" role="region" aria-labelledby="image-text-v1-title">
+      <div class="container">
+        <header class="image-text__header text-center">
+          <h2 class="image-text__title text-center fw-bold" id="image-text-v1-title">Northern Water: Securing Colorado's Water
             Future</h2>
         </header>
-        <div class="image-text__container">
-          <figure class="image-text__media">
+        <div class="image-text__container d-flex flex-column flex-lg-row align-items-start align-items-lg-center">
+          <!-- Image -->
+          <figure class="image-text__media position-relative d-flex flex-shrink-0 justify-content-center align-items-center overflow-hidden w-100 mb-0 rounded-4">
             <picture>
               <source media="(max-width: 768px)"
-                srcset="https://images.pexels.com/photos/2325447/pexels-photo-2325447.jpeg?auto=compress&cs=tinysrgb&w=800">
-              <img id="image-text-v1-photo" class="image-text__img"
-                src="https://images.pexels.com/photos/2325447/pexels-photo-2325447.jpeg?auto=compress&cs=tinysrgb&w=1200"
-                alt="Northern Water infrastructure and reservoirs" loading="lazy" />
+                  srcset="https://images.pexels.com/photos/2325447/pexels-photo-2325447.jpeg?auto=compress&cs=tinysrgb&w=800">
+              <img class="image-text__img position-relative z-2 d-block object-fit-cover" id="image-text-v1-photo"
+                  src="https://images.pexels.com/photos/2325447/pexels-photo-2325447.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                  alt="Northern Water infrastructure and reservoirs" loading="lazy">
             </picture>
             <figcaption class="visually-hidden">Aerial view of Northern Water infrastructure.</figcaption>
           </figure>
-          <div class="image-text__content">
-            <p class="image-text__desc">Serving 1 million residents. Sustaining 600,000 acres of farmland.
+
+          <!-- Copy -->
+          <div class="image-text__content d-flex flex-column gap-4">
+            <p class="image-text__desc mt-0 mx-0 fw-bold">Serving 1 million residents. Sustaining 600,000 acres of farmland.
               Delivering reliability through innovation since 1937.</p>
-          <div class="image-text__bullets">
-              <div class="image-text__bullets-title" id="our-work-title">Our Work:</div>
-              <ul class="image-text__bullets-list" aria-labelledby="our-work-title">
-              <li>Managing critical water infrastructure</li>
-              <li>Balancing growth with sustainability</li>
-              <li>Protecting watersheds for future generations</li>
-            </ul>
-          </div>
-            <button type="button" class="image-text__btn btn w-100 mt-4"
-              aria-label="Visit the Northern Water campus information page">
-              Visit Our Campus <span class="image-text__btn-icon" aria-hidden="true">→</span>
+            <div>
+              <div class="image-text__bullets-title mb-2 fw-bold" id="our-work-title">Our Work:</div>
+              <ul class="image-text__bullets-list m-0" aria-labelledby="our-work-title">
+                <li>Managing critical water infrastructure</li>
+                <li>Balancing growth with sustainability</li>
+                <li>Protecting watersheds for future generations</li>
+              </ul>
+            </div>
+            <button class="image-text__btn btn d-inline-flex align-items-center gap-2 w-100 mt-4 fw-semibold" type="button"
+                aria-label="Visit the Northern Water campus information page">
+              Visit Our Campus <span aria-hidden="true">→</span>
             </button>
           </div>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Version 2 -->
-    <section class="image-text image-text--v2" role="region" aria-labelledby="image-text-v2-title">
-    <div class="container">
-        <div class="image-text__container image-text__container--reverse">
-          <figure class="image-text__media">
+    <!-- Version 2: image right on desktop -->
+    <section class="image-text image-text--v2 d-flex justify-content-center bg-white" role="region" aria-labelledby="image-text-v2-title">
+      <div class="container">
+        <div class="image-text__container d-flex flex-column flex-lg-row-reverse align-items-start align-items-lg-center">
+          <!-- Image -->
+          <figure class="image-text__media position-relative d-flex flex-shrink-0 justify-content-center align-items-center overflow-hidden w-100 rounded-4">
             <picture>
               <source media="(max-width: 768px)"
-                srcset="https://images.pexels.com/photos/5668850/pexels-photo-5668850.jpeg?auto=compress&cs=tinysrgb&w=800">
-              <img id="image-text-v2-photo" class="image-text__img"
-                src="https://images.pexels.com/photos/5668850/pexels-photo-5668850.jpeg?auto=compress&cs=tinysrgb&w=1200"
-                alt="Portrait of Bradley D. Wind" loading="lazy" />
+                  srcset="https://images.pexels.com/photos/5668850/pexels-photo-5668850.jpeg?auto=compress&cs=tinysrgb&w=800">
+              <img class="image-text__img position-relative z-2 d-block object-fit-cover" id="image-text-v2-photo"
+                  src="https://images.pexels.com/photos/5668850/pexels-photo-5668850.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                  alt="Portrait of Bradley D. Wind" loading="lazy">
             </picture>
             <figcaption class="visually-hidden">Portrait of Bradley D. Wind.</figcaption>
           </figure>
-          <div class="image-text__content">
-            <h2 id="image-text-v2-title" class="image-text__title">Bradley D. Wind, General Manager</h2>
-            <p class="image-text__desc">Bradley Wind was promoted to general manager in 2018, the sixth general manager
+
+          <!-- Copy -->
+          <div class="image-text__content d-flex flex-column gap-4">
+            <h2 class="image-text__title mb-3 mb-lg-4 fw-bold" id="image-text-v2-title">Bradley D. Wind, General Manager</h2>
+            <p class="image-text__desc mt-0 mx-0 fw-bold">Bradley Wind was promoted to general manager in 2018, the sixth general manager
               in the history of Northern Water. He has worked at Northern Water since 1994 serving as an engineer and
               deputy manager of operations. Wind has several degrees from Colorado State University - a bachelor's in
               civil engineering and agricultural engineering, and a master's in business administration. He also has a
               master's in agricultural engineering from the University of California at Davis.</p>
-            <button type="button" class="image-text__btn image-text__btn--email btn rounded-pill mt-4"
-              aria-label="Email Bradley D. Wind">
-              Email Brad <span class="image-text__btn-icon" aria-hidden="true">✉️</span>
+            <button class="image-text__btn image-text__btn--email btn d-inline-flex align-items-center gap-2 mt-4 fw-semibold rounded-pill"
+                type="button" aria-label="Email Bradley D. Wind">
+              Email Brad <span aria-hidden="true">✉️</span>
             </button>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Version 3 -->
-    <section class="image-text image-text--v3" role="region" aria-labelledby="image-text-v3-title">
-    <div class="container">
-        <div class="image-text__container">
-          <figure class="image-text__media">
+    <!-- Version 3: image left with a subsection -->
+    <section class="image-text image-text--v3 d-flex justify-content-center bg-white" role="region" aria-labelledby="image-text-v3-title">
+      <div class="container">
+        <div class="image-text__container d-flex flex-column flex-lg-row align-items-start align-items-lg-center">
+          <!-- Image -->
+          <figure class="image-text__media position-relative d-flex flex-shrink-0 justify-content-center align-items-center overflow-hidden w-100 rounded-4">
             <picture>
               <source media="(max-width: 768px)"
-                srcset="https://images.pexels.com/photos/386144/pexels-photo-386144.jpeg?auto=compress&cs=tinysrgb&w=800">
-              <img id="image-text-v3-photo" class="image-text__img"
-                src="https://images.pexels.com/photos/386144/pexels-photo-386144.jpeg?auto=compress&cs=tinysrgb&w=1200"
-                alt="Portrait of Jeff Drager" loading="lazy" />
+                  srcset="https://images.pexels.com/photos/386144/pexels-photo-386144.jpeg?auto=compress&cs=tinysrgb&w=800">
+              <img class="image-text__img position-relative z-2 d-block object-fit-cover" id="image-text-v3-photo"
+                  src="https://images.pexels.com/photos/386144/pexels-photo-386144.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                  alt="Portrait of Jeff Drager" loading="lazy">
             </picture>
             <figcaption class="visually-hidden">Portrait of Jeff Drager.</figcaption>
           </figure>
-          <div class="image-text__content">
-            <h2 id="image-text-v3-title" class="image-text__title">Jeff Drager, Director of Engineering</h2>
-          <p class="image-text__desc">Jeff Drager has a bachelor's degree in civil engineering from Colorado State
-            University and a master's in water resources engineering from Stanford University. He is a registered
-            professional engineer in Colorado and California. Drager has worked at Northern Water since 1995 where he
+
+          <!-- Copy -->
+          <div class="image-text__content d-flex flex-column gap-4">
+            <h2 class="image-text__title mb-3 mb-lg-4 fw-bold" id="image-text-v3-title">Jeff Drager, Director of Engineering</h2>
+            <p class="image-text__desc mt-0 mx-0 fw-bold">Jeff Drager has a bachelor's degree in civil engineering from Colorado State
+              University and a master's in water resources engineering from Stanford University. He is a registered
+              professional engineer in Colorado and California. Drager has worked at Northern Water since 1995 where he
               has also served as project manager for the Windy Gap Firming Project, which involved an 18-year
-            NEPA/permitting process. He has also served as project manager for other water supply projects in Colorado
-            and California as both a consultant and owner's representative.</p>
-            <div class="image-text__subsection" aria-labelledby="engineering-division-title">
-              <h3 id="engineering-division-title" class="image-text__subtitle">About the Engineering Division</h3>
-            <p class="image-text__subdesc">The Engineering Division helps ensure efficient and timely water deliveries
-              while also planning for future water supplies and other organizational goals. Responsibilities include:
-              water supply planning and forecasting to maximize operations; designing improvements to existing water
-              supply and delivery systems; planning new water supply projects; protecting water supplies through water
-              rights and permitting issues; and managing property and real estate.</p>
-          </div>
-            <button type="button" class="image-text__btn image-text__btn--showmore btn btn-outline-primary mt-4"
-              aria-label="Show more details about the Engineering Division" aria-expanded="false">
-              Show More <span class="image-text__btn-icon" aria-hidden="true">→</span>
+              NEPA/permitting process. He has also served as project manager for other water supply projects in Colorado
+              and California as both a consultant and owner's representative.</p>
+            <div class="mt-3" aria-labelledby="engineering-division-title">
+              <h3 class="image-text__subtitle mb-2 mx-0 fw-semibold" id="engineering-division-title">About the Engineering Division</h3>
+              <p class="image-text__subdesc mt-0 mx-0">The Engineering Division helps ensure efficient and timely water deliveries
+                while also planning for future water supplies and other organizational goals. Responsibilities include:
+                water supply planning and forecasting to maximize operations; designing improvements to existing water
+                supply and delivery systems; planning new water supply projects; protecting water supplies through water
+                rights and permitting issues; and managing property and real estate.</p>
+            </div>
+            <button class="image-text__btn image-text__btn--showmore btn btn-outline-primary d-inline-flex align-items-center gap-2 mt-4 fw-medium"
+                type="button" aria-label="Show more details about the Engineering Division" aria-expanded="false">
+              Show More <span aria-hidden="true">→</span>
             </button>
           </div>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
   </main>
+
   <script src="../assets/dist/main.min.js"></script>
 </body>
 

@@ -1,42 +1,49 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact Form</title>
+  <title>Search v1 — Suggestions</title>
   <link rel="stylesheet" href="../assets/dist/style.min.css">
 </head>
 
 <body>
-  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <!--
+    Component: Search with suggestions
+    Styles:    src/assets/scss/components/_search.scss
+    Script:    src/assets/js/search.js
+    Docs:      docs/components.md
+    Bootstrap: grid, flex, position and visually-hidden utilities
+    Usage:     Copy the <section>. Results and popular searches are rendered into
+               #search-dropdown.
+  -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
   <main id="main-content" role="main" tabindex="-1">
+    <section aria-labelledby="search-title">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 col-lg-8">
+            <h2 class="h4" id="search-title">Looking for something specific?</h2>
 
-  <!-- Text Only V1 Section -->
-  <section  aria-labelledby="search-title">
-     <div class="container">
-<div class="row search-hero-row">
-<div class="col-12 col-lg-8 search-hero">
-<h2 id="search-title" class="search-title h4">Looking for something specific?</h2>
-<form class="search-wrap" role="search" aria-label="Service search">
-<label for="search-input" class="visually-hidden">Search for a county service</label>
-<input type="search" id="search-input" name="s" class="search-input"
-    placeholder="Which service would you like to explore?" autocomplete="off"
-    role="combobox" aria-autocomplete="list" aria-controls="search-dropdown"
-    aria-expanded="false" aria-haspopup="listbox" />
-<button type="submit" aria-label="Submit search">
-    <i data-lucide="search" aria-hidden="true"></i>
-</button>
-<div id="search-dropdown" class="search-dropdown" role="listbox" aria-label="Search results"></div>
-</form>
-</div>
-</div>
+            <!-- Search form -->
+            <form class="search-wrap position-relative d-flex justify-content-between align-items-start" role="search" aria-label="Service search">
+              <label class="visually-hidden pe-none fw-medium" for="search-input">Search for a county service</label>
+              <input class="search-input bg-transparent border-0" type="search" id="search-input" name="s"
+                  placeholder="Which service would you like to explore?" autocomplete="off" role="combobox"
+                  aria-autocomplete="list" aria-controls="search-dropdown" aria-expanded="false" aria-haspopup="listbox">
+              <button type="submit" aria-label="Submit search">
+                <i data-lucide="search" aria-hidden="true"></i>
+              </button>
 
-
-     </div>
-</section>
-<!-- Text Only V1 Section End -->
+              <!-- Suggestions and results, rendered by search.js -->
+              <div class="search-dropdown position-absolute w-100 bg-transparent" id="search-dropdown" role="listbox" aria-label="Search results"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
+
   <script src="../assets/dist/main.min.js"></script>
 </body>
 

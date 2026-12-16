@@ -1,4 +1,10 @@
-// Type: SCSS Component
+// =============================================================================
+// Typography
+// Demo:  all demo pages
+// JS:    none
+// Note:  Global element styles; loaded after Bootstrap on purpose.
+// =============================================================================
+
 body {
   margin: 0;
   font-family: var(--body-font-family);
@@ -29,6 +35,7 @@ h3,
   letter-spacing: -0.03em;
   text-transform: uppercase;
 }
+
 .display-2 {
   font-size: 4.5rem;
   line-height: 1.05em;
@@ -62,13 +69,16 @@ h6,
     margin-bottom: rem.convert(16px);
     margin-top: rem.convert(16px);
   }
+
   &:first-child {
     margin-top: 0;
   }
+
   &:not(:first-child):not(:last-child) {
     margin-top: rem.convert(24px);
   }
 }
+
 h1,
 .h1 {
   font-size: 4rem;
@@ -79,6 +89,7 @@ h1,
     font-size: 3.5rem;
   }
 }
+
 h2,
 .h2 {
   font-size: 3.5rem;
@@ -88,6 +99,7 @@ h2,
     font-size: 3rem;
   }
 }
+
 h3,
 .h3 {
   font-size: 2rem;
@@ -97,6 +109,7 @@ h3,
     font-size: 1.5rem;
   }
 }
+
 h4,
 .h4 {
   font-size: 1.5rem;
@@ -113,12 +126,14 @@ h4,
   line-height: 1.5em;
   font-weight: $medium;
 }
+
 .body-1 {
   font-size: 1.25rem;
   @include media-breakpoint-down(lg) {
     font-size: 1.125rem;
   }
 }
+
 .body-3 {
   font-size: 0.875rem;
 }
@@ -130,6 +145,7 @@ h4,
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
+
 .sub-text-large {
   @include media-breakpoint-up(xl) {
     padding-left: 48px;
@@ -137,6 +153,7 @@ h4,
       padding-right: 48px;
     }
   }
+
   p {
     color: var(--dark-grey);
     line-height: 1.5em;

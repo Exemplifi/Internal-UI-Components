@@ -1,155 +1,168 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Carousel Component Variants</title>
+  <title>Carousel v1 — Project cards</title>
   <link rel="stylesheet" href="../assets/dist/style.min.css">
 </head>
 
 <body>
-  <!-- Carousel Variant 1 (Figma) -->
+  <!--
+    Component: Carousel v1 (project cards)
+    Styles:    src/assets/scss/components/_carousels.scss (.carousel--v1)
+    Script:    src/assets/js/swiper-init.js (Swiper)
+    Docs:      docs/carousels/README.md
+    Bootstrap: container, card, card-body, flex and spacing utilities
+    Usage:     Copy the <section>. Repeat one .swiper-slide per card.
+  -->
   <section class="carousel carousel--v1 py-5" aria-labelledby="carousel-v1-title">
     <div class="container">
-      <div class="carousel-v1__header mb-4">
-        <h2 class="carousel-v1__title" id="carousel-v1-title">Key Projects Making a Difference</h2>
-        <p class="carousel-v1__desc">Northern Water is leading the way with cutting-edge projects that ensure a
+      <!-- Section heading -->
+      <div class="mb-4">
+        <h2 class="carousel-v1__title mb-2 fw-bold" id="carousel-v1-title">Key Projects Making a Difference</h2>
+        <p class="carousel-v1__desc mb-0 fs-6">Northern Water is leading the way with cutting-edge projects that ensure a
           sustainable, reliable water supply for Colorado's future.</p>
       </div>
+
+      <!-- Swiper carousel -->
       <div class="swiper carousel-v1" aria-roledescription="carousel" aria-label="Key projects carousel">
         <div class="swiper-wrapper">
+          <!-- Slide 1 -->
           <div class="swiper-slide">
-            <div class="carousel-v1__card">
-              <div class="carousel-v1__img-bg">
-                <img src="../assets/images/development-card-img-1.png" class="carousel-v1__img"
-                  alt="Colorado-Big Thompson Project infrastructure">
+            <div class="card carousel-v1__card overflow-hidden h-100 text-reset">
+              <div class="carousel-v1__img-bg overflow-hidden">
+                <img class="card-img-top carousel-v1__img object-fit-cover" src="../assets/images/development-card-img-1.png"
+                    alt="Colorado-Big Thompson Project infrastructure">
               </div>
-              <div class="carousel-v1__body">
-                <h3 class="carousel-v1__card-title">Colorado-Big Thompson Project</h3>
-                <p class="carousel-v1__card-desc">One of the largest water delivery systems in Colorado, supporting
+              <div class="card-body carousel-v1__body d-flex flex-column gap-3 p-4">
+                <h3 class="card-title carousel-v1__card-title mb-0 fw-semibold">Colorado-Big Thompson Project</h3>
+                <p class="card-text carousel-v1__card-desc mb-0 fs-6">One of the largest water delivery systems in Colorado, supporting
                   agriculture, municipalities, and wildlife.</p>
-                <ul class="carousel-v1__stats">
+                <ul class="carousel-v1__stats mt-0 mb-2 mx-0 ps-3">
                   <li>200,000 acre-feet of water delivered annually</li>
                   <li>Serves 1 million people</li>
                   <li>Waters 615,000 acres of farmland</li>
                 </ul>
-                <button type="button" class="carousel-v1__btn">
+                <button class="carousel-v1__btn d-flex align-items-center gap-2 mt-2 p-0 text-start fw-bold bg-transparent border-0" type="button">
                   Load More
-                  <span class="carousel-v1__btn-icon">
+                  <span class="d-flex align-items-center">
                     <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <circle cx="7" cy="7" r="7" fill="#459DFF" />
-                      <path d="M6 4L9 7L6 10" stroke="#fff" stroke-width="1.5" stroke-linecap="round"
-                        stroke-linejoin="round" />
+                      <path d="M6 4L9 7L6 10" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                     </svg>
                   </span>
                 </button>
               </div>
             </div>
           </div>
+
+          <!-- Slide 2 -->
           <div class="swiper-slide">
-            <div class="carousel-v1__card">
-              <div class="carousel-v1__img-bg">
-                <img src="../assets/images/maintance-card-img-1.png" class="carousel-v1__img"
-                  alt="Windy Gap Project infrastructure">
+            <div class="card carousel-v1__card overflow-hidden h-100 text-reset">
+              <div class="carousel-v1__img-bg overflow-hidden">
+                <img class="card-img-top carousel-v1__img object-fit-cover" src="../assets/images/maintance-card-img-1.png"
+                    alt="Windy Gap Project infrastructure">
               </div>
-              <div class="carousel-v1__body">
-                <h3 class="carousel-v1__card-title">Windy Gap Project</h3>
-                <p class="carousel-v1__card-desc">Transferring water from the Colorado River to support Front Range
+              <div class="card-body carousel-v1__body d-flex flex-column gap-3 p-4">
+                <h3 class="card-title carousel-v1__card-title mb-0 fw-semibold">Windy Gap Project</h3>
+                <p class="card-text carousel-v1__card-desc mb-0 fs-6">Transferring water from the Colorado River to support Front Range
                   communities.</p>
-                <ul class="carousel-v1__stats">
+                <ul class="carousel-v1__stats mt-0 mb-2 mx-0 ps-3">
                   <li>Diverts 1.7 million acre-feet of water annually</li>
                   <li>Provides water to over 200,000 residents</li>
                   <li>Facilitates water delivery to several major cities</li>
                 </ul>
-                <button type="button" class="carousel-v1__btn">
+                <button class="carousel-v1__btn d-flex align-items-center gap-2 mt-2 p-0 text-start fw-bold bg-transparent border-0" type="button">
                   Load More
-                  <span class="carousel-v1__btn-icon">
+                  <span class="d-flex align-items-center">
                     <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <circle cx="7" cy="7" r="7" fill="#459DFF" />
-                      <path d="M6 4L9 7L6 10" stroke="#fff" stroke-width="1.5" stroke-linecap="round"
-                        stroke-linejoin="round" />
+                      <path d="M6 4L9 7L6 10" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                     </svg>
                   </span>
                 </button>
               </div>
             </div>
           </div>
+
+          <!-- Slide 3 -->
           <div class="swiper-slide">
-            <div class="carousel-v1__card">
-              <div class="carousel-v1__img-bg">
-                <img src="../assets/images/g-solution-card-img-1.png" class="carousel-v1__img"
-                  alt="Northern Integrated Supply Project reservoirs">
+            <div class="card carousel-v1__card overflow-hidden h-100 text-reset">
+              <div class="carousel-v1__img-bg overflow-hidden">
+                <img class="card-img-top carousel-v1__img object-fit-cover" src="../assets/images/g-solution-card-img-1.png"
+                    alt="Northern Integrated Supply Project reservoirs">
               </div>
-              <div class="carousel-v1__body">
-                <h3 class="carousel-v1__card-title">Northern Integrated Supply Project</h3>
-                <p class="carousel-v1__card-desc">Enhancing water availability with two new reservoirs for growing
+              <div class="card-body carousel-v1__body d-flex flex-column gap-3 p-4">
+                <h3 class="card-title carousel-v1__card-title mb-0 fw-semibold">Northern Integrated Supply Project</h3>
+                <p class="card-text carousel-v1__card-desc mb-0 fs-6">Enhancing water availability with two new reservoirs for growing
                   communities.</p>
-                <ul class="carousel-v1__stats">
+                <ul class="carousel-v1__stats mt-0 mb-2 mx-0 ps-3">
                   <li>40,000 acre-feet of water annually</li>
                   <li>Serves 15 communities</li>
                   <li>New 170,000-acre-foot reservoir</li>
                 </ul>
-                <button type="button" class="carousel-v1__btn">
+                <button class="carousel-v1__btn d-flex align-items-center gap-2 mt-2 p-0 text-start fw-bold bg-transparent border-0" type="button">
                   Load More
-                  <span class="carousel-v1__btn-icon">
+                  <span class="d-flex align-items-center">
                     <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <circle cx="7" cy="7" r="7" fill="#459DFF" />
-                      <path d="M6 4L9 7L6 10" stroke="#fff" stroke-width="1.5" stroke-linecap="round"
-                        stroke-linejoin="round" />
+                      <path d="M6 4L9 7L6 10" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                     </svg>
                   </span>
                 </button>
               </div>
             </div>
           </div>
+
+          <!-- Slide 4 -->
           <div class="swiper-slide">
-            <div class="carousel-v1__card">
-              <div class="carousel-v1__img-bg">
-                <img src="../assets/images/northern-water-colorful-logo.svg" class="carousel-v1__img"
-                  alt="Chimney Hollow Reservoir Project branding">
+            <div class="card carousel-v1__card overflow-hidden h-100 text-reset">
+              <div class="carousel-v1__img-bg overflow-hidden">
+                <img class="card-img-top carousel-v1__img object-fit-cover"
+                    src="../assets/images/northern-water-colorful-logo.svg" alt="Chimney Hollow Reservoir Project branding">
               </div>
-              <div class="carousel-v1__body">
-                <h3 class="carousel-v1__card-title">Chimney Hollow Reservoir Project</h3>
-                <p class="carousel-v1__card-desc">Boosting water storage capacity for long-term sustainability.</p>
-                <ul class="carousel-v1__stats">
+              <div class="card-body carousel-v1__body d-flex flex-column gap-3 p-4">
+                <h3 class="card-title carousel-v1__card-title mb-0 fw-semibold">Chimney Hollow Reservoir Project</h3>
+                <p class="card-text carousel-v1__card-desc mb-0 fs-6">Boosting water storage capacity for long-term sustainability.</p>
+                <ul class="carousel-v1__stats mt-0 mb-2 mx-0 ps-3">
                   <li>90,000 acre-feet storage capacity</li>
                   <li>30,000 acre-feet firm yield annually</li>
                 </ul>
-                <button class="carousel-v1__btn">
+                <button class="carousel-v1__btn d-flex align-items-center gap-2 mt-2 p-0 text-start fw-bold bg-transparent border-0">
                   Load More
-                  <span class="carousel-v1__btn-icon">
+                  <span class="d-flex align-items-center">
                     <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <circle cx="7" cy="7" r="7" fill="#459DFF" />
-                      <path d="M6 4L9 7L6 10" stroke="#fff" stroke-width="1.5" stroke-linecap="round"
-                        stroke-linejoin="round" />
+                      <path d="M6 4L9 7L6 10" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                     </svg>
                   </span>
                 </button>
               </div>
             </div>
           </div>
+
+          <!-- Slide 5 -->
           <div class="swiper-slide">
-            <div class="carousel-v1__card">
-              <div class="carousel-v1__img-bg">
-                <img src="../assets/images/northern-water-logo.svg" class="carousel-v1__img"
-                  alt="Water Conservation Initiative graphic">
+            <div class="card carousel-v1__card overflow-hidden h-100 text-reset">
+              <div class="carousel-v1__img-bg overflow-hidden">
+                <img class="card-img-top carousel-v1__img object-fit-cover" src="../assets/images/northern-water-logo.svg"
+                    alt="Water Conservation Initiative graphic">
               </div>
-              <div class="carousel-v1__body">
-                <h3 class="carousel-v1__card-title">Water Conservation Initiative</h3>
-                <p class="carousel-v1__card-desc">Innovative approaches to water conservation and management.</p>
-                <ul class="carousel-v1__stats">
+              <div class="card-body carousel-v1__body d-flex flex-column gap-3 p-4">
+                <h3 class="card-title carousel-v1__card-title mb-0 fw-semibold">Water Conservation Initiative</h3>
+                <p class="card-text carousel-v1__card-desc mb-0 fs-6">Innovative approaches to water conservation and management.</p>
+                <ul class="carousel-v1__stats mt-0 mb-2 mx-0 ps-3">
                   <li>25% reduction in water usage</li>
                   <li>50+ participating communities</li>
                   <li>Advanced monitoring systems</li>
                 </ul>
-                <button type="button" class="carousel-v1__btn">
+                <button class="carousel-v1__btn d-flex align-items-center gap-2 mt-2 p-0 text-start fw-bold bg-transparent border-0" type="button">
                   Load More
-                  <span class="carousel-v1__btn-icon">
+                  <span class="d-flex align-items-center">
                     <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <circle cx="7" cy="7" r="7" fill="#459DFF" />
-                      <path d="M6 4L9 7L6 10" stroke="#fff" stroke-width="1.5" stroke-linecap="round"
-                        stroke-linejoin="round" />
+                      <path d="M6 4L9 7L6 10" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                     </svg>
                   </span>
                 </button>
@@ -163,7 +176,6 @@
       </div>
     </div>
   </section>
-
 
   <script src="../assets/dist/main.min.js"></script>
 </body>

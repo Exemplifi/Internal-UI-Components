@@ -1,53 +1,69 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Stats Component</title>
+  <title>Stats v1 — Counters</title>
   <link rel="stylesheet" href="../assets/dist/style.min.css">
 </head>
 
 <body>
+  <!--
+    Component: Stats v1 (animated counters)
+    Styles:    src/assets/scss/components/_stats.scss
+    Script:    src/assets/js/stats-v1.js
+    Docs:      docs/components.md
+    Bootstrap: grid, flex, text and spacing utilities
+    Usage:     Copy the <section>. Keep the number first inside .stats__number; the script
+               counts up to it.
+  -->
   <section class="stats stats--v1 py-5">
     <div class="container">
       <div class="row justify-content-center">
+        <!-- Section heading -->
         <div class="col-12 col-lg-10">
-          <h2 class="stats__title text-center mb-3">Water. Habitat. Energy.</h2>
-          <p class="stats__subtitle text-center mb-5">Delivering water, energy, and environmental stewardship across
+          <h2 class="stats__title mb-3 text-center fw-bold text-white">Water. Habitat. Energy.</h2>
+          <p class="stats__subtitle mb-5 text-center">Delivering water, energy, and environmental stewardship across
             Northern Colorado</p>
         </div>
       </div>
-      <div class="row justify-content-center align-items-stretch g-4 stats__row">
+      <div class="row g-4 justify-content-center align-items-stretch mx-0">
+        <!-- Stat 1 -->
         <div class="col-12 col-md-6 col-lg-3 d-flex">
-          <div class="stats__block stats__divider flex-fill text-center">
-            <div class="stats__number">220,000 <span class="stats__unit">Acre-Feet</span></div>
+          <div class="stats__block flex-fill position-relative d-flex flex-column justify-content-center align-items-center text-center">
+            <div class="stats__number mb-2 fw-semibold text-white">220,000 <span class="ms-1 fs-5 fw-normal">Acre-Feet</span></div>
             <div class="stats__desc">Average water delivery each year via the Colorado-Big Thompson Project</div>
           </div>
         </div>
+
+        <!-- Stat 2 -->
         <div class="col-12 col-md-6 col-lg-3 d-flex">
-          <div class="stats__block stats__divider flex-fill text-center">
-            <div class="stats__number">8 <span class="stats__unit">Miles</span></div>
+          <div class="stats__block flex-fill position-relative d-flex flex-column justify-content-center align-items-center text-center">
+            <div class="stats__number mb-2 fw-semibold text-white">8 <span class="ms-1 fs-5 fw-normal">Miles</span></div>
             <div class="stats__desc">of Poudre River Habitat restored</div>
           </div>
         </div>
+
+        <!-- Stat 3 -->
         <div class="col-12 col-md-6 col-lg-3 d-flex">
-          <div class="stats__block stats__divider flex-fill text-center">
-            <div class="stats__number">90,000 <span class="stats__unit">Acre-Feet</span></div>
+          <div class="stats__block flex-fill position-relative d-flex flex-column justify-content-center align-items-center text-center">
+            <div class="stats__number mb-2 fw-semibold text-white">90,000 <span class="ms-1 fs-5 fw-normal">Acre-Feet</span></div>
             <div class="stats__desc">Of new storage from Chimney Hollow Reservoir Project</div>
           </div>
         </div>
+
+        <!-- Stat 4 -->
         <div class="col-12 col-md-6 col-lg-3 d-flex">
-          <div class="stats__block flex-fill text-center">
-            <div class="stats__number">225 <span class="stats__unit">M kWh</span></div>
+          <div class="stats__block flex-fill position-relative d-flex flex-column justify-content-center align-items-center text-center">
+            <div class="stats__number mb-2 fw-semibold text-white">225 <span class="ms-1 fs-5 fw-normal">M kWh</span></div>
             <div class="stats__desc">Hydropower generated yearly</div>
           </div>
         </div>
       </div>
     </div>
   </section>
-  <script src="../assets/dist/main.min.js"></script>
 
+  <script src="../assets/dist/main.min.js"></script>
 </body>
 
 </html>

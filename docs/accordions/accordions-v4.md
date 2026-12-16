@@ -47,12 +47,12 @@ Same engine as v3 (`internal-accordion.js`):
 ```html
 <section class="internal-accordion v4">
   <div class="container">
-    <div class="section-header-wrapper">
+    <div class="section-header-wrapper text-center">
       <h2>Our Executive Team</h2>
       <p>Short supporting sentence for the section.</p>
     </div>
 
-    <div class="accordion-list" data-internal-accordion aria-label="Executive team member accordions">
+    <div class="accordion-list d-flex flex-column gap-4" data-internal-accordion aria-label="Executive team member accordions">
       <!-- panels -->
     </div>
   </div>
@@ -62,25 +62,25 @@ Same engine as v3 (`internal-accordion.js`):
 ### Panel with media
 
 ```html
-<div class="accordion-panel">
+<div class="accordion-panel overflow-hidden rounded-4">
   <h3 class="accordion-heading">
-    <button type="button" class="accordion-trigger" aria-expanded="true">
-      <span class="accordion-header-copy">
+    <button type="button" class="accordion-trigger d-flex justify-content-between align-items-center gap-3 w-100 text-start border-0" aria-expanded="true">
+      <span class="accordion-header-copy d-flex align-items-center">
         <span class="title">Alex Rivera, President &amp; CEO</span>
       </span>
-      <span class="accordion-toggle" aria-hidden="true">
+      <span class="accordion-toggle d-inline-flex flex-shrink-0 justify-content-center align-items-center" aria-hidden="true">
         <i data-lucide="chevron-down" class="accordion-icon accordion-icon--closed"></i>
         <i data-lucide="chevron-up" class="accordion-icon accordion-icon--open"></i>
       </span>
     </button>
   </h3>
   <div class="accordion-collapse collapse show" aria-hidden="false">
-    <div class="accordion-collapse-inner">
-      <div class="accordion-body">
-        <figure class="media-wrapper">
+    <div class="accordion-collapse-inner overflow-hidden">
+      <div class="accordion-body d-flex flex-column flex-lg-row">
+        <figure class="media-wrapper flex-shrink-0 m-0">
           <img src="../assets/images/carousel-img/carousel-image-1.jpg" alt="" loading="lazy">
         </figure>
-        <div class="content-wrapper">
+        <div class="content-wrapper d-flex flex-column gap-4 text-white">
           <p>Bio paragraph…</p>
           <ul>
             <li>Optional list item</li>

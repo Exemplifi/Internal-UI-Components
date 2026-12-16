@@ -46,18 +46,18 @@ Use **landscape** hero assets (roughly ≥700px wide). Tiny square JPGs look sof
 
 ```html
 <section class="internal-carousel v3" aria-labelledby="carousel-v3-heading">
-  <div class="container">
+  <div class="container d-flex flex-column">
     <div class="section-header-wrapper">
       <h2 id="carousel-v3-heading">A Closer Look at Our Work</h2>
     </div>
 
-    <div class="internal-carousel-hero">
-      <div class="internal-carousel-hero-scroll">
-        <figure class="internal-carousel-hero-figure" aria-hidden="true">
-          <img class="internal-carousel-hero-img" src="…" alt="" decoding="async">
+    <div class="internal-carousel-hero d-flex flex-column">
+      <div class="internal-carousel-hero-scroll overflow-y-hidden pb-1 pb-lg-0">
+        <figure class="internal-carousel-hero-figure position-relative overflow-hidden m-0" aria-hidden="true">
+          <img class="internal-carousel-hero-img position-absolute h-100 w-100 object-fit-cover user-select-none" src="…" alt="" decoding="async">
         </figure>
       </div>
-      <p class="internal-carousel-hero-caption" data-internal-carousel-hero-caption>
+      <p class="internal-carousel-hero-caption m-0 text-white" data-internal-carousel-hero-caption>
         Caption for the selected photo
       </p>
       <p class="visually-hidden">
@@ -65,17 +65,17 @@ Use **landscape** hero assets (roughly ≥700px wide). Tiny square JPGs look sof
       </p>
     </div>
 
-    <div class="internal-carousel-gallery">
+    <div class="internal-carousel-gallery d-flex flex-column">
       <div class="internal-carousel-swiper swiper" data-internal-carousel-v3 role="radiogroup"
         aria-label="Photo gallery. Use Tab to reach a thumbnail, then Left or Right arrow keys to choose a photo.">
         <div class="swiper-wrapper">
           <!-- slides: thumb button + optional figcaption -->
         </div>
       </div>
-      <div class="internal-carousel-nav" role="group" aria-label="Thumbnail gallery controls">
-        <button type="button" class="internal-carousel-arrow" data-internal-carousel-v3-prev
+      <div class="internal-carousel-nav d-flex flex-wrap justify-content-end justify-content-lg-center align-items-center gap-3 gap-md-4" role="group" aria-label="Thumbnail gallery controls">
+        <button type="button" class="internal-carousel-arrow d-inline-flex flex-shrink-0 justify-content-center align-items-center" data-internal-carousel-v3-prev
           aria-label="Show previous thumbnails">…</button>
-        <button type="button" class="internal-carousel-arrow" data-internal-carousel-v3-next
+        <button type="button" class="internal-carousel-arrow d-inline-flex flex-shrink-0 justify-content-center align-items-center" data-internal-carousel-v3-next
           aria-label="Show next thumbnails">…</button>
       </div>
     </div>
@@ -86,7 +86,7 @@ Use **landscape** hero assets (roughly ≥700px wide). Tiny square JPGs look sof
 ### Thumbnail button
 
 ```html
-<button type="button" class="internal-carousel-thumb" role="radio" aria-checked="true"
+<button type="button" class="internal-carousel-thumb position-relative" role="radio" aria-checked="true"
   data-internal-carousel-thumb="path/to/image.png"
   data-internal-carousel-caption="Accessible caption text"
   aria-label="Photo 1 of 5: Accessible caption text">

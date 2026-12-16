@@ -177,19 +177,19 @@ class SearchInterface {
   displayPopularSearches(popularSearches, isNoResults = false) {
     const query = this.searchInput.value.trim();
     const noResultsHTML = `
-        <div class="no-results-container">
-          <div class="no-results-message">
-            <div class="no-results-text">No result found</div>
-            <div class="no-results-search-button">
+        <div class="no-results-container d-flex flex-column w-100 p-4 bg-white">
+          <div class="no-results-message d-flex justify-content-between align-self-stretch">
+            <div class="no-results-text fw-medium">No result found</div>
+            <div class="no-results-search-button d-flex justify-content-center align-items-center">
               <a href="/?s=${encodeURIComponent(
                 query
-              )}" class="search-for-button">
+              )}" class="search-for-button d-flex align-items-center gap-3 p-0 fw-semibold text-uppercase text-decoration-none bg-transparent border-0">
                 <span>SEARCH FOR "${query.toUpperCase()}"</span>
                 <div class="icon"></div>
               </a>
             </div>
           </div>
-          <div class="popular-searches no-results-popular">
+          <div class="popular-searches no-results-popular d-flex flex-column align-self-stretch">
             <div class="popular-searches-title">POPULAR</div>
             <div class="popular-searches-list" role="group" aria-label="Popular Search Items">
               ${popularSearches
@@ -465,16 +465,16 @@ class SearchInterface {
     const resultsHTML = results
       .map(
         (result, index) => `
-            <a href="${result.url}" class="search-result" 
+            <a href="${result.url}" class="search-result d-flex justify-content-between align-items-center gap-1 text-decoration-none"
                id="search-option-${index}"
                data-index="${index}" 
                role="option"
                aria-selected="false">
-                <div class="result-content">
-                  <div class="result-phrase">${result.phrase}</div>
-                  <div class="result-subtext">${result.subtext}</div>
+                <div class="result-content d-flex flex-column gap-1">
+                  <div class="result-phrase m-0 fw-medium fs-6">${result.phrase}</div>
+                  <div class="result-subtext m-0 fw-medium">${result.subtext}</div>
                 </div>
-                <div class="result-icon">
+                <div class="result-icon flex-shrink-0">
                   <svg width="20" height="17" viewBox="0 0 20 17" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                     <path d="M1.00021 7.50057H16.5862L11.2932 2.20757C11.1977 2.11532 11.1215 2.00498 11.0691 1.88297C11.0167 1.76097 10.9891 1.62975 10.988 1.49697C10.9868 1.36419 11.0121 1.23251 11.0624 1.10962C11.1127 0.986719 11.1869 0.875067 11.2808 0.781174C11.3747 0.687282 11.4864 0.613028 11.6093 0.562748C11.7322 0.512467 11.8638 0.487165 11.9966 0.488319C12.1294 0.489473 12.2606 0.517059 12.3826 0.569468C12.5046 0.621877 12.615 0.698059 12.7072 0.79357L19.7072 7.79357C19.8947 7.9811 20 8.23541 20 8.50057C20 8.76573 19.8947 9.02004 19.7072 9.20757L12.7072 16.2076C12.5186 16.3897 12.266 16.4905 12.0038 16.4882C11.7416 16.486 11.4908 16.3808 11.3054 16.1954C11.12 16.01 11.0148 15.7592 11.0125 15.497C11.0103 15.2348 11.1111 14.9822 11.2932 14.7936L16.5862 9.50057H1.00021C0.734997 9.50057 0.480642 9.39521 0.293106 9.20768C0.10557 9.02014 0.000213623 8.76579 0.000213623 8.50057C0.000213623 8.23535 0.10557 7.981 0.293106 7.79346C0.480642 7.60593 0.734997 7.50057 1.00021 7.50057Z" fill="#0E1A32"/>
                   </svg>
@@ -485,8 +485,8 @@ class SearchInterface {
       .join("");
 
     const searchButtonHTML = `
-      <div class="search-results-footer">
-        <a href="/?s=${encodeURIComponent(query)}" class="search-for-button">
+      <div class="search-results-footer d-flex align-items-center pt-3">
+        <a href="/?s=${encodeURIComponent(query)}" class="search-for-button fw-medium text-start bg-transparent">
           <span>See all results for "${query}" <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M6 2L10 7L6 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"
               stroke-linejoin="round" />
@@ -496,7 +496,7 @@ class SearchInterface {
     `;
 
     this.dropdown.innerHTML = `
-      <div class="search-results-container">
+      <div class="search-results-container d-flex flex-column w-100 p-4 bg-white">
         ${resultsHTML}
         ${searchButtonHTML}
       </div>

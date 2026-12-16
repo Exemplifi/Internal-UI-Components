@@ -1,13 +1,12 @@
-// card Icon & Text- v1
-
-
-
-// card Icon & Text- v2
-
-
-
-
-// Cards Component Styles (v1-v4)
+// =============================================================================
+// Cards v1 and v2
+// Demo:  cards-v1.html, cards-v2.html
+// JS:    none
+// Note:  .card-v3 (testimonial) and .card-v4 (numbered step) have no demo page.
+//
+// Layout, spacing and alignment use Bootstrap utilities in the markup. This file
+// holds only what Bootstrap can't express: brand colours, type, sizes and states.
+// =============================================================================
 
 // Cards page heading
 #cards-v1-title {
@@ -90,7 +89,6 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-
   .card-v1,
   .card-v2,
   .card-v3,
@@ -109,14 +107,8 @@
 
 // Variant 1: Image Card
 .card-v1 {
-  background: #fff;
   border-radius: 24px;
   box-shadow: 0 4px 24px rgba(49, 68, 89, 0.08);
-  overflow: hidden;
-  display: flex;
-  flex-direction: column;
-  height: 100%;
-  text-align: left;
 }
 
 .card-v1__img-bg {
@@ -124,11 +116,9 @@
   border-top-left-radius: 24px;
   border-top-right-radius: 24px;
   height: 200px;
-  overflow: hidden;
 }
 
 .card-v1__img {
-  width: 100%;
   border-top-left-radius: 24px;
   border-top-right-radius: 24px;
 }
@@ -136,58 +126,30 @@
 .card-v1__body {
   padding: 24px;
   flex: 1;
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
 }
 
 .card-v1__title {
   font-family: 'Inter', sans-serif;
-  font-weight: 600;
   font-size: 24px;
   color: #314459;
-  margin-bottom: 0;
 }
 
 .card-v1__desc {
   font-size: 16px;
   color: #6D758F;
-  font-weight: 400;
-  margin-bottom: 0;
 }
 
 .card-v1__btn {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  background: none;
-  border: none;
   color: #459DFF;
   font-family: 'Inter', sans-serif;
-  font-weight: 700;
-  font-size: 16px;
   cursor: pointer;
-  padding: 0;
-  margin-top: 8px;
-  text-align: left;
-}
-
-.card-v1__btn-icon {
-  display: flex;
-  align-items: center;
 }
 
 // Variant 2: Icon Card
 .card-v2 {
-  background: #fff;
   border-radius: 24px;
   box-shadow: 0 4px 24px rgba(49, 68, 89, 0.08);
   padding: 24px;
-  height: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  text-align: left;
 }
 
 .card-v2__img-bg {
@@ -195,10 +157,6 @@
   border-radius: 24px;
   width: 48px;
   height: 48px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin-bottom: 16px;
 }
 
 .card-v2__icon {
@@ -208,45 +166,23 @@
 
 .card-v2__body {
   flex: 1;
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
 }
 
 .card-v2__title {
   font-family: 'Inter', sans-serif;
-  font-weight: 600;
   font-size: 24px;
   color: #314459;
-  margin-bottom: 0;
 }
 
 .card-v2__desc {
   font-size: 16px;
   color: #6D758F;
-  font-weight: 400;
-  margin-bottom: 0;
 }
 
 .card-v2__btn {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  background: none;
-  border: none;
   color: #459DFF;
   font-family: 'Inter', sans-serif;
-  font-weight: 600;
-  font-size: 16px;
   cursor: pointer;
-  padding: 0;
-  margin-top: 8px;
-  text-align: left;
-}
-
-.card-v2__btn-icon {
-  display: flex;
-  align-items: center;
 }
 
 // Variant 3: Testimonial Card
@@ -424,6 +360,3 @@
     font-size: 18px;
   }
 }
-
-
-

@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,43 +8,55 @@
 </head>
 
 <body>
-  <a class="skip-link btn btn-primary visually-hidden-focusable position-absolute top-0 start-0 ms-2 mt-2"
-    href="#accordions-v3-main">
+  <!--
+    Component: Accordions v3 (FAQ group)
+    Styles:    src/assets/scss/components/_accordions.scss (.internal-accordion.v3)
+    Script:    src/assets/js/internal-accordion.js
+    Docs:      docs/accordions/accordions-v3.md
+    Bootstrap: container, collapse classes, flex, spacing and rounded utilities
+    Usage:     Copy the <section>. No ids needed on items; the script adds them.
+  -->
+  <a class="skip-link btn btn-primary visually-hidden-focusable position-absolute top-0 start-0 ms-2 mt-2" href="#accordions-v3-main">
     Skip to accordion content
   </a>
 
   <main id="accordions-v3-main" tabindex="-1">
     <section class="internal-accordion v3" aria-labelledby="accordion-v3-heading">
       <div class="container">
-        <div class="accordion-wrapper is-group-open" data-internal-accordion-group>
-          <div class="accordion-group-header">
+        <!-- Dark shell around the whole group -->
+        <div class="accordion-wrapper is-group-open overflow-hidden rounded-4" data-internal-accordion-group>
+          <!-- Group heading with expand / collapse button -->
+          <div class="accordion-group-header d-flex justify-content-between align-items-center gap-3 gap-lg-4">
             <h1 class="accordion-group-title" id="accordion-v3-heading">FAQ&rsquo;s</h1>
-            <button type="button" class="accordion-group-trigger" aria-expanded="true">
-              <span class="accordion-toggle" aria-hidden="true">
-                <i data-lucide="chevron-down" class="accordion-icon accordion-icon--closed"></i>
-                <i data-lucide="chevron-up" class="accordion-icon accordion-icon--open"></i>
+            <button class="accordion-group-trigger d-inline-flex flex-shrink-0 justify-content-center align-items-center p-0 bg-transparent border-0"
+                type="button" aria-expanded="true">
+              <span class="accordion-toggle d-inline-flex flex-shrink-0 justify-content-center align-items-center" aria-hidden="true">
+                <i class="accordion-icon accordion-icon--closed" data-lucide="chevron-down"></i>
+                <i class="accordion-icon accordion-icon--open" data-lucide="chevron-up"></i>
               </span>
             </button>
           </div>
 
+          <!-- Group body -->
           <div class="accordion-group-collapse collapse show" aria-hidden="false">
-            <div class="accordion-group-collapse-inner">
-              <div class="accordion-list" data-internal-accordion aria-label="FAQ questions">
-
-                <div class="accordion-panel">
+            <div class="accordion-group-collapse-inner overflow-hidden">
+              <div class="accordion-list d-flex flex-column gap-3 gap-lg-4" data-internal-accordion aria-label="FAQ questions">
+                <!-- Question 1 -->
+                <div class="accordion-panel overflow-hidden bg-white rounded-4">
                   <h2 class="accordion-heading">
-                    <button type="button" class="accordion-trigger" aria-expanded="true">
-                      <span class="accordion-header-copy">
+                    <button class="accordion-trigger d-flex justify-content-between align-items-center gap-3 w-100 text-start border-0"
+                        type="button" aria-expanded="true">
+                      <span class="accordion-header-copy d-flex align-items-center">
                         <span class="title">Q: Lorem ipsum dolor sit amet?</span>
                       </span>
-                      <span class="accordion-toggle" aria-hidden="true">
-                        <i data-lucide="chevron-down" class="accordion-icon accordion-icon--closed"></i>
-                        <i data-lucide="chevron-up" class="accordion-icon accordion-icon--open"></i>
+                      <span class="accordion-toggle d-inline-flex flex-shrink-0 justify-content-center align-items-center" aria-hidden="true">
+                        <i class="accordion-icon accordion-icon--closed" data-lucide="chevron-down"></i>
+                        <i class="accordion-icon accordion-icon--open" data-lucide="chevron-up"></i>
                       </span>
                     </button>
                   </h2>
                   <div class="accordion-collapse collapse show" aria-hidden="false">
-                    <div class="accordion-collapse-inner">
+                    <div class="accordion-collapse-inner overflow-hidden">
                       <div class="accordion-body">
                         <div class="content-wrapper">
                           <p>A: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor
@@ -58,20 +69,22 @@
                   </div>
                 </div>
 
-                <div class="accordion-panel">
+                <!-- Question 2 -->
+                <div class="accordion-panel overflow-hidden bg-white rounded-4">
                   <h2 class="accordion-heading">
-                    <button type="button" class="accordion-trigger collapsed" aria-expanded="false">
-                      <span class="accordion-header-copy">
+                    <button class="accordion-trigger collapsed d-flex justify-content-between align-items-center gap-3 w-100 text-start border-0"
+                        type="button" aria-expanded="false">
+                      <span class="accordion-header-copy d-flex align-items-center">
                         <span class="title">Q: Consectetur adipiscing elit?</span>
                       </span>
-                      <span class="accordion-toggle" aria-hidden="true">
-                        <i data-lucide="chevron-down" class="accordion-icon accordion-icon--closed"></i>
-                        <i data-lucide="chevron-up" class="accordion-icon accordion-icon--open"></i>
+                      <span class="accordion-toggle d-inline-flex flex-shrink-0 justify-content-center align-items-center" aria-hidden="true">
+                        <i class="accordion-icon accordion-icon--closed" data-lucide="chevron-down"></i>
+                        <i class="accordion-icon accordion-icon--open" data-lucide="chevron-up"></i>
                       </span>
                     </button>
                   </h2>
                   <div class="accordion-collapse collapse" aria-hidden="true" inert>
-                    <div class="accordion-collapse-inner">
+                    <div class="accordion-collapse-inner overflow-hidden">
                       <div class="accordion-body">
                         <div class="content-wrapper">
                           <p>A: Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat
@@ -82,20 +95,22 @@
                   </div>
                 </div>
 
-                <div class="accordion-panel">
+                <!-- Question 3 -->
+                <div class="accordion-panel overflow-hidden bg-white rounded-4">
                   <h2 class="accordion-heading">
-                    <button type="button" class="accordion-trigger collapsed" aria-expanded="false">
-                      <span class="accordion-header-copy">
+                    <button class="accordion-trigger collapsed d-flex justify-content-between align-items-center gap-3 w-100 text-start border-0"
+                        type="button" aria-expanded="false">
+                      <span class="accordion-header-copy d-flex align-items-center">
                         <span class="title">Q: Sed do eiusmod tempor incididunt?</span>
                       </span>
-                      <span class="accordion-toggle" aria-hidden="true">
-                        <i data-lucide="chevron-down" class="accordion-icon accordion-icon--closed"></i>
-                        <i data-lucide="chevron-up" class="accordion-icon accordion-icon--open"></i>
+                      <span class="accordion-toggle d-inline-flex flex-shrink-0 justify-content-center align-items-center" aria-hidden="true">
+                        <i class="accordion-icon accordion-icon--closed" data-lucide="chevron-down"></i>
+                        <i class="accordion-icon accordion-icon--open" data-lucide="chevron-up"></i>
                       </span>
                     </button>
                   </h2>
                   <div class="accordion-collapse collapse" aria-hidden="true" inert>
-                    <div class="accordion-collapse-inner">
+                    <div class="accordion-collapse-inner overflow-hidden">
                       <div class="accordion-body">
                         <div class="content-wrapper">
                           <p>A: Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt
@@ -106,20 +121,22 @@
                   </div>
                 </div>
 
-                <div class="accordion-panel">
+                <!-- Question 4 -->
+                <div class="accordion-panel overflow-hidden bg-white rounded-4">
                   <h2 class="accordion-heading">
-                    <button type="button" class="accordion-trigger collapsed" aria-expanded="false">
-                      <span class="accordion-header-copy">
+                    <button class="accordion-trigger collapsed d-flex justify-content-between align-items-center gap-3 w-100 text-start border-0"
+                        type="button" aria-expanded="false">
+                      <span class="accordion-header-copy d-flex align-items-center">
                         <span class="title">Q: Ut enim ad minim veniam?</span>
                       </span>
-                      <span class="accordion-toggle" aria-hidden="true">
-                        <i data-lucide="chevron-down" class="accordion-icon accordion-icon--closed"></i>
-                        <i data-lucide="chevron-up" class="accordion-icon accordion-icon--open"></i>
+                      <span class="accordion-toggle d-inline-flex flex-shrink-0 justify-content-center align-items-center" aria-hidden="true">
+                        <i class="accordion-icon accordion-icon--closed" data-lucide="chevron-down"></i>
+                        <i class="accordion-icon accordion-icon--open" data-lucide="chevron-up"></i>
                       </span>
                     </button>
                   </h2>
                   <div class="accordion-collapse collapse" aria-hidden="true" inert>
-                    <div class="accordion-collapse-inner">
+                    <div class="accordion-collapse-inner overflow-hidden">
                       <div class="accordion-body">
                         <div class="content-wrapper">
                           <p>A: Quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis
@@ -129,7 +146,6 @@
                     </div>
                   </div>
                 </div>
-
               </div>
             </div>
           </div>

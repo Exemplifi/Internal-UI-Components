@@ -1,17 +1,9 @@
+// Bootstrap configuration layer: functions, variables, maps, mixins and utilities.
+// This file outputs no CSS. The full Bootstrap stylesheet is loaded exactly once,
+// in includes/_includes.scss, so do not import Bootstrap component partials here.
 
-@use 'sass:math';
-
-// 1. Import Bootstrap’s functions, variables, and mixins
 @import "../../../../node_modules/bootstrap/scss/functions";
 @import "../../../../node_modules/bootstrap/scss/variables";
 @import "../../../../node_modules/bootstrap/scss/maps";
 @import "../../../../node_modules/bootstrap/scss/mixins";
 @import "../../../../node_modules/bootstrap/scss/utilities";
-
-// 2. Now import Bootstrap utilities or specific modules you want
-@import "../../../../node_modules/bootstrap/scss/reboot";
-@import "../../../../node_modules/bootstrap/scss/buttons"; // optional
-@import "../../../../node_modules/bootstrap/scss/forms";   // optional
-// Add more parts as needed
-
-

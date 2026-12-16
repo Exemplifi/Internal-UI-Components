@@ -3,77 +3,63 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Cards Component Variants</title>
+  <title>Cards v3 — Card with icon</title>
   <link rel="stylesheet" href="../assets/dist/style.min.css">
 </head>
 <body>
-
-
-
-
+  <!--
+    Component: Cards v3 (coloured icon cards)
+    Styles:    src/assets/scss/components/_card-with-icon.scss
+    Script:    none
+    Docs:      docs/components.md
+    Bootstrap: container-fluid, card, flex and spacing utilities
+    Usage:     Copy the <section>. Colour comes from .card-icon--blue, --navy, --light-blue
+               or --dark-blue.
+  -->
   <section class="card-grid" aria-label="Project Benefits">
-     <div class="card-grid__container">
-         <!-- Storage Card -->
-         <article class="card-icon card-icon--blue">
-             <div class="card-icon__content">
-                 <div class="card-icon__image-wrapper">
-                     <img src="../assets/images/card-icons/storage-icon.png"
-                          alt="Water Storage Icon"
-                          class="card-icon__image"
-                          width="64"
-                          height="64">
-                 </div>
-                 <p class="card-icon__text">Provides storage for 30,000 acre-feet of existing water rights associated with the Windy Gap Project</p>
-             </div>
-         </article>
+    <div class="container-fluid card-grid__container d-flex justify-content-center px-3">
+      <!-- Storage -->
+      <article class="card card-icon card-icon--blue p-4 border-0">
+        <div class="d-flex flex-column gap-4">
+          <div class="card-icon__image-wrapper d-flex justify-content-center align-items-center">
+            <img class="object-fit-contain" src="../assets/images/card-icons/storage-icon.png" alt="Water Storage Icon" width="64" height="64">
+          </div>
+          <p class="card-text card-icon__text">Provides storage for 30,000 acre-feet of existing water rights associated with the Windy Gap Project</p>
+        </div>
+      </article>
 
-         <!-- Environment Card -->
-         <article class="card-icon card-icon--navy">
-             <div class="card-icon__content">
-                 <div class="card-icon__image-wrapper">
-                     <img src="../assets/images/card-icons/environment-icon.png"
-                          alt="Environmental Benefits Icon"
-                          class="card-icon__image"
-                          width="64"
-                          height="64">
-                 </div>
-                 <p class="card-icon__text">Provides environmental benefits to Colorado's rivers and streams through various commitments</p>
-             </div>
-         </article>
+      <!-- Environment -->
+      <article class="card card-icon card-icon--navy p-4 text-white border-0">
+        <div class="d-flex flex-column gap-4">
+          <div class="card-icon__image-wrapper d-flex justify-content-center align-items-center">
+            <img class="object-fit-contain" src="../assets/images/card-icons/environment-icon.png"
+                alt="Environmental Benefits Icon" width="64" height="64">
+          </div>
+          <p class="card-text card-icon__text">Provides environmental benefits to Colorado's rivers and streams through various commitments</p>
+        </div>
+      </article>
 
-         <!-- Recreation Card -->
-         <article class="card-icon card-icon--light-blue">
-             <div class="card-icon__content">
-                 <div class="card-icon__image-wrapper">
-                     <img src="../assets/images/card-icons/recreation-icon.png"
-                          alt="Recreation Icon"
-                          class="card-icon__image"
-                          width="64"
-                          height="64">
-                 </div>
-                 <p class="card-icon__text">Enhances recreation opportunities to encourage healthy, outdoor lifestyles for residents</p>
-             </div>
-         </article>
+      <!-- Recreation -->
+      <article class="card card-icon card-icon--light-blue p-4 border-0">
+        <div class="d-flex flex-column gap-4">
+          <div class="card-icon__image-wrapper d-flex justify-content-center align-items-center">
+            <img class="object-fit-contain" src="../assets/images/card-icons/recreation-icon.png" alt="Recreation Icon" width="64" height="64">
+          </div>
+          <p class="card-text card-icon__text">Enhances recreation opportunities to encourage healthy, outdoor lifestyles for residents</p>
+        </div>
+      </article>
 
-         <!-- Demand Card -->
-         <article class="card-icon card-icon--dark-blue">
-             <div class="card-icon__content">
-                 <div class="card-icon__image-wrapper">
-                     <img src="../assets/images/card-icons/demand-icon.png"
-                          alt="Water Demand Icon"
-                          class="card-icon__image"
-                          width="64"
-                          height="64">
-                 </div>
-                 <p class="card-icon__text">Helps meet an increased demand for water in Northern Colorado communities</p>
-             </div>
-         </article>
-     </div>
- </section>
-
-
-
-
+      <!-- Demand -->
+      <article class="card card-icon card-icon--dark-blue p-4 text-white border-0">
+        <div class="d-flex flex-column gap-4">
+          <div class="card-icon__image-wrapper d-flex justify-content-center align-items-center">
+            <img class="object-fit-contain" src="../assets/images/card-icons/demand-icon.png" alt="Water Demand Icon" width="64" height="64">
+          </div>
+          <p class="card-text card-icon__text">Helps meet an increased demand for water in Northern Colorado communities</p>
+        </div>
+      </article>
+    </div>
+  </section>
 
   <script src="../assets/dist/main.min.js"></script>
 </body>

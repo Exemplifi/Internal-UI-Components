@@ -2,7 +2,7 @@
 
 A responsive **card grid** with a **shared expansion panel**. Clicking **Details** on a card opens its body content directly below that card’s visual row; the active card shows a highlighted border and a **Close** control.
 
-**Live demo:** [src/htmls/card-expansion.html](../../src/htmls/card-expansion.html)
+**Live demo:** [src/htmls/cards-v4.html](../../src/htmls/cards-v4.html)
 
 For repository setup and builds, see the root [README.md](../../README.md) and [docs/README.md](../README.md).
 
@@ -12,7 +12,7 @@ For repository setup and builds, see the root [README.md](../../README.md) and [
 
 | File | Role |
 |------|------|
-| `src/htmls/card-expansion.html` | Standalone demo markup |
+| `src/htmls/cards-v4.html` | Standalone demo markup |
 | `src/assets/scss/components/_card-expansion.scss` | Styles (imported as `card-expansion` in `_components.scss`) |
 | `src/assets/js/card-expansion.js` | Toggle, panel placement by breakpoint, resize reposition |
 | `src/assets/js/main.js` | `import "./card-expansion.js";` |
@@ -65,16 +65,16 @@ Each card column must include an `article.card-expansion__card` and a button who
 
 ```html
 <div class="col-12 col-md-6 col-lg-4">
-  <article class="card-expansion__card" data-card-id="ce-1">
-    <h2 class="card-expansion__card-title" id="ce-1-title">Card title</h2>
+  <article class="card card-expansion__card justify-content-between gap-4 h-100" data-card-id="ce-1">
+    <h2 class="card-title card-expansion__card-title mb-0 mx-0 fw-semibold" id="ce-1-title">Card title</h2>
     <button
       type="button"
-      class="card-expansion__btn"
+      class="card-expansion__btn d-inline-flex justify-content-center align-items-center gap-2 fw-bold"
       aria-expanded="false"
       aria-controls="ce-1-body"
       aria-labelledby="ce-1-title"
     >
-      <span class="card-expansion__btn-icon" aria-hidden="true">
+      <span class="card-expansion__btn-icon d-inline-flex justify-content-center align-items-center" aria-hidden="true">
         <i data-lucide="plus" class="card-expansion__icon-open"></i>
         <i data-lucide="minus" class="card-expansion__icon-close"></i>
       </span>
@@ -101,11 +101,11 @@ Place **all** panels inside one `.card-expansion__bodies` sibling of the grid. E
     aria-labelledby="ce-1-body-title"
     hidden
   >
-    <div class="card-expansion__body-header">
-      <h3 class="card-expansion__body-title" id="ce-1-body-title">Card title</h3>
+    <div class="card-expansion__body-header d-flex justify-content-between align-items-start gap-3 pb-3">
+      <h3 class="card-expansion__body-title mb-0 mx-0 fw-bold" id="ce-1-body-title">Card title</h3>
       <button
         type="button"
-        class="card-expansion__body-close"
+        class="card-expansion__body-close d-inline-flex flex-shrink-0 justify-content-center align-items-center p-0 bg-transparent border-0 rounded-1"
         aria-label="Close Card title details"
       >
         <i data-lucide="x" aria-hidden="true"></i>
@@ -156,7 +156,7 @@ Uses Bootstrap **container / row / col-*** for alignment with the rest of the ki
 
 ## Adding or customizing cards
 
-1. Copy the `<section class="card-expansion">` block from `card-expansion.html`.
+1. Copy the `<section class="card-expansion">` block from `cards-v4.html`.
 2. Add a new `col-12 col-md-6 col-lg-4` card in `.card-expansion__grid`.
 3. Add a matching `#…-body` panel inside `.card-expansion__bodies`.
 4. Wire `aria-controls`, body `id`, and heading `id`s consistently.

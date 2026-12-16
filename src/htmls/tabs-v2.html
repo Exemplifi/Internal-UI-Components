@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,346 +8,417 @@
 </head>
 
 <body>
-  <a class="skip-link btn btn-primary visually-hidden-focusable position-absolute top-0 start-0 ms-2 mt-2"
-    href="#tabs-v2-main">
+  <!--
+    Component: Tabs v2 (chevron route tabs)
+    Styles:    src/assets/scss/components/_tabs.scss (.internal-tabs.v2)
+    Script:    src/assets/js/internal-tabs.js
+    Docs:      docs/tabs/tabs-v2.md
+    Bootstrap: container, card, grid display, flex and spacing utilities
+    Usage:     Copy the <section>. Tabs and panels pair up by order, so keep the same number
+               of each.
+  -->
+  <a class="skip-link btn btn-primary visually-hidden-focusable position-absolute top-0 start-0 ms-2 mt-2" href="#tabs-v2-main">
     Skip to tabs content
   </a>
 
   <main id="tabs-v2-main" tabindex="-1">
-    <section class="internal-tabs v2" data-internal-route-tabs aria-label="Explore by route">
-
-      <div class="route-tabs" role="tablist" aria-label="Sample routes">
-        <button type="button" class="route-tab is-active" role="tab" aria-selected="true" data-route-tab>Coastal
+    <section class="internal-tabs v2 text-white" data-internal-route-tabs aria-label="Explore by route">
+      <!-- Route tab buttons -->
+      <div class="route-tabs d-flex overflow-x-auto" role="tablist" aria-label="Sample routes">
+        <button class="route-tab is-active position-relative fw-semibold text-nowrap border-0" type="button" role="tab"
+            aria-selected="true" data-route-tab>Coastal
           Classic</button>
-        <button type="button" class="route-tab" role="tab" aria-selected="false" data-route-tab tabindex="-1">Denali
+        <button class="route-tab position-relative fw-semibold text-nowrap border-0" type="button" role="tab"
+            aria-selected="false" data-route-tab tabindex="-1">Denali
           Star</button>
-        <button type="button" class="route-tab" role="tab" aria-selected="false" data-route-tab tabindex="-1">Glacier
+        <button class="route-tab position-relative fw-semibold text-nowrap border-0" type="button" role="tab"
+            aria-selected="false" data-route-tab tabindex="-1">Glacier
           Discovery</button>
-        <button type="button" class="route-tab" role="tab" aria-selected="false" data-route-tab tabindex="-1">Hurricane
+        <button class="route-tab position-relative fw-semibold text-nowrap border-0" type="button" role="tab"
+            aria-selected="false" data-route-tab tabindex="-1">Hurricane
           Turn</button>
-        <button type="button" class="route-tab" role="tab" aria-selected="false" data-route-tab tabindex="-1">Aurora
+        <button class="route-tab position-relative fw-semibold text-nowrap border-0" type="button" role="tab"
+            aria-selected="false" data-route-tab tabindex="-1">Aurora
           Winter</button>
       </div>
 
       <div class="container internal-tabs-v2__content">
+        <!-- Panels, in the same order as the tabs -->
         <div class="route-panels">
-
+          <!-- Panel 1 -->
           <article class="route-panel is-active" role="tabpanel" aria-label="Coastal Classic" data-route-panel>
-            <div class="internal-tabs-v2__intro">
+            <div class="internal-tabs-v2__intro d-flex flex-column text-white">
               <h2>Coastal Classic</h2>
-              <p>Step into a breathtaking coastal journey</p>
+              <p class="m-0">Step into a breathtaking coastal journey</p>
             </div>
-            <div class="internal-tabs-v2__panel">
-              <div class="internal-tabs-v2__body">
-                <p class="internal-tabs-v2__lead">
+            <div class="internal-tabs-v2__panel d-grid align-items-start">
+              <div class="internal-tabs-v2__body d-flex flex-column gap-4">
+                <p class="internal-tabs-v2__lead m-0 fs-6 lh-base">
                   A scenic round-trip with access to hidden backcountry — a local favorite.
                 </p>
-                <ul class="internal-tabs-v2__cards" role="list">
-                  <li class="internal-tabs-v2__card">
-                    <span class="internal-tabs-v2__card-icon" aria-hidden="true">
+
+                <!-- Route facts -->
+                <ul class="list-unstyled internal-tabs-v2__cards d-grid gap-3 m-0" role="list">
+                  <li class="card internal-tabs-v2__card rounded-4 border-0 text-reset">
+                    <span class="internal-tabs-v2__card-icon d-inline-flex flex-shrink-0 justify-content-center align-items-center"
+                        aria-hidden="true">
                       <i data-lucide="calendar"></i>
                     </span>
-                    <div class="internal-tabs-v2__card-copy">
-                      <p class="internal-tabs-v2__card-title">Operating season</p>
-                      <p class="internal-tabs-v2__card-text">Mid-May to mid-September</p>
+                    <div class="internal-tabs-v2__card-copy d-flex flex-column">
+                      <p class="card-title internal-tabs-v2__card-title m-0 fw-semibold">Operating season</p>
+                      <p class="card-text internal-tabs-v2__card-text m-0">Mid-May to mid-September</p>
                     </div>
                   </li>
-                  <li class="internal-tabs-v2__card">
-                    <span class="internal-tabs-v2__card-icon" aria-hidden="true">
+                  <li class="card internal-tabs-v2__card rounded-4 border-0 text-reset">
+                    <span class="internal-tabs-v2__card-icon d-inline-flex flex-shrink-0 justify-content-center align-items-center"
+                        aria-hidden="true">
                       <i data-lucide="route"></i>
                     </span>
-                    <div class="internal-tabs-v2__card-copy">
-                      <p class="internal-tabs-v2__card-title">Route</p>
-                      <p class="internal-tabs-v2__card-text internal-tabs-v2__card-text--route">
+                    <div class="internal-tabs-v2__card-copy d-flex flex-column">
+                      <p class="card-title internal-tabs-v2__card-title m-0 fw-semibold">Route</p>
+                      <p class="card-text internal-tabs-v2__card-text internal-tabs-v2__card-text--route d-flex flex-wrap align-items-center gap-2 m-0">
                         <span>Anchorage</span>
                         <i data-lucide="arrow-right" aria-hidden="true"></i>
                         <span>Seward</span>
                       </p>
                     </div>
                   </li>
-                  <li class="internal-tabs-v2__card">
-                    <span class="internal-tabs-v2__card-icon" aria-hidden="true">
+                  <li class="card internal-tabs-v2__card rounded-4 border-0 text-reset">
+                    <span class="internal-tabs-v2__card-icon d-inline-flex flex-shrink-0 justify-content-center align-items-center"
+                        aria-hidden="true">
                       <i data-lucide="clock"></i>
                     </span>
-                    <div class="internal-tabs-v2__card-copy">
-                      <p class="internal-tabs-v2__card-title">Duration</p>
-                      <p class="internal-tabs-v2__card-text">4.5 hours</p>
+                    <div class="internal-tabs-v2__card-copy d-flex flex-column">
+                      <p class="card-title internal-tabs-v2__card-title m-0 fw-semibold">Duration</p>
+                      <p class="card-text internal-tabs-v2__card-text m-0">4.5 hours</p>
                     </div>
                   </li>
-                  <li class="internal-tabs-v2__card">
-                    <span class="internal-tabs-v2__card-icon" aria-hidden="true">
+                  <li class="card internal-tabs-v2__card rounded-4 border-0 text-reset">
+                    <span class="internal-tabs-v2__card-icon d-inline-flex flex-shrink-0 justify-content-center align-items-center"
+                        aria-hidden="true">
                       <i data-lucide="circle-dollar-sign"></i>
                     </span>
-                    <div class="internal-tabs-v2__card-copy">
-                      <p class="internal-tabs-v2__card-title">Fare starts from</p>
-                      <p class="internal-tabs-v2__card-text">$103</p>
+                    <div class="internal-tabs-v2__card-copy d-flex flex-column">
+                      <p class="card-title internal-tabs-v2__card-title m-0 fw-semibold">Fare starts from</p>
+                      <p class="card-text internal-tabs-v2__card-text m-0">$103</p>
                     </div>
                   </li>
                 </ul>
-                <div class="btn-wrapper">
-                  <a href="#" class="btn btn-primary">Buy tickets</a>
-                  <a href="#" class="btn btn-outline-light">View fare details</a>
+
+                <!-- Actions -->
+                <div class="btn-wrapper d-flex flex-wrap align-items-center">
+                  <a class="btn btn-primary" href="#">Buy tickets</a>
+                  <a class="btn btn-outline-light" href="#">View fare details</a>
                 </div>
               </div>
-              <figure class="internal-tabs-v2__media" aria-hidden="true">
-                <img src="../assets/images/carousel-img/carousel-image-1.jpg" alt="" decoding="async"
-                  fetchpriority="high">
+
+              <!-- Photo -->
+              <figure class="internal-tabs-v2__media overflow-hidden m-0 rounded-4" aria-hidden="true">
+                <img class="d-block h-100 w-100 object-fit-cover user-select-none"
+                    src="../assets/images/carousel-img/carousel-image-1.jpg" alt="" decoding="async" fetchpriority="high">
               </figure>
             </div>
           </article>
 
+          <!-- Panel 2 -->
           <article class="route-panel" role="tabpanel" aria-label="Denali Star" data-route-panel hidden>
-            <div class="internal-tabs-v2__intro">
+            <div class="internal-tabs-v2__intro d-flex flex-column text-white">
               <h2>Denali Star</h2>
-              <p>Ride toward Alaska&rsquo;s highest peak</p>
+              <p class="m-0 fs-6 lh-base">Ride toward Alaska&rsquo;s highest peak</p>
             </div>
-            <div class="internal-tabs-v2__panel">
-              <div class="internal-tabs-v2__body">
-                <p class="internal-tabs-v2__lead">
+            <div class="internal-tabs-v2__panel d-grid align-items-start">
+              <div class="internal-tabs-v2__body d-flex flex-column gap-4">
+                <p class="internal-tabs-v2__lead m-0 fs-6 lh-base">
                   Anchorage to Fairbanks with optional Denali stopovers and mountain views.
                 </p>
-                <ul class="internal-tabs-v2__cards" role="list">
-                  <li class="internal-tabs-v2__card">
-                    <span class="internal-tabs-v2__card-icon" aria-hidden="true">
+
+                <!-- Route facts -->
+                <ul class="list-unstyled internal-tabs-v2__cards d-grid gap-3 m-0" role="list">
+                  <li class="card internal-tabs-v2__card rounded-4 border-0 text-reset">
+                    <span class="internal-tabs-v2__card-icon d-inline-flex flex-shrink-0 justify-content-center align-items-center"
+                        aria-hidden="true">
                       <i data-lucide="calendar"></i>
                     </span>
-                    <div class="internal-tabs-v2__card-copy">
-                      <p class="internal-tabs-v2__card-title">Operating season</p>
-                      <p class="internal-tabs-v2__card-text">Mid-May to mid-September</p>
+                    <div class="internal-tabs-v2__card-copy d-flex flex-column">
+                      <p class="card-title internal-tabs-v2__card-title m-0 fw-semibold">Operating season</p>
+                      <p class="card-text internal-tabs-v2__card-text m-0">Mid-May to mid-September</p>
                     </div>
                   </li>
-                  <li class="internal-tabs-v2__card">
-                    <span class="internal-tabs-v2__card-icon" aria-hidden="true">
+                  <li class="card internal-tabs-v2__card rounded-4 border-0 text-reset">
+                    <span class="internal-tabs-v2__card-icon d-inline-flex flex-shrink-0 justify-content-center align-items-center"
+                        aria-hidden="true">
                       <i data-lucide="route"></i>
                     </span>
-                    <div class="internal-tabs-v2__card-copy">
-                      <p class="internal-tabs-v2__card-title">Route</p>
-                      <p class="internal-tabs-v2__card-text internal-tabs-v2__card-text--route">
+                    <div class="internal-tabs-v2__card-copy d-flex flex-column">
+                      <p class="card-title internal-tabs-v2__card-title m-0 fw-semibold">Route</p>
+                      <p class="card-text internal-tabs-v2__card-text internal-tabs-v2__card-text--route d-flex flex-wrap align-items-center gap-2 m-0">
                         <span>Anchorage</span>
                         <i data-lucide="arrow-right" aria-hidden="true"></i>
                         <span>Fairbanks</span>
                       </p>
                     </div>
                   </li>
-                  <li class="internal-tabs-v2__card">
-                    <span class="internal-tabs-v2__card-icon" aria-hidden="true">
+                  <li class="card internal-tabs-v2__card rounded-4 border-0 text-reset">
+                    <span class="internal-tabs-v2__card-icon d-inline-flex flex-shrink-0 justify-content-center align-items-center"
+                        aria-hidden="true">
                       <i data-lucide="clock"></i>
                     </span>
-                    <div class="internal-tabs-v2__card-copy">
-                      <p class="internal-tabs-v2__card-title">Duration</p>
-                      <p class="internal-tabs-v2__card-text">About 12 hours</p>
+                    <div class="internal-tabs-v2__card-copy d-flex flex-column">
+                      <p class="card-title internal-tabs-v2__card-title m-0 fw-semibold">Duration</p>
+                      <p class="card-text internal-tabs-v2__card-text m-0">About 12 hours</p>
                     </div>
                   </li>
-                  <li class="internal-tabs-v2__card">
-                    <span class="internal-tabs-v2__card-icon" aria-hidden="true">
+                  <li class="card internal-tabs-v2__card rounded-4 border-0 text-reset">
+                    <span class="internal-tabs-v2__card-icon d-inline-flex flex-shrink-0 justify-content-center align-items-center"
+                        aria-hidden="true">
                       <i data-lucide="circle-dollar-sign"></i>
                     </span>
-                    <div class="internal-tabs-v2__card-copy">
-                      <p class="internal-tabs-v2__card-title">Fare starts from</p>
-                      <p class="internal-tabs-v2__card-text">$189</p>
+                    <div class="internal-tabs-v2__card-copy d-flex flex-column">
+                      <p class="card-title internal-tabs-v2__card-title m-0 fw-semibold">Fare starts from</p>
+                      <p class="card-text internal-tabs-v2__card-text m-0">$189</p>
                     </div>
                   </li>
                 </ul>
-                <div class="btn-wrapper">
-                  <a href="#" class="btn btn-primary">Buy tickets</a>
-                  <a href="#" class="btn btn-outline-light">View fare details</a>
+
+                <!-- Actions -->
+                <div class="btn-wrapper d-flex flex-wrap align-items-center">
+                  <a class="btn btn-primary" href="#">Buy tickets</a>
+                  <a class="btn btn-outline-light" href="#">View fare details</a>
                 </div>
               </div>
-              <figure class="internal-tabs-v2__media" aria-hidden="true">
-                <img src="../assets/images/carousel-img/carousel-image-2.jpg" alt="" decoding="async" loading="lazy">
+
+              <!-- Photo -->
+              <figure class="internal-tabs-v2__media overflow-hidden m-0 rounded-4" aria-hidden="true">
+                <img class="d-block h-100 w-100 object-fit-cover user-select-none"
+                    src="../assets/images/carousel-img/carousel-image-2.jpg" alt="" decoding="async" loading="lazy">
               </figure>
             </div>
           </article>
 
+          <!-- Panel 3 -->
           <article class="route-panel" role="tabpanel" aria-label="Glacier Discovery" data-route-panel hidden>
-            <div class="internal-tabs-v2__intro">
+            <div class="internal-tabs-v2__intro d-flex flex-column text-white">
               <h2>Glacier Discovery</h2>
-              <p>Day trips into glacier country</p>
+              <p class="m-0 fs-6 lh-base">Day trips into glacier country</p>
             </div>
-            <div class="internal-tabs-v2__panel">
-              <div class="internal-tabs-v2__body">
-                <p class="internal-tabs-v2__lead">
+            <div class="internal-tabs-v2__panel d-grid align-items-start">
+              <div class="internal-tabs-v2__body d-flex flex-column gap-4">
+                <p class="internal-tabs-v2__lead m-0 fs-6 lh-base">
                   Day trips to glacier viewpoints and trailheads with same-day return options.
                 </p>
-                <ul class="internal-tabs-v2__cards" role="list">
-                  <li class="internal-tabs-v2__card">
-                    <span class="internal-tabs-v2__card-icon" aria-hidden="true">
+
+                <!-- Route facts -->
+                <ul class="list-unstyled internal-tabs-v2__cards d-grid gap-3 m-0" role="list">
+                  <li class="card internal-tabs-v2__card rounded-4 border-0 text-reset">
+                    <span class="internal-tabs-v2__card-icon d-inline-flex flex-shrink-0 justify-content-center align-items-center"
+                        aria-hidden="true">
                       <i data-lucide="calendar"></i>
                     </span>
-                    <div class="internal-tabs-v2__card-copy">
-                      <p class="internal-tabs-v2__card-title">Operating season</p>
-                      <p class="internal-tabs-v2__card-text">Late May to mid-September</p>
+                    <div class="internal-tabs-v2__card-copy d-flex flex-column">
+                      <p class="card-title internal-tabs-v2__card-title m-0 fw-semibold">Operating season</p>
+                      <p class="card-text internal-tabs-v2__card-text m-0">Late May to mid-September</p>
                     </div>
                   </li>
-                  <li class="internal-tabs-v2__card">
-                    <span class="internal-tabs-v2__card-icon" aria-hidden="true">
+                  <li class="card internal-tabs-v2__card rounded-4 border-0 text-reset">
+                    <span class="internal-tabs-v2__card-icon d-inline-flex flex-shrink-0 justify-content-center align-items-center"
+                        aria-hidden="true">
                       <i data-lucide="route"></i>
                     </span>
-                    <div class="internal-tabs-v2__card-copy">
-                      <p class="internal-tabs-v2__card-title">Route</p>
-                      <p class="internal-tabs-v2__card-text internal-tabs-v2__card-text--route">
+                    <div class="internal-tabs-v2__card-copy d-flex flex-column">
+                      <p class="card-title internal-tabs-v2__card-title m-0 fw-semibold">Route</p>
+                      <p class="card-text internal-tabs-v2__card-text internal-tabs-v2__card-text--route d-flex flex-wrap align-items-center gap-2 m-0">
                         <span>Anchorage</span>
                         <i data-lucide="arrow-right" aria-hidden="true"></i>
                         <span>Grandview</span>
                       </p>
                     </div>
                   </li>
-                  <li class="internal-tabs-v2__card">
-                    <span class="internal-tabs-v2__card-icon" aria-hidden="true">
+                  <li class="card internal-tabs-v2__card rounded-4 border-0 text-reset">
+                    <span class="internal-tabs-v2__card-icon d-inline-flex flex-shrink-0 justify-content-center align-items-center"
+                        aria-hidden="true">
                       <i data-lucide="clock"></i>
                     </span>
-                    <div class="internal-tabs-v2__card-copy">
-                      <p class="internal-tabs-v2__card-title">Duration</p>
-                      <p class="internal-tabs-v2__card-text">Full-day outing</p>
+                    <div class="internal-tabs-v2__card-copy d-flex flex-column">
+                      <p class="card-title internal-tabs-v2__card-title m-0 fw-semibold">Duration</p>
+                      <p class="card-text internal-tabs-v2__card-text m-0">Full-day outing</p>
                     </div>
                   </li>
-                  <li class="internal-tabs-v2__card">
-                    <span class="internal-tabs-v2__card-icon" aria-hidden="true">
+                  <li class="card internal-tabs-v2__card rounded-4 border-0 text-reset">
+                    <span class="internal-tabs-v2__card-icon d-inline-flex flex-shrink-0 justify-content-center align-items-center"
+                        aria-hidden="true">
                       <i data-lucide="circle-dollar-sign"></i>
                     </span>
-                    <div class="internal-tabs-v2__card-copy">
-                      <p class="internal-tabs-v2__card-title">Fare starts from</p>
-                      <p class="internal-tabs-v2__card-text">$98</p>
+                    <div class="internal-tabs-v2__card-copy d-flex flex-column">
+                      <p class="card-title internal-tabs-v2__card-title m-0 fw-semibold">Fare starts from</p>
+                      <p class="card-text internal-tabs-v2__card-text m-0">$98</p>
                     </div>
                   </li>
                 </ul>
-                <div class="btn-wrapper">
-                  <a href="#" class="btn btn-primary">Buy tickets</a>
-                  <a href="#" class="btn btn-outline-light">View fare details</a>
+
+                <!-- Actions -->
+                <div class="btn-wrapper d-flex flex-wrap align-items-center">
+                  <a class="btn btn-primary" href="#">Buy tickets</a>
+                  <a class="btn btn-outline-light" href="#">View fare details</a>
                 </div>
               </div>
-              <figure class="internal-tabs-v2__media" aria-hidden="true">
-                <img src="../assets/images/carousel-img/carousel-image-3.jpg" alt="" decoding="async" loading="lazy">
+
+              <!-- Photo -->
+              <figure class="internal-tabs-v2__media overflow-hidden m-0 rounded-4" aria-hidden="true">
+                <img class="d-block h-100 w-100 object-fit-cover user-select-none"
+                    src="../assets/images/carousel-img/carousel-image-3.jpg" alt="" decoding="async" loading="lazy">
               </figure>
             </div>
           </article>
 
+          <!-- Panel 4 -->
           <article class="route-panel" role="tabpanel" aria-label="Hurricane Turn" data-route-panel hidden>
-            <div class="internal-tabs-v2__intro">
+            <div class="internal-tabs-v2__intro d-flex flex-column text-white">
               <h2>Hurricane Turn</h2>
-              <p>Flag-stop adventure into the backcountry</p>
+              <p class="m-0 fs-6 lh-base">Flag-stop adventure into the backcountry</p>
             </div>
-            <div class="internal-tabs-v2__panel">
-              <div class="internal-tabs-v2__body">
-                <p class="internal-tabs-v2__lead">
+            <div class="internal-tabs-v2__panel d-grid align-items-start">
+              <div class="internal-tabs-v2__body d-flex flex-column gap-4">
+                <p class="internal-tabs-v2__lead m-0 fs-6 lh-base">
                   Flag-stop service for remote cabins and trailheads between Talkeetna and Hurricane Gulch.
                 </p>
-                <ul class="internal-tabs-v2__cards" role="list">
-                  <li class="internal-tabs-v2__card">
-                    <span class="internal-tabs-v2__card-icon" aria-hidden="true">
+
+                <!-- Route facts -->
+                <ul class="list-unstyled internal-tabs-v2__cards d-grid gap-3 m-0" role="list">
+                  <li class="card internal-tabs-v2__card rounded-4 border-0 text-reset">
+                    <span class="internal-tabs-v2__card-icon d-inline-flex flex-shrink-0 justify-content-center align-items-center"
+                        aria-hidden="true">
                       <i data-lucide="calendar"></i>
                     </span>
-                    <div class="internal-tabs-v2__card-copy">
-                      <p class="internal-tabs-v2__card-title">Operating season</p>
-                      <p class="internal-tabs-v2__card-text">Year-round (select days)</p>
+                    <div class="internal-tabs-v2__card-copy d-flex flex-column">
+                      <p class="card-title internal-tabs-v2__card-title m-0 fw-semibold">Operating season</p>
+                      <p class="card-text internal-tabs-v2__card-text m-0">Year-round (select days)</p>
                     </div>
                   </li>
-                  <li class="internal-tabs-v2__card">
-                    <span class="internal-tabs-v2__card-icon" aria-hidden="true">
+                  <li class="card internal-tabs-v2__card rounded-4 border-0 text-reset">
+                    <span class="internal-tabs-v2__card-icon d-inline-flex flex-shrink-0 justify-content-center align-items-center"
+                        aria-hidden="true">
                       <i data-lucide="route"></i>
                     </span>
-                    <div class="internal-tabs-v2__card-copy">
-                      <p class="internal-tabs-v2__card-title">Route</p>
-                      <p class="internal-tabs-v2__card-text internal-tabs-v2__card-text--route">
+                    <div class="internal-tabs-v2__card-copy d-flex flex-column">
+                      <p class="card-title internal-tabs-v2__card-title m-0 fw-semibold">Route</p>
+                      <p class="card-text internal-tabs-v2__card-text internal-tabs-v2__card-text--route d-flex flex-wrap align-items-center gap-2 m-0">
                         <span>Talkeetna</span>
                         <i data-lucide="arrow-right" aria-hidden="true"></i>
                         <span>Hurricane</span>
                       </p>
                     </div>
                   </li>
-                  <li class="internal-tabs-v2__card">
-                    <span class="internal-tabs-v2__card-icon" aria-hidden="true">
+                  <li class="card internal-tabs-v2__card rounded-4 border-0 text-reset">
+                    <span class="internal-tabs-v2__card-icon d-inline-flex flex-shrink-0 justify-content-center align-items-center"
+                        aria-hidden="true">
                       <i data-lucide="clock"></i>
                     </span>
-                    <div class="internal-tabs-v2__card-copy">
-                      <p class="internal-tabs-v2__card-title">Duration</p>
-                      <p class="internal-tabs-v2__card-text">About 5.5 hours</p>
+                    <div class="internal-tabs-v2__card-copy d-flex flex-column">
+                      <p class="card-title internal-tabs-v2__card-title m-0 fw-semibold">Duration</p>
+                      <p class="card-text internal-tabs-v2__card-text m-0">About 5.5 hours</p>
                     </div>
                   </li>
-                  <li class="internal-tabs-v2__card">
-                    <span class="internal-tabs-v2__card-icon" aria-hidden="true">
+                  <li class="card internal-tabs-v2__card rounded-4 border-0 text-reset">
+                    <span class="internal-tabs-v2__card-icon d-inline-flex flex-shrink-0 justify-content-center align-items-center"
+                        aria-hidden="true">
                       <i data-lucide="circle-dollar-sign"></i>
                     </span>
-                    <div class="internal-tabs-v2__card-copy">
-                      <p class="internal-tabs-v2__card-title">Fare starts from</p>
-                      <p class="internal-tabs-v2__card-text">$108</p>
+                    <div class="internal-tabs-v2__card-copy d-flex flex-column">
+                      <p class="card-title internal-tabs-v2__card-title m-0 fw-semibold">Fare starts from</p>
+                      <p class="card-text internal-tabs-v2__card-text m-0">$108</p>
                     </div>
                   </li>
                 </ul>
-                <div class="btn-wrapper">
-                  <a href="#" class="btn btn-primary">Buy tickets</a>
-                  <a href="#" class="btn btn-outline-light">View fare details</a>
+
+                <!-- Actions -->
+                <div class="btn-wrapper d-flex flex-wrap align-items-center">
+                  <a class="btn btn-primary" href="#">Buy tickets</a>
+                  <a class="btn btn-outline-light" href="#">View fare details</a>
                 </div>
               </div>
-              <figure class="internal-tabs-v2__media" aria-hidden="true">
-                <img src="../assets/images/carousel-img/carousel-image-4.jpg" alt="" decoding="async" loading="lazy">
+
+              <!-- Photo -->
+              <figure class="internal-tabs-v2__media overflow-hidden m-0 rounded-4" aria-hidden="true">
+                <img class="d-block h-100 w-100 object-fit-cover user-select-none"
+                    src="../assets/images/carousel-img/carousel-image-4.jpg" alt="" decoding="async" loading="lazy">
               </figure>
             </div>
           </article>
 
+          <!-- Panel 5 -->
           <article class="route-panel" role="tabpanel" aria-label="Aurora Winter" data-route-panel hidden>
-            <div class="internal-tabs-v2__intro">
+            <div class="internal-tabs-v2__intro d-flex flex-column text-white">
               <h2>Aurora Winter</h2>
-              <p>Winter rails under northern lights</p>
+              <p class="m-0 fs-6 lh-base">Winter rails under northern lights</p>
             </div>
-            <div class="internal-tabs-v2__panel">
-              <div class="internal-tabs-v2__body">
-                <p class="internal-tabs-v2__lead">
+            <div class="internal-tabs-v2__panel d-grid align-items-start">
+              <div class="internal-tabs-v2__body d-flex flex-column gap-4">
+                <p class="internal-tabs-v2__lead m-0 fs-6 lh-base">
                   Winter service focused on aurora viewing between Anchorage and Fairbanks.
                 </p>
-                <ul class="internal-tabs-v2__cards" role="list">
-                  <li class="internal-tabs-v2__card">
-                    <span class="internal-tabs-v2__card-icon" aria-hidden="true">
+
+                <!-- Route facts -->
+                <ul class="list-unstyled internal-tabs-v2__cards d-grid gap-3 m-0" role="list">
+                  <li class="card internal-tabs-v2__card rounded-4 border-0 text-reset">
+                    <span class="internal-tabs-v2__card-icon d-inline-flex flex-shrink-0 justify-content-center align-items-center"
+                        aria-hidden="true">
                       <i data-lucide="calendar"></i>
                     </span>
-                    <div class="internal-tabs-v2__card-copy">
-                      <p class="internal-tabs-v2__card-title">Operating season</p>
-                      <p class="internal-tabs-v2__card-text">September to May</p>
+                    <div class="internal-tabs-v2__card-copy d-flex flex-column">
+                      <p class="card-title internal-tabs-v2__card-title m-0 fw-semibold">Operating season</p>
+                      <p class="card-text internal-tabs-v2__card-text m-0">September to May</p>
                     </div>
                   </li>
-                  <li class="internal-tabs-v2__card">
-                    <span class="internal-tabs-v2__card-icon" aria-hidden="true">
+                  <li class="card internal-tabs-v2__card rounded-4 border-0 text-reset">
+                    <span class="internal-tabs-v2__card-icon d-inline-flex flex-shrink-0 justify-content-center align-items-center"
+                        aria-hidden="true">
                       <i data-lucide="route"></i>
                     </span>
-                    <div class="internal-tabs-v2__card-copy">
-                      <p class="internal-tabs-v2__card-title">Route</p>
-                      <p class="internal-tabs-v2__card-text internal-tabs-v2__card-text--route">
+                    <div class="internal-tabs-v2__card-copy d-flex flex-column">
+                      <p class="card-title internal-tabs-v2__card-title m-0 fw-semibold">Route</p>
+                      <p class="card-text internal-tabs-v2__card-text internal-tabs-v2__card-text--route d-flex flex-wrap align-items-center gap-2 m-0">
                         <span>Anchorage</span>
                         <i data-lucide="arrow-right" aria-hidden="true"></i>
                         <span>Fairbanks</span>
                       </p>
                     </div>
                   </li>
-                  <li class="internal-tabs-v2__card">
-                    <span class="internal-tabs-v2__card-icon" aria-hidden="true">
+                  <li class="card internal-tabs-v2__card rounded-4 border-0 text-reset">
+                    <span class="internal-tabs-v2__card-icon d-inline-flex flex-shrink-0 justify-content-center align-items-center"
+                        aria-hidden="true">
                       <i data-lucide="clock"></i>
                     </span>
-                    <div class="internal-tabs-v2__card-copy">
-                      <p class="internal-tabs-v2__card-title">Duration</p>
-                      <p class="internal-tabs-v2__card-text">Overnight options</p>
+                    <div class="internal-tabs-v2__card-copy d-flex flex-column">
+                      <p class="card-title internal-tabs-v2__card-title m-0 fw-semibold">Duration</p>
+                      <p class="card-text internal-tabs-v2__card-text m-0">Overnight options</p>
                     </div>
                   </li>
-                  <li class="internal-tabs-v2__card">
-                    <span class="internal-tabs-v2__card-icon" aria-hidden="true">
+                  <li class="card internal-tabs-v2__card rounded-4 border-0 text-reset">
+                    <span class="internal-tabs-v2__card-icon d-inline-flex flex-shrink-0 justify-content-center align-items-center"
+                        aria-hidden="true">
                       <i data-lucide="circle-dollar-sign"></i>
                     </span>
-                    <div class="internal-tabs-v2__card-copy">
-                      <p class="internal-tabs-v2__card-title">Fare starts from</p>
-                      <p class="internal-tabs-v2__card-text">$229</p>
+                    <div class="internal-tabs-v2__card-copy d-flex flex-column">
+                      <p class="card-title internal-tabs-v2__card-title m-0 fw-semibold">Fare starts from</p>
+                      <p class="card-text internal-tabs-v2__card-text m-0">$229</p>
                     </div>
                   </li>
                 </ul>
-                <div class="btn-wrapper">
-                  <a href="#" class="btn btn-primary">Buy tickets</a>
-                  <a href="#" class="btn btn-outline-light">View fare details</a>
+
+                <!-- Actions -->
+                <div class="btn-wrapper d-flex flex-wrap align-items-center">
+                  <a class="btn btn-primary" href="#">Buy tickets</a>
+                  <a class="btn btn-outline-light" href="#">View fare details</a>
                 </div>
               </div>
-              <figure class="internal-tabs-v2__media" aria-hidden="true">
-                <img src="../assets/images/carousel-img/carousel-image.jpg" alt="" decoding="async" loading="lazy">
+
+              <!-- Photo -->
+              <figure class="internal-tabs-v2__media overflow-hidden m-0 rounded-4" aria-hidden="true">
+                <img class="d-block h-100 w-100 object-fit-cover user-select-none"
+                    src="../assets/images/carousel-img/carousel-image.jpg" alt="" decoding="async" loading="lazy">
               </figure>
             </div>
           </article>
-
         </div>
       </div>
     </section>
