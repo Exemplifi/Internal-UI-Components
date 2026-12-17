@@ -163,7 +163,7 @@ import $ from "jquery";
         } else {
           // Create empty cells for past/future month dates
           const emptyElement = $(`
-                <div class="ex-calendar-day ex-calendar-day-empty"
+                <div class="ex-calendar-day ex-calendar-day-empty position-relative d-flex flex-column justify-content-center align-items-center h-100"
                      role="gridcell">
                 </div>
               `);
@@ -189,7 +189,8 @@ import $ from "jquery";
       const month = date.getMonth();
       const year = date.getFullYear();
 
-      let classes = "ex-calendar-day";
+      let classes =
+        "ex-calendar-day position-relative d-flex flex-column justify-content-center align-items-center h-100";
       let ariaLabel = `${date.toLocaleDateString("en-US", {
         month: "long",
         day: "numeric",
@@ -224,10 +225,10 @@ import $ from "jquery";
                      data-day="${day}"
                      data-month="${month}"
                      data-year="${year}">
-                    <span class="ex-calendar-day-number">${day}</span>
+                    <span class="ex-calendar-day-number d-flex justify-content-center align-items-center fw-medium text-center">${day}</span>
                     ${
                       options.hasEvents
-                        ? '<div class="ex-calendar-day-indicator"></div>'
+                        ? '<div class="ex-calendar-day-indicator position-absolute start-50 translate-middle-x rounded-circle"></div>'
                         : ""
                     }
                 </div>

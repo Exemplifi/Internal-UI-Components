@@ -2,7 +2,7 @@
 
 VVTA **Specialized Services** stacked sticky cards, named Stacked Cards in this kit.
 
-**Live demo:** [src/htmls/stacked-cards.html](../../src/htmls/stacked-cards.html)
+**Live demo:** [src/htmls/banner-v1.html](../../src/htmls/banner-v1.html)
 
 Source: `Client-VVTA` `html_mockups/src/htmls/components/specialized-services.html`.
 
@@ -14,7 +14,7 @@ For repository setup and builds, see the root [README.md](../../README.md) and [
 
 | File | Role |
 |------|------|
-| `src/htmls/stacked-cards.html` | Standalone demo |
+| `src/htmls/banner-v1.html` | Standalone demo |
 | `src/assets/scss/components/_stacked-cards.scss` | Styles |
 | `src/assets/js/stacked-cards.js` | Sticky stack + heading chevron |
 | `src/assets/js/main.js` | `import "./stacked-cards.js";` |

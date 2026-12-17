@@ -58,7 +58,7 @@ Demos under `src/htmls/` use relative paths to **`../assets/dist/style.min.css`*
 
 ## Adding or changing a pattern
 
-1. **Demo** — Add or edit `src/htmls/*.html` (copy head/link/script pattern from an existing demo).  
+1. **Demo** — Add or edit `src/htmls/*.html` (copy the head, comment block and script pattern from an existing demo). Use Bootstrap classes first; see [Bootstrap first](./components.md#bootstrap-first).  
 2. **Styles** — Add `src/assets/scss/components/_your-partial.scss` and `@import "your-partial";` in `components/_components.scss` (import name without `_` or `.scss`).  
 3. **Script** — Add `src/assets/js/your.js` and `import "./your.js";` in `main.js`.  
 4. **Hub** — Add a card in root `index.html`.  

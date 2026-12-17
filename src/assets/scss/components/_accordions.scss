@@ -1,18 +1,15 @@
-// Accordion - v1
-
-// Accordion Component Styles (v1)
-
-.accordion-section {
-  background: #fff;
-}
-
-.accordion--v1 {
-  width: 100%;
-}
+// =============================================================================
+// Accordions v1, v3 and v4
+// Demo:  accordion.html, accordions-v3.html, accordions-v4.html
+// JS:    Bootstrap Collapse (v1), internal-accordion.js (v3 / v4)
+// Note:  v2 (nested) lives in _nested-accordian.scss.
+//
+// Layout, spacing and alignment use Bootstrap utilities in the markup. This file
+// holds only what Bootstrap can't express: brand colours, type, sizes and states.
+// =============================================================================
 
 .accordion__item {
   background: #F4F9FF;
-  border-radius: 8px;
   padding: 20px 40px;
   box-shadow: 0 2px 8px rgba(49, 68, 89, 0.04);
   transition: box-shadow 0.2s;
@@ -29,22 +26,15 @@
 
 .accordion__question {
   font-family: 'Inter', sans-serif;
-  font-weight: 600;
   font-size: 20px;
   line-height: 1.21;
   color: #3F5773;
   letter-spacing: 0.03em;
-  text-align: left;
 }
 
 .accordion__icon {
-  display: flex;
-  align-items: center;
-  justify-content: center;
   width: 24px;
   height: 24px;
-  background: #fff;
-  border-radius: 50%;
   box-shadow: 0 1px 2px rgba(49, 68, 89, 0.06);
 }
 
@@ -52,153 +42,21 @@
   .accordion__item {
     padding: 16px 20px;
   }
+
   .accordion__question {
     font-size: 16px;
   }
 }
+
 @media (max-width: 600px) {
   .accordion__item {
     padding: 12px 8px;
   }
+
   .accordion__question {
     font-size: 14px;
   }
 }
-
-
-// Accordion - v1.1
-
-
-
-
-
-
-
-
-
-             /* Accordian Nested Start */
-             .hco-accordian-neasted {
-               padding: 5rem 0;
-               background-color: #ffffff;
-             }
-             .hco-accordian-item {
-               border: 1px solid lightgrey;
-             padding: 16px;
-             border-radius: 8px;
-             margin-bottom: 1.5rem;
-             }
-             .hco-accordian-content {
-               margin-top: 1rem;
-             }
-             .hco-accordian-header {
-               display: flex;
-               align-items: center;
-               justify-content: space-between;
-               gap: 1rem;
-               /* margin-bottom: 2rem; */
-             }
-             .hco-accordian-header h2 {
-               margin: 0;
-               font-size: 24px;
-               text-transform: none;
-               font-weight: 600;
-             }
-             .hco-accordian-title {
-               /* margin-bottom: 2rem; */
-             }
-             .hco-accordian-toggle{
-               border-radius: 50%;
-               width: 3rem;
-               height: 3rem;
-               border: 1px solid lightgray;
-               background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23212529'%3e%3cpath fill-rule='evenodd' d='M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
-               background-size: 1.5rem;
-               background-position: 0.75rem center;
-               background-repeat: no-repeat;
-               transition: transform 0.3s ease-in-out;
-             }
-
-             .hco-accordian-toggle[aria-expanded="true"] {
-               transform: rotate(90deg);
-             }
-
-
-             .hco-accordian-nested {
-               margin-top: 1rem;
-             }
-             .hco-accordian-item .accordion-item {
-               border: 1px solid #e0e0e0;
-               border-radius: 0.5rem;
-               margin-bottom: 1rem;
-               &:last-child {
-                 margin-bottom: 0;
-               }
-             }
-             .hco-accordian-item .accordion-item .accordion-button{
-               font-size: 1.25rem;
-               color: #000000;
-               box-shadow: none !important;
-               background-color: #f4f4f4;
-               border-top-left-radius: 0.5rem;
-               border-top-right-radius: 0.5rem;
-               padding: 1rem;
-               line-height: 1;
-               font-weight: 500;
-             }
-             .hco-accordian-item .accordion-item .accordion-body p {
-               font-size: 1.25rem;
-               line-height: 1.5;
-               color: #000000;
-               margin-bottom: 0;
-               font-weight: 400;
-             }
-             .hco-accordian-item .accordion-item .accordion-body h4 {
-               font-size: 1.25rem;
-               font-weight: 600;
-               line-height: 1.5;
-               color: #000000;
-               margin-bottom: 0.5rem;
-             }
-
-             .hco-accordian-item .accordion-item .accordion-button[aria-expanded="false"] {
-             border-radius: 0.5rem !important;
-             }
-             .hco-accordian-item .accordion-item .accordion-header h2,
-             .hco-accordian-item .accordion-item .accordion-header h3 {
-               margin: 0;
-             }
-             .hco-accordian-item .accordion-item .accordion-button:focus-visible {
-               outline: -webkit-focus-ring-color auto 1px;
-             }
-             @media screen and (max-width: 767px) {
-               .hco-accordian-neasted {
-                 padding: 3rem 0.75rem;
-               }
-               .hco-accordian-title {
-                 margin-bottom: 1.5rem;
-               }
-               .hco-accordian-item{
-                 padding: 0.75rem;
-               }
-               .hco-accordian-item .accordion-item .accordion-button {
-                 font-size: 1.25rem;
-                 padding: 0.75rem;
-               }
-               .hco-accordian-item .accordion-item .accordion-body {
-                 padding: 1rem 0.75rem;
-               }
-               .hco-accordian-item .accordion-item .accordion-body p {
-                 font-size: 1rem;
-               }
-               .hco-accordian-toggle{
-                 width: 2.25rem;
-                 height: 2.25rem;
-                 background-size: 1.25rem;
-                 background-position: 9px center;
-                   flex: 0 0 2.25rem;
-               }
-             }
-             /* Accordian Nested End */
 
 // Accordion v3 / v4 — `.internal-accordion` (demos: accordions-v3.html, accordions-v4.html)
 
@@ -223,27 +81,15 @@ $internal-accordion-white-30: rgb(255 255 255 / 0.3);
 }
 
 @mixin internal-accordion-trigger-layout {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  width: 100%;
-  margin: 0;
-  border: 0;
   background: transparent;
   font: inherit;
   color: inherit;
-  text-align: left;
   cursor: pointer;
 
   @include internal-accordion-trigger-states;
 }
 
 @mixin internal-accordion-chevron-toggle($color) {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
   width: 2rem;
   height: 2rem;
   color: $color;
@@ -316,11 +162,6 @@ $internal-accordion-white-30: rgb(255 255 255 / 0.3);
     @include internal-accordion-heading-reset;
   }
 
-  .accordion-list {
-    display: flex;
-    flex-direction: column;
-  }
-
   .accordion-panel,
   .accordion-heading {
     scroll-margin-top: 1.5rem;
@@ -342,33 +183,21 @@ $internal-accordion-white-30: rgb(255 255 255 / 0.3);
     }
   }
 
-  .accordion-collapse-inner,
-  .accordion-group-collapse-inner {
-    overflow: hidden;
-  }
-
   // ── v3 — FAQ (primary-dark shell, white Q/A cards, chevron) ───────────────
   &.v3 {
     padding: 4rem 0;
 
     .accordion-wrapper {
-      border-radius: 1rem;
       background: $primary-dark;
-      overflow: hidden;
     }
 
     .accordion-group-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
       padding: 1.25rem;
       border-bottom: 1px solid transparent;
       transition: border-color $internal-accordion-duration $internal-accordion-ease;
 
       @media (min-width: 992px) {
         padding: 2rem;
-        gap: 1.5rem;
       }
     }
 
@@ -381,14 +210,6 @@ $internal-accordion-white-30: rgb(255 255 255 / 0.3);
     }
 
     .accordion-group-trigger {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-      margin: 0;
-      padding: 0;
-      border: 0;
-      background: transparent;
       font: inherit;
       line-height: 0;
       color: inherit;
@@ -424,20 +245,6 @@ $internal-accordion-white-30: rgb(255 255 255 / 0.3);
       }
     }
 
-    .accordion-list {
-      gap: 1rem;
-
-      @media (min-width: 992px) {
-        gap: 1.5rem;
-      }
-    }
-
-    .accordion-panel {
-      border-radius: 1rem;
-      background: $white;
-      overflow: hidden;
-    }
-
     .accordion-trigger {
       @include internal-accordion-trigger-layout;
       padding: 1.25rem;
@@ -453,7 +260,6 @@ $internal-accordion-white-30: rgb(255 255 255 / 0.3);
 
     .accordion-collapse-inner {
       margin-inline: 1.25rem;
-      padding-inline: 0;
 
       @media (min-width: 992px) {
         margin-inline: 2rem;
@@ -472,8 +278,6 @@ $internal-accordion-white-30: rgb(255 255 255 / 0.3);
     }
 
     .accordion-header-copy {
-      display: flex;
-      align-items: center;
       flex: 1;
       min-width: 0;
 
@@ -521,7 +325,6 @@ $internal-accordion-white-30: rgb(255 255 255 / 0.3);
 
     .section-header-wrapper {
       margin-bottom: 2.5rem;
-      text-align: center;
 
       :is(h1, h2) {
         @include internal-accordion-title-text(
@@ -542,13 +345,7 @@ $internal-accordion-white-30: rgb(255 255 255 / 0.3);
       }
     }
 
-    .accordion-list {
-      gap: 1.5rem;
-    }
-
     .accordion-panel {
-      border-radius: 1rem;
-      overflow: hidden;
       background: $primary-dark;
     }
 
@@ -565,14 +362,11 @@ $internal-accordion-white-30: rgb(255 255 255 / 0.3);
     .accordion-body {
       border-top: 1px solid transparent;
       transition: border-color $internal-accordion-duration $internal-accordion-ease;
-      display: flex;
-      flex-direction: column;
       gap: 1.5rem;
       background: $primary-dark;
       padding: 1.5rem 1.25rem 1.75rem;
 
       @media (min-width: 992px) {
-        flex-direction: row;
         gap: 2rem;
         padding: 2rem 2rem 2.5rem;
       }
@@ -583,8 +377,6 @@ $internal-accordion-white-30: rgb(255 255 255 / 0.3);
     }
 
     .accordion-header-copy {
-      display: flex;
-      align-items: center;
       flex: 1;
       min-width: 0;
 
@@ -598,28 +390,16 @@ $internal-accordion-white-30: rgb(255 255 255 / 0.3);
     }
 
     .media-wrapper {
-      flex-shrink: 0;
-      margin: 0;
-
       img {
-        display: block;
-        width: 100%;
         max-width: 19.1875rem;
         aspect-ratio: 307 / 306;
-        height: auto;
-        border-radius: 0.5rem;
-        object-fit: cover;
       }
     }
 
     .content-wrapper {
       flex: 1;
       min-width: 0;
-      display: flex;
-      flex-direction: column;
-      gap: 1.5rem;
       font-family: var(--body-font-family);
-      color: $white;
 
       p,
       ul,

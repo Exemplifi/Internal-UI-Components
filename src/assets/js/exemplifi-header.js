@@ -110,23 +110,8 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 
   function isVisible(element) {
-    const style = window.getComputedStyle(element);
-
-    // Check if it's visually hidden using .screen-only styles
-    const isScreenOnly =
-      style.position === "absolute" &&
-      style.width === "1px" &&
-      style.height === "1px" &&
-      style.margin === "-1px" &&
-      style.overflow === "hidden" &&
-      (style.clip === "rect(0px, 0px, 0px, 0px)" ||
-        style.clip === "rect(0 0 0 0)") &&
-      (style.clipPath === "inset(50%)" ||
-        style.clipPath === "inset(50% 50% 50% 50%)") &&
-      style.whiteSpace === "nowrap" &&
-      style.border === "0px none rgb(0, 0, 0)";
-
-    if (isScreenOnly) return false;
+    // Screen-reader-only elements are not part of the visible focus order
+    if (element.closest(".visually-hidden")) return false;
 
     // Default visibility check (non-zero layout)
     return !!(

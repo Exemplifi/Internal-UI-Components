@@ -1,391 +1,257 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Header Component v3</title>
-    <link rel="stylesheet" href="../assets/css/styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Header v3 — Exemplifi mega menu</title>
+  <link rel="stylesheet" href="../assets/dist/style.min.css">
 </head>
 <body>
+  <!--
+    Component: Header v3 (mega menu)
+    Styles:    src/assets/scss/components/_exemplifi-header.scss
+    Script:    src/assets/js/exemplifi-header.js, Bootstrap Collapse
+    Docs:      docs/components.md
+    Bootstrap: navbar, collapse, grid, card, flex and spacing utilities
+    Usage:     Copy the <header>.
+  -->
+  <header class="ex-header start-0" role="banner">
+    <nav class="navbar ex-navbar pt-3 pb-0 px-3 px-lg-0 px-xl-4" role="navigation" aria-label="Main navigation">
+      <!-- Top bar -->
+      <div class="ex-menu custom-container d-flex gap-3 gap-lg-5 w-100">
+        <!-- Logo -->
+        <a class="navbar-brand me-auto" href="#" aria-label="Exemplifi Home">
+          <img src="../assets/images/exemplifi-logo.svg" alt="Exemplifi Logo">
+        </a>
 
+        <!-- Search, desktop -->
+        <div class="search-box-desktop align-items-center" role="search">
+          <form class="search-form end-100 flex-row align-items-center p-1 bg-transparent">
+            <label class="visually-hidden" for="desktop-site-search">Search the site</label>
+            <input class="h-100 w-100 bg-transparent" type="search" id="desktop-site-search" name="search" aria-label="Site search">
+            <button class="position-absolute top-50 py-0 px-2 border-0 rounded-1" type="submit" aria-label="Submit search">
+              <img class="search-icon" src="../assets/images/search-icon-white.svg" alt="" aria-hidden="true">
+            </button>
+          </form>
+          <button class="search-btn" aria-label="Toggle search box" aria-expanded="false">
+            <img class="search-icon" src="../assets/images/search-icon-white.svg" alt="" aria-hidden="true">
+            <img class="close-icon" src="../assets/images/close-white.svg" alt="" aria-hidden="true">
+          </button>
+        </div>
 
+        <!-- Language picker -->
+        <div>
+          <label class="visually-hidden" for="language-select">Select language</label>
+          <select id="language-select" aria-label="Change language">
+            <option value="en">English</option>
+            <option value="fr">French</option>
+          </select>
+        </div>
 
-     <header class="ex-header" role="banner">
-          <nav
-            class="navbar ex-navbar"
-            role="navigation"
-            aria-label="Main navigation"
-          >
-            <!-- Main Navigation  -->
-            <div class="ex-menu custom-container">
-              <!-- Logo -->
-              <a class="navbar-brand" href="#" aria-label="Exemplifi Home">
-                <img src="../assets/images/exemplifi-logo.svg" alt="Exemplifi Logo" />
-              </a>
-              <!-- Logo End-->
+        <!-- Menu button -->
+        <button class="navbar-toggler py-0 px-2 border-0" type="button" data-bs-toggle="collapse" data-bs-target="#eX-navbarNav"
+            aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="eX-navbarNav">
+          <span class="navbar-toggler-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Toggle menu</span>
+        </button>
+      </div>
 
-              <!-- Desktop search -->
-              <div class="search-box-desktop" role="search">
-                <form class="search-form">
-                  <label for="desktop-site-search" class="screen-only"
-                    >Search the site</label
-                  >
-                  <input
-                    type="search"
-                    id="desktop-site-search"
-                    name="search"
-                    aria-label="Site search"
-                  />
-                  <button type="submit" aria-label="Submit search">
-                    <img
-                      class="search-icon"
-                      src="../assets/images/search-icon-white.svg"
-                      alt=""
-                      aria-hidden="true"
-                    />
-                  </button>
-                </form>
-                <button
-                  class="search-btn"
-                  aria-label="Toggle search box"
-                  aria-expanded="false"
-                >
-                  <img
-                    class="search-icon"
-                    src="../assets/images/search-icon-white.svg"
-                    alt=""
-                    aria-hidden="true"
-                  />
-                  <img
-                    class="close-icon"
-                    src="../assets/images/close-white.svg"
-                    alt=""
-                    aria-hidden="true"
-                  />
+      <!-- Mega menu -->
+      <div class="collapse navbar-collapse bg-white" id="eX-navbarNav" role="region" aria-label="Main menu content">
+        <div class="container custom-container">
+          <div class="row">
+            <!-- Search, mobile -->
+            <div class="search-box-mobile py-1 px-3" role="search">
+              <form class="search-form align-items-center">
+                <label class="visually-hidden" for="mobile-site-search">Search the site</label>
+                <input class="w-100 me-3 p-1 fs-6 border-0" type="search" id="mobile-site-search" placeholder="Search" aria-label="Site search">
+                <button class="d-flex align-items-center p-0 bg-transparent border-0" type="submit" aria-label="Submit search">
+                  <img class="search-icon" src="../assets/images/search-icon-white.svg" alt="" aria-hidden="true">
                 </button>
-              </div>
-              <!-- Desktop search End -->
-
-              <div class="language-switcher-wrap">
-                <label for="language-select" class="screen-only"
-                  >Select language</label
-                >
-                <select id="language-select" aria-label="Change language">
-                  <option value="en">English</option>
-                  <option value="fr">French</option>
-                </select>
-              </div>
-
-              <!-- Toggler Icon -->
-              <button
-                class="navbar-toggler"
-                type="button"
-                data-bs-toggle="collapse"
-                data-bs-target="#eX-navbarNav"
-                aria-label="Toggle navigation menu"
-                aria-expanded="false"
-                aria-controls="eX-navbarNav"
-              >
-                <span class="navbar-toggler-icon" aria-hidden="true"></span>
-                <span class="screen-only">Toggle menu</span>
-              </button>
-              <!-- Toggler Icon End -->
+              </form>
             </div>
-            <!-- Main Navigation End -->
 
-            <!-- Mega Menu Content -->
-            <div
-              class="collapse navbar-collapse"
-              id="eX-navbarNav"
-              role="region"
-              aria-label="Main menu content"
-            >
-              <div class="container custom-container">
-                <div class="row">
-                  <!-- Mobile Search -->
-                  <div class="search-box-mobile" role="search">
-                    <form class="search-form">
-                      <label for="mobile-site-search" class="screen-only"
-                        >Search the site</label
-                      >
-                      <input
-                        type="search"
-                        id="mobile-site-search"
-                        placeholder="Search"
-                        aria-label="Site search"
-                      />
-                      <button type="submit" aria-label="Submit search">
-                        <img
-                          class="search-icon"
-                          src="../assets/images/search-icon-white.svg"
-                          alt=""
-                          aria-hidden="true"
-                        />
-                      </button>
-                    </form>
-                  </div>
-                  <!-- Mobile Search End -->
-
-                  <div class="col-12 col-lg-9">
-                    <!-- Development Content -->
-                    <div class="row ex-dev-wrapper">
-                      <div
-                        class="col-12 heading-wrap"
-                        role="heading"
-                        aria-level="2"
-                      >
-                        <span
-                          class="label"
-                          role="button"
-                          tabindex="0"
-                          aria-expanded="true"
-                          >Web Development</span
-                        >
-                      </div>
-                      <div class="col-12 ex-menu-links-wrap">
-                        <div class="row">
-                          <div class="col-12 col-md-6 col-lg-4 card-wrap">
-                            <a
-                              href="#"
-                              class="card"
-                              aria-labelledby="design-dev-title design-dev-desc"
-                            >
-                              <div class="img-wrap">
-                                <img
-                                  src="../assets/images/development-card-img-1.png"
-                                  class="img-fluid"
-                                  alt=""
-                                  aria-hidden="true"
-                                />
-                              </div>
-                              <div class="content-wrap">
-                                <h5 id="design-dev-title">Design & development</h5>
-                                <p id="design-dev-desc">
-                                  Build a powerful, visually striking, and
-                                  feature-packed website.
-                                </p>
-                              </div>
-                            </a>
-                          </div>
-                          <div class="col-12 col-md-6 col-lg-8 card-wrap middle">
-                            <a
-                              href="#"
-                              class="card"
-                              aria-labelledby="redesign-title redesign-desc"
-                            >
-                              <div class="content-wrap">
-                                <h5 id="redesign-title">Website redesign</h5>
-                                <p id="redesign-desc">
-                                  Update your site's look, feel and functionalities
-                                  for the current business objective.
-                                </p>
-                              </div>
-                            </a>
-                            <a
-                              href="#"
-                              class="card"
-                              aria-labelledby="migration1-title migration1-desc"
-                            >
-                              <div class="content-wrap">
-                                <h5 id="migration1-title">Migration</h5>
-                                <p id="migration1-desc">
-                                  Outdated tech stack? Let's migrate your into the
-                                  most advanced one.
-                                </p>
-                              </div>
-                            </a>
-                            <a
-                              href="#"
-                              class="card"
-                              aria-labelledby="migration2-title migration2-desc"
-                            >
-                              <div class="content-wrap">
-                                <h5 id="migration2-title">Migration</h5>
-                                <p id="migration2-desc">
-                                  Outdated tech stack? Let's migrate your into the
-                                  most advanced one.
-                                </p>
-                              </div>
-                            </a>
-                            <a
-                              href="#"
-                              class="card"
-                              aria-labelledby="accessibility-title accessibility-desc"
-                            >
-                              <div class="content-wrap">
-                                <h5 id="accessibility-title">
-                                  Website accessibility
-                                </h5>
-                                <p id="accessibility-desc">
-                                  We ensure your website stays fully compliant with
-                                  all accessibility standards.
-                                </p>
-                              </div>
-                            </a>
-                          </div>
+            <div class="col-12 col-lg-9">
+              <!-- Web development links -->
+              <div class="row ex-dev-wrapper">
+                <div class="col-12 heading-wrap mb-4 p-0 px-lg-3" role="heading" aria-level="2">
+                  <span class="label d-flex mt-0 mt-lg-3 pt-0 pt-lg-4" role="button" tabindex="0" aria-expanded="true">Web Development</span>
+                </div>
+                <div class="col-12 ex-menu-links-wrap">
+                  <div class="row">
+                    <div class="col-12 col-md-6 col-lg-4 card-wrap">
+                      <a class="card h-100 py-2 px-3 p-lg-0 text-decoration-none rounded-0" href="#"
+                          aria-labelledby="design-dev-title design-dev-desc">
+                        <div class="img-wrap">
+                          <img class="img-fluid position-relative z-2 w-100" src="../assets/images/development-card-img-1.png"
+                              alt="" aria-hidden="true">
                         </div>
-                      </div>
-                    </div>
-                    <!-- Development Content End -->
-
-                    <!-- Maintenance Content -->
-                    <div class="row ex-mant-wrapper">
-                      <div
-                        class="col-12 heading-wrap"
-                        role="heading"
-                        aria-level="2"
-                      >
-                        <span
-                          class="label"
-                          role="button"
-                          tabindex="0"
-                          aria-expanded="true"
-                          >Website Maintenance</span
-                        >
-                      </div>
-                      <div class="col-12 ex-menu-links-wrap">
-                        <div class="row">
-                          <div class="col-12 col-md-6 col-lg-4 card-wrap">
-                            <a
-                              href="#"
-                              class="card"
-                              aria-labelledby="hosting-title hosting-desc"
-                            >
-                              <div class="img-wrap">
-                                <img
-                                  src="../assets/images/maintance-card-img-1.png"
-                                  class="img-fluid"
-                                  alt=""
-                                  aria-hidden="true"
-                                />
-                              </div>
-                              <div class="content-wrap">
-                                <h5 id="hosting-title">Hosting & Security</h5>
-                                <p id="hosting-desc">
-                                  We implement robust hosting and security practices
-                                  to protect your website.
-                                </p>
-                              </div>
-                            </a>
-                          </div>
-                          <div class="col-12 col-md-6 col-lg-4 card-wrap">
-                            <a
-                              href="#"
-                              class="card"
-                              aria-labelledby="monitoring-title monitoring-desc"
-                            >
-                              <div class="img-wrap">
-                                <img
-                                  src="../assets/images/maintance-card-img-1.png"
-                                  class="img-fluid"
-                                  alt=""
-                                  aria-hidden="true"
-                                />
-                              </div>
-                              <div class="content-wrap">
-                                <h5 id="monitoring-title">Website monitoring</h5>
-                                <p id="monitoring-desc">
-                                  We'll track your website 24x7 so that enhancements
-                                  can be made ahead.
-                                </p>
-                              </div>
-                            </a>
-                          </div>
-                          <div class="col-12 col-md-6 col-lg-4 card-wrap">
-                            <a
-                              href="#"
-                              class="card"
-                              aria-labelledby="support-title support-desc"
-                            >
-                              <div class="img-wrap">
-                                <img
-                                  src="../assets/images/maintance-card-img-1.png"
-                                  class="img-fluid"
-                                  alt=""
-                                  aria-hidden="true"
-                                />
-                              </div>
-                              <div class="content-wrap">
-                                <h5 id="support-title">24x7 support</h5>
-                                <p id="support-desc">
-                                  Let us be your round-the-clock support team to
-                                  ensure maximum uptime.
-                                </p>
-                              </div>
-                            </a>
-                          </div>
+                        <div class="content-wrap">
+                          <h5 id="design-dev-title">Design & development</h5>
+                          <p id="design-dev-desc">
+                            Build a powerful, visually striking, and
+                            feature-packed website.
+                          </p>
                         </div>
-                      </div>
+                      </a>
                     </div>
-                    <!-- Maintenance Content End-->
+                    <div class="col-12 col-md-6 col-lg-8 card-wrap middle d-grid">
+                      <a class="card h-100 py-2 px-3 p-lg-0 text-decoration-none rounded-0" href="#" aria-labelledby="redesign-title redesign-desc">
+                        <div class="content-wrap">
+                          <h5 id="redesign-title">Website redesign</h5>
+                          <p id="redesign-desc">
+                            Update your site's look, feel and functionalities
+                            for the current business objective.
+                          </p>
+                        </div>
+                      </a>
+                      <a class="card h-100 py-2 px-3 p-lg-0 text-decoration-none rounded-0" href="#"
+                          aria-labelledby="migration1-title migration1-desc">
+                        <div class="content-wrap">
+                          <h5 id="migration1-title">Migration</h5>
+                          <p id="migration1-desc">
+                            Outdated tech stack? Let's migrate your into the
+                            most advanced one.
+                          </p>
+                        </div>
+                      </a>
+                      <a class="card h-100 py-2 px-3 p-lg-0 text-decoration-none rounded-0" href="#"
+                          aria-labelledby="migration2-title migration2-desc">
+                        <div class="content-wrap">
+                          <h5 id="migration2-title">Migration</h5>
+                          <p id="migration2-desc">
+                            Outdated tech stack? Let's migrate your into the
+                            most advanced one.
+                          </p>
+                        </div>
+                      </a>
+                      <a class="card h-100 py-2 px-3 p-lg-0 text-decoration-none rounded-0" href="#"
+                          aria-labelledby="accessibility-title accessibility-desc">
+                        <div class="content-wrap">
+                          <h5 id="accessibility-title">
+                            Website accessibility
+                          </h5>
+                          <p id="accessibility-desc">
+                            We ensure your website stays fully compliant with
+                            all accessibility standards.
+                          </p>
+                        </div>
+                      </a>
+                    </div>
                   </div>
+                </div>
+              </div>
 
-                  <!-- Mega Menu Right Sidebar -->
-                  <div class="col-12 col-lg-3 right-sidebar card-wrap">
-                    <a
-                      href="#"
-                      class="card active"
-                      aria-labelledby="gov-solutions-title gov-solutions-desc"
-                    >
-                      <div class="img-wrap">
-                        <img
-                          src="../assets/images/g-solution-card-img-1.png"
-                          class="img-fluid"
-                          alt=""
-                          aria-hidden="true"
-                        />
-                      </div>
-                      <div class="content-wrap">
-                        <h5 id="gov-solutions-title">Government solutions</h5>
-                        <p id="gov-solutions-desc">
-                          Solutions that have empowered and transformed numerous
-                          government sectors, driving efficiency and success.
-                        </p>
-                      </div>
-                    </a>
-                    <nav aria-label="Additional navigation">
-                      <ul class="sidebar-menu-list">
-                        <li class="coming-soon">
-                          <a href="#" aria-label="Transit solutions (coming soon)">
-                            <h5>
-                              Transit solutions
-                              <span class="soon" aria-label="Coming soon"
-                                >soon</span
-                              >
-                            </h5>
-                            <span
-                              >We ensure your website stays fully compliant with all
-                              accessibility standards.</span
-                            >
-                          </a>
-                        </li>
-                        <li>
-                          <a href="#" aria-label="View our work">
-                            <h5>Work</h5>
-                          </a>
-                        </li>
-                        <li>
-                          <a href="#" aria-label="Read our insights">
-                            <h5>Insights</h5>
-                          </a>
-                        </li>
-                        <li>
-                          <a href="#" aria-label="Learn about us">
-                            <h5>About</h5>
-                          </a>
-                        </li>
-                      </ul>
-                    </nav>
+              <!-- Website maintenance links -->
+              <div class="row ex-mant-wrapper">
+                <div class="col-12 heading-wrap mb-4 p-0 px-lg-3" role="heading" aria-level="2">
+                  <span class="label d-flex mt-0 mt-lg-3 pt-0 pt-lg-4" role="button" tabindex="0" aria-expanded="true">Website Maintenance</span>
+                </div>
+                <div class="col-12 ex-menu-links-wrap">
+                  <div class="row">
+                    <div class="col-12 col-md-6 col-lg-4 card-wrap">
+                      <a class="card h-100 py-2 px-3 p-lg-0 text-decoration-none rounded-0" href="#" aria-labelledby="hosting-title hosting-desc">
+                        <div class="img-wrap">
+                          <img class="img-fluid position-relative z-2 w-100" src="../assets/images/maintance-card-img-1.png"
+                              alt="" aria-hidden="true">
+                        </div>
+                        <div class="content-wrap">
+                          <h5 id="hosting-title">Hosting & Security</h5>
+                          <p id="hosting-desc">
+                            We implement robust hosting and security practices
+                            to protect your website.
+                          </p>
+                        </div>
+                      </a>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4 card-wrap">
+                      <a class="card h-100 py-2 px-3 p-lg-0 text-decoration-none rounded-0" href="#"
+                          aria-labelledby="monitoring-title monitoring-desc">
+                        <div class="img-wrap">
+                          <img class="img-fluid position-relative z-2 w-100" src="../assets/images/maintance-card-img-1.png"
+                              alt="" aria-hidden="true">
+                        </div>
+                        <div class="content-wrap">
+                          <h5 id="monitoring-title">Website monitoring</h5>
+                          <p id="monitoring-desc">
+                            We'll track your website 24x7 so that enhancements
+                            can be made ahead.
+                          </p>
+                        </div>
+                      </a>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4 card-wrap">
+                      <a class="card h-100 py-2 px-3 p-lg-0 text-decoration-none rounded-0" href="#" aria-labelledby="support-title support-desc">
+                        <div class="img-wrap">
+                          <img class="img-fluid position-relative z-2 w-100" src="../assets/images/maintance-card-img-1.png"
+                              alt="" aria-hidden="true">
+                        </div>
+                        <div class="content-wrap">
+                          <h5 id="support-title">24x7 support</h5>
+                          <p id="support-desc">
+                            Let us be your round-the-clock support team to
+                            ensure maximum uptime.
+                          </p>
+                        </div>
+                      </a>
+                    </div>
                   </div>
-                  <!-- Mega Menu Right Sidebar End -->
                 </div>
               </div>
             </div>
-            <!-- Mega Menu Content End-->
-          </nav>
-        </header>
 
+            <!-- Sidebar: featured card and extra links -->
+            <div class="col-12 col-lg-3 right-sidebar card-wrap">
+              <a class="card active h-auto mb-0 mb-lg-4 px-0 py-4 py-lg-0 text-decoration-none rounded-0" href="#"
+                  aria-labelledby="gov-solutions-title gov-solutions-desc">
+                <div class="img-wrap">
+                  <img class="img-fluid position-relative z-2 w-100" src="../assets/images/g-solution-card-img-1.png" alt="" aria-hidden="true">
+                </div>
+                <div class="content-wrap p-0 p-lg-3 p-xl-4">
+                  <h5 id="gov-solutions-title">Government solutions</h5>
+                  <p id="gov-solutions-desc">
+                    Solutions that have empowered and transformed numerous
+                    government sectors, driving efficiency and success.
+                  </p>
+                </div>
+              </a>
+              <nav aria-label="Additional navigation">
+                <ul class="list-unstyled sidebar-menu-list pt-0 pt-lg-2">
+                  <li class="coming-soon">
+                    <a class="pe-none text-decoration-none" href="#" aria-label="Transit solutions (coming soon)">
+                      <h5>
+                        Transit solutions
+                        <span class="soon d-flex justify-content-center align-items-center gap-2 mt-0 py-0 px-1 py-lg-1 px-lg-2 fw-normal fst-normal text-uppercase"
+                            aria-label="Coming soon">soon</span>
+                      </h5>
+                      <span class="d-none d-lg-inline-block mt-4">We ensure your website stays fully compliant with all
+                        accessibility standards.</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="text-decoration-none" href="#" aria-label="View our work">
+                      <h5>Work</h5>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="text-decoration-none" href="#" aria-label="Read our insights">
+                      <h5>Insights</h5>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="text-decoration-none" href="#" aria-label="Learn about us">
+                      <h5>About</h5>
+                    </a>
+                  </li>
+                </ul>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
 
-    <script src="../assets/dist/main.min.js"></script>
+  <script src="../assets/dist/main.min.js"></script>
 </body>
 </html>

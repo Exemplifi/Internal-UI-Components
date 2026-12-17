@@ -41,14 +41,14 @@ Root wrapper:
 ```html
 <section class="timeline-section">
   <!-- Sticky nav + progress -->
-  <div class="timeline-navigation-wrapper">…</div>
+  <div class="timeline-navigation-wrapper position-sticky top-0 z-2">…</div>
 
   <!-- Scrollable articles -->
   <div class="timeline-content-wrapper">
-    <div class="container">
+    <div class="container my-0 mx-auto py-0 px-4">
       <div class="row">
         <div class="col-12">
-          <div class="timeline-content">…</div>
+          <div class="timeline-content position-relative">…</div>
         </div>
       </div>
     </div>
@@ -65,22 +65,22 @@ Each `.timeline-range-item` must:
 - Include one or two `.timeline-range-to` spans (start/end labels). Optional arrow SVG between them (`aria-hidden="true"`).
 
 ```html
-<div class="timeline-range">
-  <div class="timeline-items-wrapper">
-    <a href="#01" class="timeline-range-item active">
+<div class="timeline-range position-relative">
+  <div class="timeline-items-wrapper d-flex justify-content-md-between align-items-center overflow-x-auto text-nowrap">
+    <a href="#01" class="timeline-range-item active z-2 d-flex justify-content-center align-items-center fw-medium text-decoration-none">
       <span class="timeline-range-to">1840s</span>
       <!-- optional SVG arrow -->
       <span class="timeline-range-from">1870s</span>
     </a>
-    <a href="#02" class="timeline-range-item">
+    <a href="#02" class="timeline-range-item z-2 d-flex justify-content-center align-items-center fw-medium text-decoration-none">
       <span class="timeline-range-to">1845</span>
       <!-- … -->
     </a>
   </div>
-  <div class="timeline-dashed-line">…</div>
+  <div class="timeline-dashed-line position-absolute top-50 z-1">…</div>
 </div>
-<div class="index-progress">
-  <div class="index-progress-bar"></div>
+<div class="index-progress position-relative">
+  <div class="index-progress-bar position-absolute bg-white"></div>
 </div>
 ```
 
@@ -89,7 +89,7 @@ Each `.timeline-range-item` must:
 ### Content articles
 
 ```html
-<article class="timeline-item" id="01">
+<article class="timeline-item position-relative" id="01">
   <div class="timeline-title">
     <span>1847</span>
   </div>

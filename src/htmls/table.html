@@ -1,21 +1,28 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Grand Lake Clarity Table</title>
+  <title>Table v1 — Clarity table</title>
   <link rel="stylesheet" href="../assets/dist/style.min.css">
 </head>
 
 <body>
-  <section class="clarity-table-section py-5">
+  <!--
+    Component: Table v1 (clarity table cards)
+    Styles:    src/assets/scss/components/_tables.scss
+    Script:    none
+    Docs:      docs/components.md
+    Bootstrap: grid, card and spacing utilities
+    Usage:     Copy the <section>. Colour comes from .clarity-table-card--avg or --min.
+  -->
+  <section class="clarity-table-section py-5 bg-white">
     <div class="container">
       <div class="row g-4 justify-content-center">
-        <!-- Card 1: Goals/Triggers -->
+        <!-- Column 1 -->
         <div class="col-12 col-md-4">
-          <div class="clarity-table-card clarity-table-card--goals h-100">
-            <div class="clarity-table-card__header">Goals/Triggers</div>
+          <div class="card clarity-table-card overflow-hidden h-100 mb-3 mb-lg-4 border-0 text-reset bg-transparent">
+            <div class="clarity-table-card__header fw-bold">Goals/Triggers</div>
             <div class="clarity-table-card__row">2020</div>
             <div class="clarity-table-card__row">2021</div>
             <div class="clarity-table-card__row">2022</div>
@@ -23,10 +30,11 @@
             <div class="clarity-table-card__row">2024</div>
           </div>
         </div>
-        <!-- Card 2: Running Average -->
+
+        <!-- Column 2 -->
         <div class="col-12 col-md-4">
-          <div class="clarity-table-card clarity-table-card--avg h-100">
-            <div class="clarity-table-card__header">Grand Lake Clarity Running Average July 1 to Sept. 11 (m)</div>
+          <div class="card clarity-table-card clarity-table-card--avg overflow-hidden h-100 mb-3 mb-lg-4 border-0 text-reset bg-transparent">
+            <div class="clarity-table-card__header fw-bold">Grand Lake Clarity Running Average July 1 to Sept. 11 (m)</div>
             <div class="clarity-table-card__row">3.8</div>
             <div class="clarity-table-card__row">3 m</div>
             <div class="clarity-table-card__row">3.6 m</div>
@@ -35,10 +43,11 @@
             <div class="clarity-table-card__row">4.5 m</div>
           </div>
         </div>
-        <!-- Card 3: Running Minimum -->
+
+        <!-- Column 3 -->
         <div class="col-12 col-md-4">
-          <div class="clarity-table-card clarity-table-card--min h-100">
-            <div class="clarity-table-card__header">Grand Lake Clarity Running Minimum July 1 to Sept. 11 (m)</div>
+          <div class="card clarity-table-card clarity-table-card--min overflow-hidden h-100 mb-3 mb-lg-4 border-0 text-reset bg-transparent">
+            <div class="clarity-table-card__header fw-bold">Grand Lake Clarity Running Minimum July 1 to Sept. 11 (m)</div>
             <div class="clarity-table-card__row">2.5</div>
             <div class="clarity-table-card__row">2.4 m</div>
             <div class="clarity-table-card__row">2.7 m</div>
@@ -50,6 +59,7 @@
       </div>
     </div>
   </section>
+
   <script src="../assets/dist/main.min.js"></script>
 </body>
 

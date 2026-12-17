@@ -1,15 +1,18 @@
+// Entry point. Compiled to assets/css/styles.css, then bundled by Vite into dist/.
+
 @use "sass:math";
 
-// Import utilities first
+// Tokens, mixins and helpers
 @use "utils" as *;
 
+// Bootstrap configuration (outputs no CSS)
 @use "./base/bootstrap" as *;
 
-// // all page styles
+// Page styles
 @use "./page/home" as *;
 
-// Importing base
+// Base element styles and CSS custom properties
 @use "base";
 
-// Importing ncludes
+// Full Bootstrap, carousel libraries and all component styles
 @use "includes/includes";

@@ -1,41 +1,33 @@
-// Header Component
+// =============================================================================
+// Header v1
+// Demo:  header.html
+// JS:    header.js, Bootstrap Collapse and Dropdown
+//
+// Layout, spacing and alignment use Bootstrap utilities in the markup. This file
+// holds only what Bootstrap can't express: brand colours, type, sizes and states.
+// =============================================================================
+
 @import "../utils/rem-convert";
 
-
-
 .header {
-
-
-
-  position: relative;
   background-color: $gray;
-    @include media-breakpoint-up(lg) {
-        @include rem-convert(padding, 5px 0);
-    }
+  @include media-breakpoint-up(lg) {
+    @include rem-convert(padding, 5px 0);
+  }
   // Navbar Base Styles
   .navbar {
-    padding: 0;
     @include rem-convert(min-height, 56px);
   }
 
   // Logo
   &__logo {
-    display: block;
     @include rem-convert((width, height), 149px, 56px);
-
-    img {
-      width: 100%;
-      height: 100%;
-      object-fit: contain;
-    }
   }
 
   // Navigation
   &__navigation {
     @include media-breakpoint-up(lg) {
       display: flex;
-      justify-content: space-between;
-      align-items: center;
       @include rem-convert(margin-left, 21px);
     }
   }
@@ -43,24 +35,14 @@
   // Menu
   &__menu {
     @include media-breakpoint-up(lg) {
-      display: flex;
       @include rem-convert(gap, 16px);
-      margin-right: auto;
     }
-  }
-
-  // Menu Item
-  &__menu-item {
-    position: relative;
   }
 
   // Menu Link
   &__menu-link {
-    display: flex !important;
-    align-items: center;
     @include rem-convert(column-gap, 16px);
     font-family: 'Inter', sans-serif;
-    font-weight: 500;
     @include rem-convert(font-size, 16px);
     line-height: 1.2;
     color: $white !important;
@@ -69,8 +51,9 @@
     @include media-breakpoint-up(lg) {
       @include rem-convert(padding, 16px 0);
     }
+
     @include media-breakpoint-down(lg) {
-        justify-content: space-between;
+      justify-content: space-between;
     }
 
     &:hover,
@@ -101,7 +84,6 @@
   // Submenu
   &__submenu {
     background-color: #314459;
-    border: none;
     @include rem-convert(border-radius, 8px);
     @include rem-convert(padding, 8px 0);
     @include rem-convert(min-width, 200px);
@@ -116,7 +98,6 @@
   // Submenu Link
   &__submenu-link {
     font-family: 'Inter', sans-serif;
-    font-weight: 400;
     @include rem-convert(font-size, 14px);
     line-height: 1.2;
     color: $white;
@@ -131,28 +112,17 @@
 
   // Actions Container
   &__actions {
-    display: flex;
-    align-items: center;
     @include rem-convert(gap, 24px);
     @include rem-convert(margin-top, 16px);
 
-    @include media-breakpoint-up(lg) {
-      margin-top: 0;
-    }
     @include media-breakpoint-down(lg) {
-        justify-content: space-between;
+      justify-content: space-between;
     }
   }
 
   // Search Button
   &__search-btn {
-    background: none;
-    border: none;
-    padding: 0;
     @include rem-convert((width, height), 28px, 28px);
-    display: flex;
-    align-items: center;
-    justify-content: center;
     cursor: pointer;
     transition: opacity 0.2s ease;
 
@@ -168,18 +138,14 @@
 
   // Login Button
   &__login-btn {
-    display: flex;
-    align-items: center;
     @include rem-convert(gap, 8px);
     background-color: $white;
     @include rem-convert(border-radius, 8px);
     @include rem-convert(padding, 12px 24px);
     font-family: 'Inter', sans-serif;
-    font-weight: 600;
     @include rem-convert(font-size, 16px);
     line-height: 1.2;
     color: #314459;
-    text-decoration: none;
     transition: background-color 0.2s ease;
 
     &:hover,
@@ -194,14 +160,8 @@
 
   // Mobile Toggle Button
   &__toggle {
-    padding: 0;
-    border: none;
     @include rem-convert((width, height), 32px, 32px);
     transition: all 0.3s ease;
-
-    @include media-breakpoint-up(lg) {
-      display: none;
-    }
 
     .navbar-toggler-icon {
       background-image: url("data:image/svg+xml,%3Csvg width='24' height='24' viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M3 12H21M3 6H21M3 18H21' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
@@ -217,10 +177,6 @@
 
   // Bottom Border
   &__border {
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 100%;
     @include rem-convert(height, 1px);
     background-color: #90B0D7;
   }
@@ -239,11 +195,3 @@
     }
   }
 }
-
-
-
-
-
-
-
-

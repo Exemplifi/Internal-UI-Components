@@ -1,15 +1,18 @@
-// Image and Text Component Styles (v1, v2, v3)
+// =============================================================================
+// Image and text v1, v2 and v3
+// Demo:  image-text-v1.html
+// JS:    none
+//
+// Layout, spacing and alignment use Bootstrap utilities in the markup. This file
+// holds only what Bootstrap can't express: brand colours, type, sizes and states.
+// =============================================================================
+
 .image-text-page {
   .skip-link {
-    position: absolute;
-    top: 0;
-    left: 0;
     transform: translateY(-100%);
     background: #0b3d91;
-    color: #fff;
     padding: 0.75rem 1rem;
     z-index: 1000;
-    text-decoration: none;
     transition: transform 0.2s ease-in-out;
   }
 
@@ -22,40 +25,18 @@
   }
 
   .page-header__eyebrow {
-    text-transform: uppercase;
     letter-spacing: 0.12em;
     font-size: 0.85rem;
     color: #0b3d91;
-    font-weight: 600;
-  }
-
-  .page-header__title {
-    margin: 0.5rem 0;
   }
 
   .page-header__desc {
     max-width: 48rem;
-    margin: 0.5rem auto 0;
     color: #425466;
   }
 
   .image-text {
-    width: 100%;
-    background: #fff;
     padding: 3rem 0;
-  }
-
-  .image-text__media {
-    position: relative;
-    overflow: hidden;
-    border-radius: 1rem;
-  }
-
-  .image-text__img {
-    width: 100%;
-    height: auto;
-    display: block;
-    object-fit: cover;
   }
 
   .image-text__desc {
@@ -64,9 +45,7 @@
   }
 
   .image-text__bullets-list {
-    margin: 0;
     padding-left: 1.25rem;
-    font-size: 1rem;
   }
 }
 
@@ -91,43 +70,20 @@
 }
 
 .image-text {
-  width: 100%;
-  background: #fff;
   padding: 40px 0;
-  display: flex;
-  justify-content: center;
 }
 
 .image-text__container {
-  display: flex;
   gap: 40px;
   max-width: 1200px;
-  width: 100%;
-  align-items: center;
-
-  &--reverse {
-    flex-direction: row-reverse;
-  }
 }
 
 .image-text__media {
-  position: relative;
-  width: 100%;
   max-width: 588px;
   aspect-ratio: 3 / 2;
-  flex-shrink: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  overflow: hidden;
 }
 
 .image-text__img {
-  position: relative;
-  z-index: 2;
-  width: 90%;
-  height: 90%;
-  object-fit: cover;
   border-radius: 24px;
   box-shadow: 0 4px 32px rgba(49, 68, 89, 0.08);
   transition: transform 0.4s ease, box-shadow 0.4s ease;
@@ -154,14 +110,10 @@
 .image-text__content {
   flex: 1;
   color: #314459;
-  display: flex;
-  flex-direction: column;
-  gap: 24px;
 }
 
 .image-text__title {
   font-family: 'Inter', sans-serif;
-  font-weight: 700;
   font-size: 32px;
   line-height: 1.21;
   margin: 0 0 8px 0;
@@ -169,51 +121,34 @@
 
 .image-text__desc {
   font-family: 'Inter', sans-serif;
-  font-weight: 700;
   font-size: 16px;
   line-height: 1.21;
-  margin: 0 0 16px 0;
 }
 
 // v1 bullets
 .image-text__bullets-title {
   font-family: 'Inter', sans-serif;
-  font-weight: 700;
   font-size: 24px;
   color: #4C6785;
-  margin-bottom: 8px;
 }
 
 .image-text__bullets-list {
   list-style: disc inside;
-  margin: 0 0 16px 0;
   padding: 0 0 0 16px;
   color: #4C6785;
   font-family: 'Inter', sans-serif;
-  font-weight: 400;
-  font-size: 16px;
   line-height: 1.21;
-}
-
-// v3 subsection
-.image-text__subsection {
-  margin: 16px 0 0 0;
 }
 
 .image-text__subtitle {
   font-family: 'Inter', sans-serif;
-  font-weight: 600;
   font-size: 24px;
   color: #4C6785;
-  margin: 0 0 8px 0;
 }
 
 .image-text__subdesc {
   font-family: 'Inter', sans-serif;
-  font-weight: 400;
-  font-size: 16px;
   color: #4C6785;
-  margin: 0;
 }
 
 // Button base
@@ -221,15 +156,10 @@
   background: #314459;
   color: #fff;
   font-family: 'Inter', sans-serif;
-  font-weight: 600;
-  font-size: 16px;
   padding: 12px 32px;
   border: none;
   border-radius: 12px;
   cursor: pointer;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
   transition: background 0.2s, box-shadow 0.2s;
   box-shadow: 0 2px 8px rgba(49, 68, 89, 0.12);
 }
@@ -256,7 +186,6 @@
   background: #fff;
   color: #0079FF;
   border: 1px solid #0079FF;
-  font-weight: 500;
 }
 
 .image-text__btn--showmore:hover,
@@ -267,18 +196,11 @@
 
 @media (max-width: 991px) {
   .image-text__container {
-    flex-direction: column;
     gap: 24px;
-    align-items: flex-start;
-
-    &--reverse {
-      flex-direction: column;
-    }
   }
 
   .image-text__media {
     max-width: none;
-    width: 100%;
     aspect-ratio: 4 / 3;
   }
 }
@@ -304,16 +226,12 @@
 
 // v1 header and body layout
 .image-text--v1 .image-text__header {
-  width: 100%;
-  text-align: center;
   margin-bottom: 32px;
 }
 
 .image-text--v1 .image-text__title {
-  text-align: center;
   margin-bottom: 32px;
   font-size: 32px;
-  font-weight: 700;
 }
 
 .image-text--v1 .image-text__body {
@@ -348,30 +266,17 @@
   }
 }
 
-// v1 image and text spacing
-.image-text--v1 .image-text__media {
-  margin-bottom: 0;
-}
-
-.image-text--v1 .image-text__desc {
-  margin-top: 0;
-}
-
 // v2 pill button
 .image-text--v2 .image-text__btn--email {
   border-radius: 999px;
   padding-left: 32px;
   padding-right: 32px;
-  font-size: 16px;
-  font-weight: 600;
 }
 
 // v3 outlined button
 .image-text--v3 .image-text__btn--showmore {
   border-radius: 999px;
   border-width: 2px;
-  font-size: 16px;
-  font-weight: 500;
   background: #fff;
   color: #0079FF;
   padding-left: 32px;
@@ -387,18 +292,13 @@
 // v2/v3 heading left align
 .image-text--v2 .image-text__title,
 .image-text--v3 .image-text__title {
-  text-align: left;
-  margin-bottom: 24px;
   font-size: 28px;
-  font-weight: 700;
 }
 
 // Responsive tweaks
 @media (max-width: 991px) {
-
   .image-text--v2 .image-text__title,
   .image-text--v3 .image-text__title {
     font-size: 20px;
-    margin-bottom: 16px;
   }
 }

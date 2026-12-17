@@ -1,95 +1,111 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Timeline Component</title>
-    <link rel="stylesheet" href="../assets/css/styles.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Timeline v2 — Four steps</title>
+  <link rel="stylesheet" href="../assets/dist/style.min.css">
 </head>
 
 <body>
+  <!--
+    Component: Timeline v2 (numbered steps)
+    Styles:    src/assets/scss/components/_timeline-v2.scss
+    Script:    src/assets/js/timeline-v2.js
+    Docs:      docs/timeline-v2/README.md
+    Bootstrap: container, card, list-unstyled, flex and spacing utilities
+    Usage:     Copy the <section>. Repeat one .timeline-v2__step per step.
+  -->
+  <section class="timeline-v2" aria-labelledby="timeline-v2-heading">
+    <div class="container">
+      <div class="timeline-v2__inner d-flex flex-column flex-lg-row align-items-lg-center">
+        <!-- Heading and introduction -->
+        <div class="timeline-v2__aside d-flex flex-column align-items-start align-self-lg-stretch">
+          <header class="timeline-v2__intro d-flex flex-column">
+            <div class="d-flex flex-column gap-3">
+              <div class="text-label fw-medium text-uppercase">
+                <p class="m-0">Lorem Ipsum</p>
+              </div>
+              <div class="timeline-v2__title d-flex align-items-start gap-3">
+                <span class="timeline-v2__title-arrow heading-chevron d-flex justify-content-center align-items-center overflow-hidden"
+                    aria-hidden="true">
+                  <img src="../assets/images/timeline-v2-chevron.svg" alt="" width="35" height="24">
+                </span>
+                <h2 id="timeline-v2-heading">Lorem Ipsum Dolor Sit</h2>
+              </div>
+            </div>
+            <div class="timeline-v2__lead text-medium-lg fw-medium">
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
+                et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.
+              </p>
+            </div>
+          </header>
+        </div>
 
+        <!-- Steps, highlighted in turn by the script -->
+        <ol class="list-unstyled timeline-v2__steps position-relative d-flex flex-column gap-4 m-0">
+          <!-- Step 1 -->
+          <li class="timeline-v2__step is-active position-relative z-1 d-flex align-items-start gap-4">
+            <div class="timeline-v2__marker position-relative z-1 d-flex justify-content-center align-items-center fw-bold rounded-4"
+                aria-hidden="true"><span>01</span></div>
+            <article class="card timeline-v2__card gap-3 overflow-hidden p-4 rounded-4 text-reset">
+              <div class="timeline-v2__card-title">
+                <h3>Lorem Ipsum Dolor</h3>
+              </div>
+              <div class="text-medium-lg fw-medium">
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do.</p>
+              </div>
+            </article>
+          </li>
 
+          <!-- Step 2 -->
+          <li class="timeline-v2__step position-relative z-1 d-flex align-items-start gap-4">
+            <div class="timeline-v2__marker position-relative z-1 d-flex justify-content-center align-items-center fw-bold rounded-4"
+                aria-hidden="true"><span>02</span></div>
+            <article class="card timeline-v2__card gap-3 overflow-hidden p-4 rounded-4 text-reset">
+              <div class="timeline-v2__card-title">
+                <h3>Sit Amet Consectetur</h3>
+              </div>
+              <div class="text-medium-lg fw-medium">
+                <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip.</p>
+              </div>
+            </article>
+          </li>
 
-    <section class="timeline-v2" aria-labelledby="timeline-v2-heading">
-     <div class="container">
-       <div class="timeline-v2__inner">
-         <div class="timeline-v2__aside">
-           <header class="timeline-v2__intro">
-             <div class="timeline-v2__header">
-               <div class="text-label">
-                 <p>Lorem Ipsum</p>
-               </div>
-               <div class="timeline-v2__title">
-                 <span class="timeline-v2__title-arrow heading-chevron" aria-hidden="true">
-                   <img src="../assets/images/timeline-v2-chevron.svg" alt="" width="35" height="24">
-                 </span>
-                 <h2 id="timeline-v2-heading">Lorem Ipsum Dolor Sit</h2>
-               </div>
-             </div>
-             <div class="timeline-v2__lead text-medium-lg">
-               <p>
-                 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
-                 et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.
-               </p>
-             </div>
-           </header>
-         </div>
+          <!-- Step 3 -->
+          <li class="timeline-v2__step position-relative z-1 d-flex align-items-start gap-4">
+            <div class="timeline-v2__marker position-relative z-1 d-flex justify-content-center align-items-center fw-bold rounded-4"
+                aria-hidden="true"><span>03</span></div>
+            <article class="card timeline-v2__card gap-3 overflow-hidden p-4 rounded-4 text-reset">
+              <div class="timeline-v2__card-title">
+                <h3>Adipiscing Elit Sed Do</h3>
+              </div>
+              <div class="text-medium-lg fw-medium">
+                <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore.</p>
+              </div>
+            </article>
+          </li>
 
-         <ol class="timeline-v2__steps">
-           <li class="timeline-v2__step is-active">
-             <div class="timeline-v2__marker" aria-hidden="true"><span>01</span></div>
-             <article class="timeline-v2__card">
-               <div class="timeline-v2__card-title">
-                 <h3>Lorem Ipsum Dolor</h3>
-               </div>
-               <div class="text-medium-lg">
-                 <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do.</p>
-               </div>
-             </article>
-           </li>
+          <!-- Step 4 -->
+          <li class="timeline-v2__step position-relative z-1 d-flex align-items-start gap-4">
+            <div class="timeline-v2__marker position-relative z-1 d-flex justify-content-center align-items-center fw-bold rounded-4"
+                aria-hidden="true"><span>04</span></div>
+            <article class="card timeline-v2__card gap-3 overflow-hidden p-4 rounded-4 text-reset">
+              <div class="timeline-v2__card-title">
+                <h3>Eiusmod Tempor Incididunt</h3>
+              </div>
+              <div class="text-medium-lg fw-medium">
+                <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia.</p>
+              </div>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
 
-           <li class="timeline-v2__step">
-             <div class="timeline-v2__marker" aria-hidden="true"><span>02</span></div>
-             <article class="timeline-v2__card">
-               <div class="timeline-v2__card-title">
-                 <h3>Sit Amet Consectetur</h3>
-               </div>
-               <div class="text-medium-lg">
-                 <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip.</p>
-               </div>
-             </article>
-           </li>
-
-           <li class="timeline-v2__step">
-             <div class="timeline-v2__marker" aria-hidden="true"><span>03</span></div>
-             <article class="timeline-v2__card">
-               <div class="timeline-v2__card-title">
-                 <h3>Adipiscing Elit Sed Do</h3>
-               </div>
-               <div class="text-medium-lg">
-                 <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore.</p>
-               </div>
-             </article>
-           </li>
-
-           <li class="timeline-v2__step">
-             <div class="timeline-v2__marker" aria-hidden="true"><span>04</span></div>
-             <article class="timeline-v2__card">
-               <div class="timeline-v2__card-title">
-                 <h3>Eiusmod Tempor Incididunt</h3>
-               </div>
-               <div class="text-medium-lg">
-                 <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia.</p>
-               </div>
-             </article>
-           </li>
-         </ol>
-       </div>
-     </div>
-   </section>
-    <script src="../assets/dist/main.min.js"></script>
+  <script src="../assets/dist/main.min.js"></script>
 </body>
 
 </html>

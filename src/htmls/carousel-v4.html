@@ -1,101 +1,117 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Carousel Component Variants</title>
+  <title>Carousel v4 — Spotlight slider</title>
   <link rel="stylesheet" href="../assets/dist/style.min.css">
 </head>
 
 <body>
-
-
-  <!-- Carousel Variant 4 (NCM Spotlight Slider) -->
-  <section class="carousel carousel--v4 ncm-slider-section py-5" aria-labelledby="ncm-slider-section-title">
+  <!--
+    Component: Carousel v4 (spotlight slider)
+    Styles:    src/assets/scss/components/_carousels.scss (.carousel--v4)
+    Script:    src/assets/js/carousel.js (Slick)
+    Docs:      docs/components.md#ncm-spotlight-slider-carousel-v4
+    Bootstrap: grid, flex, position and spacing utilities
+    Usage:     Copy the <section>. Each .slider-card is one slide; the script adds the arrow
+               buttons.
+  -->
+  <section class="carousel carousel--v4 ncm-slider-section overflow-hidden py-5" aria-labelledby="ncm-slider-section-title">
     <div class="container-fluid">
       <div class="row">
+        <!-- Section heading -->
         <div class="col-12 col-lg-3">
-          <h2 class="slider-title h4" id="ncm-slider-section-title">
+          <h2 class="slider-title h4 mx-0" id="ncm-slider-section-title">
             In the Spotlight — <span>Exhibits & Events</span>
           </h2>
         </div>
-        <div class="col-12 col-lg-9 slider-content-wrapper">
-          <div class="slider-content">
+
+        <!-- Slider -->
+        <div class="col-12 col-lg-9 pe-0">
+          <div class="slider-content overflow-hidden">
             <h3 class="visually-hidden" id="ncm-slider-spotlight-heading">Featured spotlight cards</h3>
             <div class="js-ncm-slider" aria-roledescription="carousel" aria-labelledby="ncm-slider-spotlight-heading">
-              <div class="slider-card">
-                <img src="../assets/images/carousel-img/carousel-image.jpg" alt="Dinosaur skeleton exhibit"
-                  class="slider-card__image">
-                <div class="slider-card__content">
-                  <div class="slider-card__label">
-                    <p class="glass-btn body-md">Featured</p>
+              <!-- Slide 1 -->
+              <div class="slider-card position-relative overflow-hidden">
+                <img class="slider-card__image h-100 w-100 object-fit-cover"
+                    src="../assets/images/carousel-img/carousel-image.jpg" alt="Dinosaur skeleton exhibit">
+                <div class="slider-card__content position-absolute z-1 d-flex flex-column justify-content-end align-items-center gap-2 h-100 p-4 text-center text-white">
+                  <!-- Optional "Featured" label -->
+                  <div class="slider-card__label position-absolute z-2">
+                    <p class="glass-btn m-0 py-1 px-3 fw-medium">Featured</p>
                   </div>
-                  <h4 class="slider-card__title">Dueling Dinosaurs</h4>
-                  <p class="slider-card__description body-sm">Downtown Raleigh</p>
-                  <a href="#" class="btn btn-slider" aria-label="View Dueling Dinosaurs exhibit">
+                  <h4 class="slider-card__title mb-0 mx-0">Dueling Dinosaurs</h4>
+                  <p class="body-sm m-0 fw-medium">Downtown Raleigh</p>
+                  <a class="btn btn-slider py-1 px-3" href="#" aria-label="View Dueling Dinosaurs exhibit">
                     Exhibit
                   </a>
                 </div>
               </div>
 
-              <div class="slider-card">
-                <img src="../assets/images/carousel-img/carousel-image-1.jpg" alt="Discovery Room hands-on exhibit"
-                  class="slider-card__image">
-                <div class="slider-card__content">
-                  <h4 class="slider-card__title">Discovery Room</h4>
-                  <p class="slider-card__description body-sm">Exploration Center</p>
-                  <a href="#" class="btn btn-slider" aria-label="View Discovery Room permanent exhibit">
+              <!-- Slide 2 -->
+              <div class="slider-card position-relative overflow-hidden">
+                <img class="slider-card__image h-100 w-100 object-fit-cover"
+                    src="../assets/images/carousel-img/carousel-image-1.jpg" alt="Discovery Room hands-on exhibit">
+                <div class="slider-card__content position-absolute z-1 d-flex flex-column justify-content-end align-items-center gap-2 h-100 p-4 text-center text-white">
+                  <h4 class="slider-card__title mb-0 mx-0">Discovery Room</h4>
+                  <p class="body-sm m-0 fw-medium">Exploration Center</p>
+                  <a class="btn btn-slider py-1 px-3" href="#" aria-label="View Discovery Room permanent exhibit">
                     Exhibit
                   </a>
                 </div>
               </div>
 
-              <div class="slider-card">
-                <img src="../assets/images/carousel-img/carousel-image-2.jpg" alt="SECU Daily Planet theater dome"
-                  class="slider-card__image">
-                <div class="slider-card__content">
-                  <h4 class="slider-card__title">Daily Planet</h4>
-                  <p class="slider-card__description body-sm">Research Center</p>
-                  <a href="#" class="btn btn-slider" aria-label="View Daily Planet permanent exhibit">
+              <!-- Slide 3 -->
+              <div class="slider-card position-relative overflow-hidden">
+                <img class="slider-card__image h-100 w-100 object-fit-cover"
+                    src="../assets/images/carousel-img/carousel-image-2.jpg" alt="SECU Daily Planet theater dome">
+                <div class="slider-card__content position-absolute z-1 d-flex flex-column justify-content-end align-items-center gap-2 h-100 p-4 text-center text-white">
+                  <h4 class="slider-card__title mb-0 mx-0">Daily Planet</h4>
+                  <p class="body-sm m-0 fw-medium">Research Center</p>
+                  <a class="btn btn-slider py-1 px-3" href="#" aria-label="View Daily Planet permanent exhibit">
                     Exhibit
                   </a>
                 </div>
               </div>
 
-              <div class="slider-card">
-                <img src="../assets/images/carousel-img/carousel-image-3.jpg" alt="Galaxy First Friday night event"
-                  class="slider-card__image">
-                <div class="slider-card__content">
-                  <h4 class="slider-card__title">First Friday</h4>
-                  <p class="slider-card__description body-sm">Downtown Raleigh</p>
-                  <a href="#" class="btn btn-slider" aria-label="View Galaxy First Friday event">
+              <!-- Slide 4 -->
+              <div class="slider-card position-relative overflow-hidden">
+                <img class="slider-card__image h-100 w-100 object-fit-cover"
+                    src="../assets/images/carousel-img/carousel-image-3.jpg" alt="Galaxy First Friday night event">
+                <div class="slider-card__content position-absolute z-1 d-flex flex-column justify-content-end align-items-center gap-2 h-100 p-4 text-center text-white">
+                  <h4 class="slider-card__title mb-0 mx-0">First Friday</h4>
+                  <p class="body-sm m-0 fw-medium">Downtown Raleigh</p>
+                  <a class="btn btn-slider py-1 px-3" href="#" aria-label="View Galaxy First Friday event">
                     Event
                   </a>
                 </div>
               </div>
 
-              <div class="slider-card">
-                <img src="../assets/images/carousel-img/carousel-image-4.jpg" alt="Science Live Lab demonstration"
-                  class="slider-card__image">
-                <div class="slider-card__content">
-                  <h4 class="slider-card__title">Live Lab</h4>
-                  <p class="slider-card__description body-sm">Research Center</p>
-                  <a href="#" class="btn btn-slider" aria-label="View Science Live Lab program">
+              <!-- Slide 5 -->
+              <div class="slider-card position-relative overflow-hidden">
+                <img class="slider-card__image h-100 w-100 object-fit-cover"
+                    src="../assets/images/carousel-img/carousel-image-4.jpg" alt="Science Live Lab demonstration">
+                <div class="slider-card__content position-absolute z-1 d-flex flex-column justify-content-end align-items-center gap-2 h-100 p-4 text-center text-white">
+                  <h4 class="slider-card__title mb-0 mx-0">Live Lab</h4>
+                  <p class="body-sm m-0 fw-medium">Research Center</p>
+                  <a class="btn btn-slider py-1 px-3" href="#" aria-label="View Science Live Lab program">
                     Program
                   </a>
                 </div>
               </div>
             </div>
-            <div class="slider-btn-wrapper" role="group" aria-label="Slider navigation controls"></div>
+
+            <!-- Arrow buttons are added here by carousel.js -->
+            <div class="slider-btn-wrapper d-flex align-items-center gap-3 p-1 bg-white" role="group" aria-label="Slider navigation controls"></div>
+
+            <!-- Screen reader announcements -->
             <p class="visually-hidden" data-ncm-slider-live aria-live="polite" aria-atomic="true"></p>
           </div>
         </div>
       </div>
     </div>
   </section>
-
-
 
   <script src="../assets/dist/main.min.js"></script>
 </body>

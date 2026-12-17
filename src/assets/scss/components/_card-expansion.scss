@@ -1,4 +1,11 @@
-// Card Expansion Component
+// =============================================================================
+// Cards v4 (card expansion)
+// Demo:  cards-v4.html, index.html
+// JS:    card-expansion.js
+//
+// Layout, spacing and alignment use Bootstrap utilities in the markup. This file
+// holds only what Bootstrap can't express: brand colours, type, sizes and states.
+// =============================================================================
 
 .card-expansion {
   --ce-card-bg: #{$primary-dark};
@@ -21,11 +28,6 @@
     border: 2px solid transparent;
     border-radius: var(--ce-radius);
     color: var(--ce-text);
-    display: flex;
-    flex-direction: column;
-    gap: 1.5rem;
-    height: 100%;
-    justify-content: space-between;
     padding: 1.5rem;
     transition:
       border-color 180ms ease-out,
@@ -41,24 +43,17 @@
     color: var(--ce-text);
     font-family: "Inter", sans-serif;
     font-size: 1.25rem;
-    font-weight: 600;
     line-height: 1.35;
-    margin: 0;
   }
 
   &__btn {
-    align-items: center;
     background: var(--ce-accent);
     border: 2px solid var(--ce-accent);
     border-radius: 999px;
     color: var(--ce-card-bg);
     cursor: pointer;
-    display: inline-flex;
     font-family: "Inter", sans-serif;
     font-size: 1rem;
-    font-weight: 700;
-    gap: 0.5rem;
-    justify-content: center;
     min-height: 48px;
     padding: 0.625rem 1.25rem;
     transition:
@@ -91,10 +86,7 @@
   }
 
   &__btn-icon {
-    align-items: center;
-    display: inline-flex;
     height: 1.25rem;
-    justify-content: center;
     width: 1.25rem;
 
     svg {
@@ -140,36 +132,21 @@
   }
 
   &__body-header {
-    align-items: flex-start;
     border-bottom: 1px solid rgba(255, 255, 255, 0.18);
-    display: flex;
-    gap: 1rem;
-    justify-content: space-between;
     margin-bottom: 1.25rem;
-    padding-bottom: 1rem;
   }
 
   &__body-title {
     color: var(--ce-text);
     font-family: "Inter", sans-serif;
     font-size: 1.5rem;
-    font-weight: 700;
     line-height: 1.3;
-    margin: 0;
   }
 
   &__body-close {
-    align-items: center;
-    background: transparent;
-    border: 0;
-    border-radius: 4px;
     color: var(--ce-text);
     cursor: pointer;
-    display: inline-flex;
-    flex-shrink: 0;
     height: 2rem;
-    justify-content: center;
-    padding: 0;
     width: 2rem;
 
     &:focus-visible {
@@ -187,14 +164,12 @@
     color: var(--ce-text);
     font-family: "Inter", sans-serif;
     font-size: 1.125rem;
-    font-weight: 700;
     line-height: 1.35;
     margin: 0 0 0.75rem;
   }
 
   &__info {
     background: #{$white};
-    border-radius: 16px;
     color: var(--ce-info-text);
     padding: 1.25rem;
 
@@ -210,20 +185,13 @@
     }
   }
 
-  &__info-label {
-    font-weight: 700;
-  }
-
   &__file {
-    align-items: center;
     background: #{$white};
     border: 1px solid #d7e0ea;
     border-radius: 12px;
     color: var(--ce-info-text);
-    display: flex;
     gap: 0.75rem;
     padding: 0.75rem 1rem;
-    text-decoration: none;
     transition:
       border-color 160ms ease-out,
       background-color 160ms ease-out;
@@ -243,10 +211,7 @@
 
   &__file-icon,
   &__file-external {
-    align-items: center;
     color: #184479;
-    display: inline-flex;
-    flex-shrink: 0;
 
     svg {
       height: 1.125rem;
@@ -257,11 +222,7 @@
   &__file-name {
     flex: 1;
     font-size: 0.9375rem;
-    font-weight: 600;
     min-width: 0;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
   }
 
   &__file + &__file,
@@ -323,48 +284,54 @@
   }
 }
 
+.for-index-page {
+  .card-expansion__card {
+    background: #02302C;
+  }
 
+  .card-expansion__btn {
+    background: transparent;
+    border: 2px solid #C6DDA9;
+    color: #C6DDA9;
+    &:hover {
+      background: #FFB3D2;
+      border-color: #FFB3D2;
+      color: #4E080C;
+    }
+  }
 
-.for-index-page{
-     .card-expansion__card {
-          background: #02302C;
-     }
-     .card-expansion__btn{
-          background: transparent;
-          border: 2px solid #C6DDA9;
-          color: #C6DDA9;
-          &:hover{
-               background: #FFB3D2;
-               border-color: #FFB3D2;
-               color: #4E080C;
-          }
-     }
-     .card-expansion__info{
-          background: #E7F1E7;
-          a{
-               color: #02302c;
-          }
-     }
-     .card-expansion__body{
-          border: 2px solid #c6dda9;
-          background: #fff;
-     }
-     .card-expansion__card.is-active {
-          border-color: #c6dda9;
-      }
-      .card-expansion__col-heading{
-          color: #02302c;
-      }
-      h1#card-expansion-heading {
-          color: #02302c;
-      }
-     .card-expansion__body-header {
-          border-bottom: 1px solid #c6dda9;
-      }
-      .card-expansion__body-title{
-          color: #02302c;
-      }
-      .card-expansion__body-close{
-          color: #02302c;
-      }
+  .card-expansion__info {
+    background: #E7F1E7;
+    a {
+      color: #02302c;
+    }
+  }
+
+  .card-expansion__body {
+    border: 2px solid #c6dda9;
+  }
+
+  .card-expansion__card.is-active {
+    border-color: #c6dda9;
+  }
+
+  .card-expansion__col-heading {
+    color: #02302c;
+  }
+
+  h1#card-expansion-heading {
+    color: #02302c;
+  }
+
+  .card-expansion__body-header {
+    border-bottom: 1px solid #c6dda9;
+  }
+
+  .card-expansion__body-title {
+    color: #02302c;
+  }
+
+  .card-expansion__body-close {
+    color: #02302c;
+  }
 }

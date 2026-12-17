@@ -26,21 +26,21 @@ These match the cards in [index.html](../index.html), listed alphabetically. **P
 |---|------|-----------|---------|------------------------|------------|
 | 1 | Accordion | [accordion.html](../src/htmls/accordion.html), [accordion-v2.html](../src/htmls/accordion-v2.html), [accordions-v3.html](../src/htmls/accordions-v3.html), [accordions-v4.html](../src/htmls/accordions-v4.html) | FAQ expand/collapse (v1 Bootstrap; v2 nested; v3 FAQ group shell; v4 team/media panels). Docs: [accordions/](./accordions/README.md) | `accordions` | Bootstrap (v1/v2); `internal-accordion.js` (v3 / v4) |
 | 2 | Calendar | [calendar.html](../src/htmls/calendar.html) | Calendar UI | `calendar` | `calendar.js` |
-| 3 | Card Expansion | [card-expansion.html](../src/htmls/card-expansion.html) | Expandable cards with a details panel | `card-expansion` | `card-expansion.js` |
-| 4 | Card with Icon | [card-with-icon.html](../src/htmls/card-with-icon.html) | Icon-led cards | `card-with-icon` | `card-with-icon.js` |
-| 5 | Cards | [cards.html](../src/htmls/cards.html) | Card layouts and variants | `cards` | — (globals only) |
+| 3 | Card Expansion | [cards-v4.html](../src/htmls/cards-v4.html) | Expandable cards with a details panel | `card-expansion` | `card-expansion.js` |
+| 4 | Card with Icon | [cards-v3.html](../src/htmls/cards-v3.html) | Icon-led cards | `card-with-icon` | `card-with-icon.js` |
+| 5 | Cards | [cards-v1.html](../src/htmls/cards-v1.html), [cards-v2.html](../src/htmls/cards-v2.html) | Card layouts and variants | `cards` | — (globals only) |
 | 6 | Carousel | [carousel-v1.html](../src/htmls/carousel-v1.html), [carousel-v2.html](../src/htmls/carousel-v2.html), [carousel-v3.html](../src/htmls/carousel-v3.html), [carousel-v4.html](../src/htmls/carousel-v4.html) | Swiper cards (v1–v2); hero + thumbnail gallery (v3, ARRC port); NCM spotlight (v4, Slick). Docs: [carousels/](./carousels/README.md) | `carousels` | `swiper-init.js` (v1–v2); `internal-carousel.js` (v3); `carousel.js` (`initNcmSlider`, v4) |
-| 7 | Exemplifi Header | [exemplifi-header.html](../src/htmls/exemplifi-header.html) | Branded Exemplifi header | `exemplifi-header` | `exemplifi-header.js` |
+| 7 | Exemplifi Header | [header-v3.html](../src/htmls/header-v3.html) | Branded Exemplifi header | `exemplifi-header` | `exemplifi-header.js` |
 | 8 | Footer | [footer.html](../src/htmls/footer.html) | Footer pattern | `footer` | `footer.js` |
 | 9 | Footer V2 | [footer-v2.html](../src/htmls/footer-v2.html) | Alternate footer layout | `footer` | `footer.js` |
-| 10 | Form | [form.html](../src/htmls/form.html) | Form layout and controls | `forms` | `form.js` |
+| 10 | Form | [form-v1.html](../src/htmls/form-v1.html), [form-v2.html](../src/htmls/form-v2.html) | Form layout and controls | `forms` | `form.js` |
 | 11 | Header | [header.html](../src/htmls/header.html) | Site header / navigation | `header` | `header.js` |
-| 12 | Hero | [hero.html](../src/htmls/hero.html) | Full-width hero with video/headline/CTA | `heros` | `hero.js` |
-| 13 | Icon & Text | [icon-and-text.html](../src/htmls/icon-and-text.html) | Icon with supporting text | `icon-and-text` | `icon-with-text.js` |
-| 14 | Image & Text | [image-text.html](../src/htmls/image-text.html) | Image beside or with text | `image-and-text` | — |
-| 15 | PG Carousel | [pg-carousel.html](../src/htmls/pg-carousel.html) | Project-style carousel | `pg-carousel` | `pg-carousel.js` (`initPgCarousel` in `main.js`) |
-| 16 | Stacked Cards | [stacked-cards.html](../src/htmls/stacked-cards.html) | Sticky stacked service cards (VVTA Specialized Services) | `stacked-cards` | `stacked-cards.js` |
-| 17 | Stats | [stats.html](../src/htmls/stats.html) | Stat blocks and figures | `stats` | — |
+| 12 | Hero | [hero-v1.html](../src/htmls/hero-v1.html) | Full-width hero with video/headline/CTA | `heros` | `hero.js` |
+| 13 | Icon & Text | [icon-and-text-v1.html](../src/htmls/icon-and-text-v1.html) | Icon with supporting text | `icon-and-text` | `icon-with-text.js` |
+| 14 | Image & Text | [image-text-v1.html](../src/htmls/image-text-v1.html) | Image beside or with text | `image-and-text` | — |
+| 15 | PG Carousel | [carousel-v2.html](../src/htmls/carousel-v2.html) | Project-style carousel | `pg-carousel` | `pg-carousel.js` (`initPgCarousel` in `main.js`) |
+| 16 | Stacked Cards | [banner-v1.html](../src/htmls/banner-v1.html) | Sticky stacked service cards (VVTA Specialized Services) | `stacked-cards` | `stacked-cards.js` |
+| 17 | Stats | [stats-v1.html](../src/htmls/stats-v1.html) | Stat blocks and figures | `stats` | — |
 | 18 | Table | [table.html](../src/htmls/table.html) | Data / content tables | `tables` | — |
 | 19 | Tabs | [tabs-v1.html](../src/htmls/tabs-v1.html), [tabs-v2.html](../src/htmls/tabs-v2.html) | v1 pill bar + panels; v2 chevron route tabs + sample content (ARRC explore-by-route, no nested pills). Docs: [tabs/](./tabs/README.md) | `tabs` | `internal-tabs.js` |
 | 20 | Timeline V1 | [timeline-v1.html](../src/htmls/timeline-v1.html) | Scroll-driven historical timeline | `timeline-v1` | `timeline-v1.js` |
@@ -111,6 +111,23 @@ Libraries loaded before these: **jQuery**, **slick-carousel**, **Bootstrap**, **
 
 ---
 
+## Bootstrap first
+
+Markup uses Bootstrap 5.3 classes wherever Bootstrap has an exact equivalent: grid, `card`, forms, flex, spacing, position, text and border utilities. Component partials hold only what Bootstrap can't express, such as brand colours, type sizes, fixed dimensions, states and animation.
+
+When you add or change a component:
+
+- Reach for a Bootstrap class before writing Sass. Write Sass when the value isn't on Bootstrap's scale.
+- Utilities are `!important`, so don't use one for a property that a `:hover`, `.is-active` or similar rule changes, or that a script sets inline.
+- Responsive utilities follow Bootstrap's default breakpoints (576, 768, 992, 1200, 1400).
+- Rich text from a CMS (`.content-wrapper`, `.card-expansion__info` and similar) is styled by its parent, so editors don't need classes.
+- Don't hook component Sass onto utility classes such as `.bg-white`. Add a named class instead.
+- The settings in `utils/_vars-bootstrap.scss` are **not** passed to Bootstrap, which runs on its defaults. Wiring them in would change `gap-3`, `rounded-3`, the breakpoints and every other utility across all demos.
+
+Each file in `src/htmls/` starts with a comment block listing its styles, script, docs and how to copy it.
+
+---
+
 ## Naming conventions
 
 | Artifact | Convention |
@@ -137,7 +154,7 @@ Treat each demo like production: semantic HTML, labels, keyboard use, visible fo
 
 ## NCM spotlight slider (carousel v4)
 
-**Demo:** [carousel.html](../src/htmls/carousel.html) (variant 4) · **SCSS:** `carousels` · **JS:** `carousel.js` → `initNcmSlider($)` in `main.js`
+**Demo:** [carousel-v4.html](../src/htmls/carousel-v4.html) (variant 4) · **SCSS:** `carousels` · **JS:** `carousel.js` → `initNcmSlider($)` in `main.js`
 
 Slick card slider with glass “Featured” pill, Lucide prev/next, and live region. Copy the `<section class="carousel carousel--v4 ncm-slider-section">` block from the demo.
 

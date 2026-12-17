@@ -1,71 +1,74 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Carousel Component Variants</title>
+  <title>Carousel v2 — PG carousel</title>
   <link rel="stylesheet" href="../assets/dist/style.min.css">
 </head>
 
 <body>
-
+  <!--
+    Component: Carousel v2 (continuous image marquee)
+    Styles:    src/assets/scss/components/_pg-carousel.scss
+    Script:    src/assets/js/pg-carousel.js (Slick), bs5-lightbox
+    Docs:      docs/carousels/README.md
+    Bootstrap: container, display, position and sizing utilities
+    Usage:     Copy the <section>. data-src is the image opened in the lightbox.
+  -->
   <section class="section-carousel">
-     <div class="container">
-       <h2 class="section-title">PG Carousel</h2>
-       <p class="section-description">This is a carousel component.</p>
-     </div>
+    <!-- Section heading -->
+    <div class="container">
+      <h2>PG Carousel</h2>
+      <p>This is a carousel component.</p>
+    </div>
 
-     <div class="pg-carousel">
-       <div class="pg-slick">
-         <div data-src="../assets/images/carousel-img/carousel-image.jpg" class="slide" data-toggle="lightbox"
-           data-type="image">
-           <img src="../assets/images/carousel-img/carousel-image.jpg" alt="" />
-         </div>
-         <div data-src="../assets/images/carousel-img/carousel-image.jpg" class="slide" data-toggle="lightbox"
-           data-type="image">
-           <img src="../assets/images/carousel-img/carousel-image-1.jpg" alt="" />
-         </div>
-         <div data-src="../assets/images/carousel-img/carousel-image.jpg" class="slide" data-toggle="lightbox"
-           data-type="image">
-           <img src="../assets/images/carousel-img/carousel-image-2.jpg" alt="" />
-         </div>
-         <div data-src="../assets/images/carousel-img/carousel-image.jpg" class="slide" data-toggle="lightbox"
-           data-type="image">
-           <img src="../assets/images/carousel-img/carousel-image-3.jpg" alt="" />
-         </div>
-         <div data-src="../assets/images/carousel-img/carousel-image.jpg" class="slide" data-toggle="lightbox"
-           data-type="image">
-           <img src="../assets/images/carousel-img/carousel-image-4.jpg" alt="" />
-         </div>
-         <div data-src="../assets/images/carousel-img/carousel-image.jpg" class="slide" data-toggle="lightbox"
-           data-type="image">
-           <img src="../assets/images/carousel-img/carousel-image.jpg" alt="" />
-         </div>
-         <div data-src="../assets/images/carousel-img/carousel-image.jpg" class="slide" data-toggle="lightbox"
-           data-type="image">
-           <img src="../assets/images/carousel-img/carousel-image-1.jpg" alt="" />
-         </div>
-         <div data-src="../assets/images/carousel-img/carousel-image.jpg" class="slide" data-toggle="lightbox"
-           data-type="image">
-           <img src="../assets/images/carousel-img/carousel-image-2.jpg" alt="" />
-         </div>
-         <div data-src="../assets/images/carousel-img/carousel-image.jpg" class="slide" data-toggle="lightbox"
-           data-type="image">
-           <img src="../assets/images/carousel-img/carousel-image-3.jpg" alt="" />
-         </div>
-         <div data-src="../assets/images/carousel-img/carousel-image.jpg" class="slide" data-toggle="lightbox"
-           data-type="image">
-           <img src="../assets/images/carousel-img/carousel-image-4.jpg" alt="" />
-         </div>
-       </div>
-       <div class="overlay-mask d-none d-md-block"><img src="../assets/images/arc.svg" alt="Carousel mask image" />
-       </div>
-       <div class="overlay-mask d-md-none"><img src="../assets/images/arc_mobile.svg" alt="Carousel mask image 2" />
-       </div>
-     </div>
-   </section>
-  <!-- Scripts -->
+    <!-- Marquee -->
+    <div class="pg-carousel position-relative overflow-hidden">
+      <!-- Slides, cloned and scrolled by Slick -->
+      <div class="pg-slick">
+        <div class="slide" data-src="../assets/images/carousel-img/carousel-image.jpg" data-toggle="lightbox" data-type="image">
+          <img src="../assets/images/carousel-img/carousel-image.jpg" alt="">
+        </div>
+        <div class="slide" data-src="../assets/images/carousel-img/carousel-image.jpg" data-toggle="lightbox" data-type="image">
+          <img src="../assets/images/carousel-img/carousel-image-1.jpg" alt="">
+        </div>
+        <div class="slide" data-src="../assets/images/carousel-img/carousel-image.jpg" data-toggle="lightbox" data-type="image">
+          <img src="../assets/images/carousel-img/carousel-image-2.jpg" alt="">
+        </div>
+        <div class="slide" data-src="../assets/images/carousel-img/carousel-image.jpg" data-toggle="lightbox" data-type="image">
+          <img src="../assets/images/carousel-img/carousel-image-3.jpg" alt="">
+        </div>
+        <div class="slide" data-src="../assets/images/carousel-img/carousel-image.jpg" data-toggle="lightbox" data-type="image">
+          <img src="../assets/images/carousel-img/carousel-image-4.jpg" alt="">
+        </div>
+        <div class="slide" data-src="../assets/images/carousel-img/carousel-image.jpg" data-toggle="lightbox" data-type="image">
+          <img src="../assets/images/carousel-img/carousel-image.jpg" alt="">
+        </div>
+        <div class="slide" data-src="../assets/images/carousel-img/carousel-image.jpg" data-toggle="lightbox" data-type="image">
+          <img src="../assets/images/carousel-img/carousel-image-1.jpg" alt="">
+        </div>
+        <div class="slide" data-src="../assets/images/carousel-img/carousel-image.jpg" data-toggle="lightbox" data-type="image">
+          <img src="../assets/images/carousel-img/carousel-image-2.jpg" alt="">
+        </div>
+        <div class="slide" data-src="../assets/images/carousel-img/carousel-image.jpg" data-toggle="lightbox" data-type="image">
+          <img src="../assets/images/carousel-img/carousel-image-3.jpg" alt="">
+        </div>
+        <div class="slide" data-src="../assets/images/carousel-img/carousel-image.jpg" data-toggle="lightbox" data-type="image">
+          <img src="../assets/images/carousel-img/carousel-image-4.jpg" alt="">
+        </div>
+      </div>
+
+      <!-- Curved mask, tablet and up -->
+      <div class="overlay-mask position-absolute start-0 top-0 d-none d-md-block h-100 w-100 pe-none"><img class="object-fit-md-cover" src="../assets/images/arc.svg" alt="Carousel mask image">
+      </div>
+
+      <!-- Curved mask, mobile -->
+      <div class="overlay-mask position-absolute start-0 top-0 d-md-none h-100 w-100 pe-none"><img class="object-fit-md-cover" src="../assets/images/arc_mobile.svg" alt="Carousel mask image 2">
+      </div>
+    </div>
+  </section>
+
   <script src="../assets/dist/main.min.js"></script>
 </body>
 

@@ -13,16 +13,17 @@
 </head>
 
 <body class="bg-light">
+  <!--
+    Component hub: links to every demo in src/htmls/.
+    Layout: Cards v4 (card expansion). Styles in _card-expansion.scss, script in card-expansion.js.
+    To add a component: add a card to the grid and a details panel with the matching id.
+  -->
   <a class="skip-link btn btn-primary visually-hidden-focusable position-absolute top-0 start-0 ms-2 mt-2"
     href="#components-list">
     Skip to component list
   </a>
 
   <main id="components-list" class="container py-5" tabindex="-1">
-
-
-
-
     <section class="card-expansion py-5 for-index-page" aria-labelledby="card-expansion-heading">
      <div class="container">
 
@@ -38,14 +39,14 @@
          <div class="row g-4 card-expansion__grid">
 
            <div class="col-12 col-md-6 col-lg-4">
-             <article class="card-expansion__card" data-card-id="ce-1">
-               <h2 class="card-expansion__card-title" id="ce-1-title">Header</h2>
+             <article class="card card-expansion__card justify-content-between gap-4 h-100" data-card-id="ce-1">
+               <h2 class="card-title card-expansion__card-title mb-0 mx-0 fw-semibold" id="ce-1-title">Header</h2>
                <button type="button"
-                 class="card-expansion__btn"
+                 class="card-expansion__btn d-inline-flex justify-content-center align-items-center gap-2 fw-bold"
                  aria-expanded="false"
                  aria-controls="ce-1-body"
                  aria-labelledby="ce-1-title">
-                 <span class="card-expansion__btn-icon" aria-hidden="true">
+                 <span class="card-expansion__btn-icon d-inline-flex justify-content-center align-items-center" aria-hidden="true">
                    <i data-lucide="plus" class="card-expansion__icon-open"></i>
                    <i data-lucide="minus" class="card-expansion__icon-close"></i>
                  </span>
@@ -57,14 +58,14 @@
            </div>
 
            <div class="col-12 col-md-6 col-lg-4">
-             <article class="card-expansion__card" data-card-id="ce-2">
-               <h2 class="card-expansion__card-title" id="ce-2-title">Footer</h2>
+             <article class="card card-expansion__card justify-content-between gap-4 h-100" data-card-id="ce-2">
+               <h2 class="card-title card-expansion__card-title mb-0 mx-0 fw-semibold" id="ce-2-title">Footer</h2>
                <button type="button"
-                 class="card-expansion__btn"
+                 class="card-expansion__btn d-inline-flex justify-content-center align-items-center gap-2 fw-bold"
                  aria-expanded="false"
                  aria-controls="ce-2-body"
                  aria-labelledby="ce-2-title">
-                 <span class="card-expansion__btn-icon" aria-hidden="true">
+                 <span class="card-expansion__btn-icon d-inline-flex justify-content-center align-items-center" aria-hidden="true">
                    <i data-lucide="plus" class="card-expansion__icon-open"></i>
                    <i data-lucide="minus" class="card-expansion__icon-close"></i>
                  </span>
@@ -76,14 +77,14 @@
            </div>
 
            <div class="col-12 col-md-6 col-lg-4">
-             <article class="card-expansion__card" data-card-id="ce-3">
-               <h2 class="card-expansion__card-title" id="ce-3-title">Calendar</h2>
+             <article class="card card-expansion__card justify-content-between gap-4 h-100" data-card-id="ce-3">
+               <h2 class="card-title card-expansion__card-title mb-0 mx-0 fw-semibold" id="ce-3-title">Calendar</h2>
                <button type="button"
-                 class="card-expansion__btn"
+                 class="card-expansion__btn d-inline-flex justify-content-center align-items-center gap-2 fw-bold"
                  aria-expanded="false"
                  aria-controls="ce-3-body"
                  aria-labelledby="ce-3-title">
-                 <span class="card-expansion__btn-icon" aria-hidden="true">
+                 <span class="card-expansion__btn-icon d-inline-flex justify-content-center align-items-center" aria-hidden="true">
                    <i data-lucide="plus" class="card-expansion__icon-open"></i>
                    <i data-lucide="minus" class="card-expansion__icon-close"></i>
                  </span>
@@ -95,14 +96,14 @@
            </div>
 
            <div class="col-12 col-md-6 col-lg-4">
-             <article class="card-expansion__card" data-card-id="ce-4">
-               <h2 class="card-expansion__card-title" id="ce-4-title">Accordion</h2>
+             <article class="card card-expansion__card justify-content-between gap-4 h-100" data-card-id="ce-4">
+               <h2 class="card-title card-expansion__card-title mb-0 mx-0 fw-semibold" id="ce-4-title">Accordion</h2>
                <button type="button"
-                 class="card-expansion__btn"
+                 class="card-expansion__btn d-inline-flex justify-content-center align-items-center gap-2 fw-bold"
                  aria-expanded="false"
                  aria-controls="ce-4-body"
                  aria-labelledby="ce-4-title">
-                 <span class="card-expansion__btn-icon" aria-hidden="true">
+                 <span class="card-expansion__btn-icon d-inline-flex justify-content-center align-items-center" aria-hidden="true">
                    <i data-lucide="plus" class="card-expansion__icon-open"></i>
                    <i data-lucide="minus" class="card-expansion__icon-close"></i>
                  </span>
@@ -114,14 +115,14 @@
            </div>
 
            <div class="col-12 col-md-6 col-lg-4">
-             <article class="card-expansion__card" data-card-id="ce-5">
-               <h2 class="card-expansion__card-title" id="ce-5-title">Carousel</h2>
+             <article class="card card-expansion__card justify-content-between gap-4 h-100" data-card-id="ce-5">
+               <h2 class="card-title card-expansion__card-title mb-0 mx-0 fw-semibold" id="ce-5-title">Carousel</h2>
                <button type="button"
-                 class="card-expansion__btn"
+                 class="card-expansion__btn d-inline-flex justify-content-center align-items-center gap-2 fw-bold"
                  aria-expanded="false"
                  aria-controls="ce-5-body"
                  aria-labelledby="ce-5-title">
-                 <span class="card-expansion__btn-icon" aria-hidden="true">
+                 <span class="card-expansion__btn-icon d-inline-flex justify-content-center align-items-center" aria-hidden="true">
                    <i data-lucide="plus" class="card-expansion__icon-open"></i>
                    <i data-lucide="minus" class="card-expansion__icon-close"></i>
                  </span>
@@ -133,14 +134,14 @@
            </div>
 
            <div class="col-12 col-md-6 col-lg-4">
-             <article class="card-expansion__card" data-card-id="ce-6">
-               <h2 class="card-expansion__card-title" id="ce-6-title">Timeline</h2>
+             <article class="card card-expansion__card justify-content-between gap-4 h-100" data-card-id="ce-6">
+               <h2 class="card-title card-expansion__card-title mb-0 mx-0 fw-semibold" id="ce-6-title">Timeline</h2>
                <button type="button"
-                 class="card-expansion__btn"
+                 class="card-expansion__btn d-inline-flex justify-content-center align-items-center gap-2 fw-bold"
                  aria-expanded="false"
                  aria-controls="ce-6-body"
                  aria-labelledby="ce-6-title">
-                 <span class="card-expansion__btn-icon" aria-hidden="true">
+                 <span class="card-expansion__btn-icon d-inline-flex justify-content-center align-items-center" aria-hidden="true">
                    <i data-lucide="plus" class="card-expansion__icon-open"></i>
                    <i data-lucide="minus" class="card-expansion__icon-close"></i>
                  </span>
@@ -152,14 +153,14 @@
            </div>
 
            <div class="col-12 col-md-6 col-lg-4">
-             <article class="card-expansion__card" data-card-id="ce-7">
-               <h2 class="card-expansion__card-title" id="ce-7-title">Table</h2>
+             <article class="card card-expansion__card justify-content-between gap-4 h-100" data-card-id="ce-7">
+               <h2 class="card-title card-expansion__card-title mb-0 mx-0 fw-semibold" id="ce-7-title">Table</h2>
                <button type="button"
-                 class="card-expansion__btn"
+                 class="card-expansion__btn d-inline-flex justify-content-center align-items-center gap-2 fw-bold"
                  aria-expanded="false"
                  aria-controls="ce-7-body"
                  aria-labelledby="ce-7-title">
-                 <span class="card-expansion__btn-icon" aria-hidden="true">
+                 <span class="card-expansion__btn-icon d-inline-flex justify-content-center align-items-center" aria-hidden="true">
                    <i data-lucide="plus" class="card-expansion__icon-open"></i>
                    <i data-lucide="minus" class="card-expansion__icon-close"></i>
                  </span>
@@ -171,14 +172,14 @@
            </div>
 
            <div class="col-12 col-md-6 col-lg-4">
-             <article class="card-expansion__card" data-card-id="ce-8">
-               <h2 class="card-expansion__card-title" id="ce-8-title">Form</h2>
+             <article class="card card-expansion__card justify-content-between gap-4 h-100" data-card-id="ce-8">
+               <h2 class="card-title card-expansion__card-title mb-0 mx-0 fw-semibold" id="ce-8-title">Form</h2>
                <button type="button"
-                 class="card-expansion__btn"
+                 class="card-expansion__btn d-inline-flex justify-content-center align-items-center gap-2 fw-bold"
                  aria-expanded="false"
                  aria-controls="ce-8-body"
                  aria-labelledby="ce-8-title">
-                 <span class="card-expansion__btn-icon" aria-hidden="true">
+                 <span class="card-expansion__btn-icon d-inline-flex justify-content-center align-items-center" aria-hidden="true">
                    <i data-lucide="plus" class="card-expansion__icon-open"></i>
                    <i data-lucide="minus" class="card-expansion__icon-close"></i>
                  </span>
@@ -190,14 +191,14 @@
            </div>
 
            <div class="col-12 col-md-6 col-lg-4">
-             <article class="card-expansion__card" data-card-id="ce-9">
-               <h2 class="card-expansion__card-title" id="ce-9-title">Hero</h2>
+             <article class="card card-expansion__card justify-content-between gap-4 h-100" data-card-id="ce-9">
+               <h2 class="card-title card-expansion__card-title mb-0 mx-0 fw-semibold" id="ce-9-title">Hero</h2>
                <button type="button"
-                 class="card-expansion__btn"
+                 class="card-expansion__btn d-inline-flex justify-content-center align-items-center gap-2 fw-bold"
                  aria-expanded="false"
                  aria-controls="ce-9-body"
                  aria-labelledby="ce-9-title">
-                 <span class="card-expansion__btn-icon" aria-hidden="true">
+                 <span class="card-expansion__btn-icon d-inline-flex justify-content-center align-items-center" aria-hidden="true">
                    <i data-lucide="plus" class="card-expansion__icon-open"></i>
                    <i data-lucide="minus" class="card-expansion__icon-close"></i>
                  </span>
@@ -209,14 +210,14 @@
            </div>
 
            <div class="col-12 col-md-6 col-lg-4">
-             <article class="card-expansion__card" data-card-id="ce-10">
-               <h2 class="card-expansion__card-title" id="ce-10-title">Cards</h2>
+             <article class="card card-expansion__card justify-content-between gap-4 h-100" data-card-id="ce-10">
+               <h2 class="card-title card-expansion__card-title mb-0 mx-0 fw-semibold" id="ce-10-title">Cards</h2>
                <button type="button"
-                 class="card-expansion__btn"
+                 class="card-expansion__btn d-inline-flex justify-content-center align-items-center gap-2 fw-bold"
                  aria-expanded="false"
                  aria-controls="ce-10-body"
                  aria-labelledby="ce-10-title">
-                 <span class="card-expansion__btn-icon" aria-hidden="true">
+                 <span class="card-expansion__btn-icon d-inline-flex justify-content-center align-items-center" aria-hidden="true">
                    <i data-lucide="plus" class="card-expansion__icon-open"></i>
                    <i data-lucide="minus" class="card-expansion__icon-close"></i>
                  </span>
@@ -228,14 +229,14 @@
            </div>
 
            <div class="col-12 col-md-6 col-lg-4">
-             <article class="card-expansion__card" data-card-id="ce-11">
-               <h2 class="card-expansion__card-title" id="ce-11-title">Icon &amp; Text</h2>
+             <article class="card card-expansion__card justify-content-between gap-4 h-100" data-card-id="ce-11">
+               <h2 class="card-title card-expansion__card-title mb-0 mx-0 fw-semibold" id="ce-11-title">Icon &amp; Text</h2>
                <button type="button"
-                 class="card-expansion__btn"
+                 class="card-expansion__btn d-inline-flex justify-content-center align-items-center gap-2 fw-bold"
                  aria-expanded="false"
                  aria-controls="ce-11-body"
                  aria-labelledby="ce-11-title">
-                 <span class="card-expansion__btn-icon" aria-hidden="true">
+                 <span class="card-expansion__btn-icon d-inline-flex justify-content-center align-items-center" aria-hidden="true">
                    <i data-lucide="plus" class="card-expansion__icon-open"></i>
                    <i data-lucide="minus" class="card-expansion__icon-close"></i>
                  </span>
@@ -247,14 +248,14 @@
            </div>
 
            <div class="col-12 col-md-6 col-lg-4">
-             <article class="card-expansion__card" data-card-id="ce-12">
-               <h2 class="card-expansion__card-title" id="ce-12-title">Image &amp; Text</h2>
+             <article class="card card-expansion__card justify-content-between gap-4 h-100" data-card-id="ce-12">
+               <h2 class="card-title card-expansion__card-title mb-0 mx-0 fw-semibold" id="ce-12-title">Image &amp; Text</h2>
                <button type="button"
-                 class="card-expansion__btn"
+                 class="card-expansion__btn d-inline-flex justify-content-center align-items-center gap-2 fw-bold"
                  aria-expanded="false"
                  aria-controls="ce-12-body"
                  aria-labelledby="ce-12-title">
-                 <span class="card-expansion__btn-icon" aria-hidden="true">
+                 <span class="card-expansion__btn-icon d-inline-flex justify-content-center align-items-center" aria-hidden="true">
                    <i data-lucide="plus" class="card-expansion__icon-open"></i>
                    <i data-lucide="minus" class="card-expansion__icon-close"></i>
                  </span>
@@ -266,14 +267,14 @@
            </div>
 
            <div class="col-12 col-md-6 col-lg-4">
-             <article class="card-expansion__card" data-card-id="ce-13">
-               <h2 class="card-expansion__card-title" id="ce-13-title">Stats</h2>
+             <article class="card card-expansion__card justify-content-between gap-4 h-100" data-card-id="ce-13">
+               <h2 class="card-title card-expansion__card-title mb-0 mx-0 fw-semibold" id="ce-13-title">Stats</h2>
                <button type="button"
-                 class="card-expansion__btn"
+                 class="card-expansion__btn d-inline-flex justify-content-center align-items-center gap-2 fw-bold"
                  aria-expanded="false"
                  aria-controls="ce-13-body"
                  aria-labelledby="ce-13-title">
-                 <span class="card-expansion__btn-icon" aria-hidden="true">
+                 <span class="card-expansion__btn-icon d-inline-flex justify-content-center align-items-center" aria-hidden="true">
                    <i data-lucide="plus" class="card-expansion__icon-open"></i>
                    <i data-lucide="minus" class="card-expansion__icon-close"></i>
                  </span>
@@ -284,16 +285,15 @@
              </article>
            </div>
 
-
            <div class="col-12 col-md-6 col-lg-4">
-               <article class="card-expansion__card" data-card-id="ce-14">
-                 <h2 class="card-expansion__card-title" id="ce-14-title">Banner</h2>
+               <article class="card card-expansion__card justify-content-between gap-4 h-100" data-card-id="ce-14">
+                 <h2 class="card-title card-expansion__card-title mb-0 mx-0 fw-semibold" id="ce-14-title">Banner</h2>
                  <button type="button"
-                   class="card-expansion__btn"
+                   class="card-expansion__btn d-inline-flex justify-content-center align-items-center gap-2 fw-bold"
                    aria-expanded="false"
                    aria-controls="ce-14-body"
                    aria-labelledby="ce-14-title">
-                   <span class="card-expansion__btn-icon" aria-hidden="true">
+                   <span class="card-expansion__btn-icon d-inline-flex justify-content-center align-items-center" aria-hidden="true">
                      <i data-lucide="plus" class="card-expansion__icon-open"></i>
                      <i data-lucide="minus" class="card-expansion__icon-close"></i>
                    </span>
@@ -305,14 +305,14 @@
              </div>
 
            <div class="col-12 col-md-6 col-lg-4">
-             <article class="card-expansion__card" data-card-id="ce-15">
-               <h2 class="card-expansion__card-title" id="ce-15-title">Tabs</h2>
+             <article class="card card-expansion__card justify-content-between gap-4 h-100" data-card-id="ce-15">
+               <h2 class="card-title card-expansion__card-title mb-0 mx-0 fw-semibold" id="ce-15-title">Tabs</h2>
                <button type="button"
-                 class="card-expansion__btn"
+                 class="card-expansion__btn d-inline-flex justify-content-center align-items-center gap-2 fw-bold"
                  aria-expanded="false"
                  aria-controls="ce-15-body"
                  aria-labelledby="ce-15-title">
-                 <span class="card-expansion__btn-icon" aria-hidden="true">
+                 <span class="card-expansion__btn-icon d-inline-flex justify-content-center align-items-center" aria-hidden="true">
                    <i data-lucide="plus" class="card-expansion__icon-open"></i>
                    <i data-lucide="minus" class="card-expansion__icon-close"></i>
                  </span>
@@ -329,15 +329,15 @@
 
            <!-- Header -->
            <div id="ce-1-body"
-             class="card-expansion__body"
+             class="card-expansion__body bg-white"
              role="region"
              aria-labelledby="ce-1-body-title"
              hidden>
 
-             <div class="card-expansion__body-header">
-               <h3 class="card-expansion__body-title" id="ce-1-body-title">Header</h3>
+             <div class="card-expansion__body-header d-flex justify-content-between align-items-start gap-3 pb-3">
+               <h3 class="card-expansion__body-title mb-0 mx-0 fw-bold" id="ce-1-body-title">Header</h3>
                <button type="button"
-                 class="card-expansion__body-close"
+                 class="card-expansion__body-close d-inline-flex flex-shrink-0 justify-content-center align-items-center p-0 bg-transparent border-0 rounded-1"
                  aria-label="Close Header details">
                  <i data-lucide="x" aria-hidden="true"></i>
                </button>
@@ -347,11 +347,11 @@
                <div class="row g-4">
 
                  <div class="col-12 col-lg-4">
-                   <h4 class="card-expansion__col-heading">Header V1</h4>
-                   <div class="card-expansion__info">
+                   <h4 class="card-expansion__col-heading fw-bold">Header V1</h4>
+                   <div class="card-expansion__info rounded-4">
                      <p>
                        <a href="src/htmls/header.html" target="_blank">
-                         src/htmls/header-1.html
+                         src/htmls/header.html
                          <span class="visually-hidden">(opens in a new tab)</span>
                        </a>
                      </p>
@@ -359,8 +359,8 @@
                  </div>
 
                  <div class="col-12 col-lg-4">
-                   <h4 class="card-expansion__col-heading">Header V2</h4>
-                   <div class="card-expansion__info">
+                   <h4 class="card-expansion__col-heading fw-bold">Header V2</h4>
+                   <div class="card-expansion__info rounded-4">
                      <p>
                        <a href="src/htmls/header-v2.html" target="_blank">
                          src/htmls/header-v2.html
@@ -371,8 +371,8 @@
                  </div>
 
                  <div class="col-12 col-lg-4">
-                   <h4 class="card-expansion__col-heading">Header V3</h4>
-                   <div class="card-expansion__info">
+                   <h4 class="card-expansion__col-heading fw-bold">Header V3</h4>
+                   <div class="card-expansion__info rounded-4">
                      <p>
                        <a href="src/htmls/header-v3.html" target="_blank">
                          src/htmls/header-v3.html
@@ -388,15 +388,15 @@
 
            <!-- Footer -->
            <div id="ce-2-body"
-             class="card-expansion__body"
+             class="card-expansion__body bg-white"
              role="region"
              aria-labelledby="ce-2-body-title"
              hidden>
 
-             <div class="card-expansion__body-header">
-               <h3 class="card-expansion__body-title" id="ce-2-body-title">Footer</h3>
+             <div class="card-expansion__body-header d-flex justify-content-between align-items-start gap-3 pb-3">
+               <h3 class="card-expansion__body-title mb-0 mx-0 fw-bold" id="ce-2-body-title">Footer</h3>
                <button type="button"
-                 class="card-expansion__body-close"
+                 class="card-expansion__body-close d-inline-flex flex-shrink-0 justify-content-center align-items-center p-0 bg-transparent border-0 rounded-1"
                  aria-label="Close Footer details">
                  <i data-lucide="x" aria-hidden="true"></i>
                </button>
@@ -406,8 +406,8 @@
                <div class="row g-4">
 
                  <div class="col-12 col-lg-4">
-                   <h4 class="card-expansion__col-heading">Footer V1</h4>
-                   <div class="card-expansion__info">
+                   <h4 class="card-expansion__col-heading fw-bold">Footer V1</h4>
+                   <div class="card-expansion__info rounded-4">
                      <p>
                        <a href="src/htmls/footer.html" target="_blank">
                          src/htmls/footer.html
@@ -418,11 +418,11 @@
                  </div>
 
                  <div class="col-12 col-lg-4">
-                   <h4 class="card-expansion__col-heading">Footer V2</h4>
-                   <div class="card-expansion__info">
+                   <h4 class="card-expansion__col-heading fw-bold">Footer V2</h4>
+                   <div class="card-expansion__info rounded-4">
                      <p>
                        <a href="src/htmls/footer-v2.html" target="_blank">
-                         src/htmls/footer-2.html
+                         src/htmls/footer-v2.html
                          <span class="visually-hidden">(opens in a new tab)</span>
                        </a>
                      </p>
@@ -435,15 +435,15 @@
 
            <!-- Calendar -->
            <div id="ce-3-body"
-             class="card-expansion__body"
+             class="card-expansion__body bg-white"
              role="region"
              aria-labelledby="ce-3-body-title"
              hidden>
 
-             <div class="card-expansion__body-header">
-               <h3 class="card-expansion__body-title" id="ce-3-body-title">Calendar</h3>
+             <div class="card-expansion__body-header d-flex justify-content-between align-items-start gap-3 pb-3">
+               <h3 class="card-expansion__body-title mb-0 mx-0 fw-bold" id="ce-3-body-title">Calendar</h3>
                <button type="button"
-                 class="card-expansion__body-close"
+                 class="card-expansion__body-close d-inline-flex flex-shrink-0 justify-content-center align-items-center p-0 bg-transparent border-0 rounded-1"
                  aria-label="Close Calendar details">
                  <i data-lucide="x" aria-hidden="true"></i>
                </button>
@@ -453,8 +453,8 @@
                <div class="row g-4">
 
                  <div class="col-12 col-lg-4">
-                   <h4 class="card-expansion__col-heading">Calendar</h4>
-                   <div class="card-expansion__info">
+                   <h4 class="card-expansion__col-heading fw-bold">Calendar</h4>
+                   <div class="card-expansion__info rounded-4">
                      <p>
                        <a href="src/htmls/calendar.html" target="_blank">
                          src/htmls/calendar.html
@@ -470,15 +470,15 @@
 
            <!-- Accordion -->
            <div id="ce-4-body"
-             class="card-expansion__body"
+             class="card-expansion__body bg-white"
              role="region"
              aria-labelledby="ce-4-body-title"
              hidden>
 
-             <div class="card-expansion__body-header">
-               <h3 class="card-expansion__body-title" id="ce-4-body-title">Accordion</h3>
+             <div class="card-expansion__body-header d-flex justify-content-between align-items-start gap-3 pb-3">
+               <h3 class="card-expansion__body-title mb-0 mx-0 fw-bold" id="ce-4-body-title">Accordion</h3>
                <button type="button"
-                 class="card-expansion__body-close"
+                 class="card-expansion__body-close d-inline-flex flex-shrink-0 justify-content-center align-items-center p-0 bg-transparent border-0 rounded-1"
                  aria-label="Close Accordion details">
                  <i data-lucide="x" aria-hidden="true"></i>
                </button>
@@ -488,8 +488,8 @@
                <div class="row g-4">
 
                  <div class="col-12 col-lg-4">
-                   <h4 class="card-expansion__col-heading">Accordion v1</h4>
-                   <div class="card-expansion__info">
+                   <h4 class="card-expansion__col-heading fw-bold">Accordion v1</h4>
+                   <div class="card-expansion__info rounded-4">
                      <p>
                        <a href="src/htmls/accordion.html" target="_blank">
                          src/htmls/accordion.html
@@ -500,8 +500,8 @@
                  </div>
 
                  <div class="col-12 col-lg-4">
-                   <h4 class="card-expansion__col-heading">Accordion v2</h4>
-                   <div class="card-expansion__info">
+                   <h4 class="card-expansion__col-heading fw-bold">Accordion v2</h4>
+                   <div class="card-expansion__info rounded-4">
                      <p>
                        <a href="src/htmls/accordion-v2.html" target="_blank">
                          src/htmls/accordion-v2.html
@@ -512,8 +512,8 @@
                  </div>
 
                  <div class="col-12 col-lg-4">
-                   <h4 class="card-expansion__col-heading">Accordions v3</h4>
-                   <div class="card-expansion__info">
+                   <h4 class="card-expansion__col-heading fw-bold">Accordions v3</h4>
+                   <div class="card-expansion__info rounded-4">
                      <p>
                        <a href="src/htmls/accordions-v3.html" target="_blank">
                          src/htmls/accordions-v3.html
@@ -524,8 +524,8 @@
                  </div>
 
                  <div class="col-12 col-lg-4">
-                   <h4 class="card-expansion__col-heading">Accordions v4</h4>
-                   <div class="card-expansion__info">
+                   <h4 class="card-expansion__col-heading fw-bold">Accordions v4</h4>
+                   <div class="card-expansion__info rounded-4">
                      <p>
                        <a href="src/htmls/accordions-v4.html" target="_blank">
                          src/htmls/accordions-v4.html
@@ -541,15 +541,15 @@
 
            <!-- Carousel -->
            <div id="ce-5-body"
-             class="card-expansion__body"
+             class="card-expansion__body bg-white"
              role="region"
              aria-labelledby="ce-5-body-title"
              hidden>
 
-             <div class="card-expansion__body-header">
-               <h3 class="card-expansion__body-title" id="ce-5-body-title">Carousel</h3>
+             <div class="card-expansion__body-header d-flex justify-content-between align-items-start gap-3 pb-3">
+               <h3 class="card-expansion__body-title mb-0 mx-0 fw-bold" id="ce-5-body-title">Carousel</h3>
                <button type="button"
-                 class="card-expansion__body-close"
+                 class="card-expansion__body-close d-inline-flex flex-shrink-0 justify-content-center align-items-center p-0 bg-transparent border-0 rounded-1"
                  aria-label="Close Carousel details">
                  <i data-lucide="x" aria-hidden="true"></i>
                </button>
@@ -559,8 +559,8 @@
                <div class="row g-4">
 
                  <div class="col-12 col-lg-4">
-                   <h4 class="card-expansion__col-heading">Carousel v1</h4>
-                   <div class="card-expansion__info">
+                   <h4 class="card-expansion__col-heading fw-bold">Carousel v1</h4>
+                   <div class="card-expansion__info rounded-4">
                      <p>
                        <a href="src/htmls/carousel-v1.html" target="_blank">
                          src/htmls/carousel-v1.html
@@ -571,8 +571,8 @@
                  </div>
 
                  <div class="col-12 col-lg-4">
-                   <h4 class="card-expansion__col-heading">Carousel v2</h4>
-                   <div class="card-expansion__info">
+                   <h4 class="card-expansion__col-heading fw-bold">Carousel v2</h4>
+                   <div class="card-expansion__info rounded-4">
                      <p>
                        <a href="src/htmls/carousel-v2.html" target="_blank">
                          src/htmls/carousel-v2.html
@@ -583,8 +583,8 @@
                  </div>
 
                  <div class="col-12 col-lg-4">
-                   <h4 class="card-expansion__col-heading">Carousel v3 — Hero + thumbs</h4>
-                   <div class="card-expansion__info">
+                   <h4 class="card-expansion__col-heading fw-bold">Carousel v3 — Hero + thumbs</h4>
+                   <div class="card-expansion__info rounded-4">
                      <p>
                        <a href="src/htmls/carousel-v3.html" target="_blank">
                          src/htmls/carousel-v3.html
@@ -595,8 +595,8 @@
                  </div>
 
                  <div class="col-12 col-lg-4">
-                   <h4 class="card-expansion__col-heading">Carousel v4</h4>
-                   <div class="card-expansion__info">
+                   <h4 class="card-expansion__col-heading fw-bold">Carousel v4</h4>
+                   <div class="card-expansion__info rounded-4">
                      <p>
                        <a href="src/htmls/carousel-v4.html" target="_blank">
                          src/htmls/carousel-v4.html
@@ -606,23 +606,21 @@
                    </div>
                  </div>
 
-
-
                </div>
              </div>
            </div>
 
            <!-- Timeline -->
            <div id="ce-6-body"
-             class="card-expansion__body"
+             class="card-expansion__body bg-white"
              role="region"
              aria-labelledby="ce-6-body-title"
              hidden>
 
-             <div class="card-expansion__body-header">
-               <h3 class="card-expansion__body-title" id="ce-6-body-title">Timeline</h3>
+             <div class="card-expansion__body-header d-flex justify-content-between align-items-start gap-3 pb-3">
+               <h3 class="card-expansion__body-title mb-0 mx-0 fw-bold" id="ce-6-body-title">Timeline</h3>
                <button type="button"
-                 class="card-expansion__body-close"
+                 class="card-expansion__body-close d-inline-flex flex-shrink-0 justify-content-center align-items-center p-0 bg-transparent border-0 rounded-1"
                  aria-label="Close Timeline details">
                  <i data-lucide="x" aria-hidden="true"></i>
                </button>
@@ -632,8 +630,8 @@
                <div class="row g-4">
 
                  <div class="col-12 col-lg-4">
-                   <h4 class="card-expansion__col-heading">Timeline v1</h4>
-                   <div class="card-expansion__info">
+                   <h4 class="card-expansion__col-heading fw-bold">Timeline v1</h4>
+                   <div class="card-expansion__info rounded-4">
                      <p>
                        <a href="src/htmls/timeline-v1.html" target="_blank">
                          src/htmls/timeline-v1.html
@@ -644,8 +642,8 @@
                  </div>
 
                  <div class="col-12 col-lg-4">
-                   <h4 class="card-expansion__col-heading">Timeline v2</h4>
-                   <div class="card-expansion__info">
+                   <h4 class="card-expansion__col-heading fw-bold">Timeline v2</h4>
+                   <div class="card-expansion__info rounded-4">
                      <p>
                        <a href="src/htmls/timeline-v2.html" target="_blank">
                          src/htmls/timeline-v2.html
@@ -661,15 +659,15 @@
 
            <!-- Table -->
            <div id="ce-7-body"
-             class="card-expansion__body"
+             class="card-expansion__body bg-white"
              role="region"
              aria-labelledby="ce-7-body-title"
              hidden>
 
-             <div class="card-expansion__body-header">
-               <h3 class="card-expansion__body-title" id="ce-7-body-title">Table</h3>
+             <div class="card-expansion__body-header d-flex justify-content-between align-items-start gap-3 pb-3">
+               <h3 class="card-expansion__body-title mb-0 mx-0 fw-bold" id="ce-7-body-title">Table</h3>
                <button type="button"
-                 class="card-expansion__body-close"
+                 class="card-expansion__body-close d-inline-flex flex-shrink-0 justify-content-center align-items-center p-0 bg-transparent border-0 rounded-1"
                  aria-label="Close Table details">
                  <i data-lucide="x" aria-hidden="true"></i>
                </button>
@@ -679,8 +677,8 @@
                <div class="row g-4">
 
                  <div class="col-12 col-lg-4">
-                   <h4 class="card-expansion__col-heading">Table v1</h4>
-                   <div class="card-expansion__info">
+                   <h4 class="card-expansion__col-heading fw-bold">Table v1</h4>
+                   <div class="card-expansion__info rounded-4">
                      <p>
                        <a href="src/htmls/table.html" target="_blank">
                          src/htmls/table.html
@@ -690,22 +688,21 @@
                    </div>
                  </div>
 
-
                </div>
              </div>
            </div>
 
            <!-- Form -->
            <div id="ce-8-body"
-             class="card-expansion__body"
+             class="card-expansion__body bg-white"
              role="region"
              aria-labelledby="ce-8-body-title"
              hidden>
 
-             <div class="card-expansion__body-header">
-               <h3 class="card-expansion__body-title" id="ce-8-body-title">Form</h3>
+             <div class="card-expansion__body-header d-flex justify-content-between align-items-start gap-3 pb-3">
+               <h3 class="card-expansion__body-title mb-0 mx-0 fw-bold" id="ce-8-body-title">Form</h3>
                <button type="button"
-                 class="card-expansion__body-close"
+                 class="card-expansion__body-close d-inline-flex flex-shrink-0 justify-content-center align-items-center p-0 bg-transparent border-0 rounded-1"
                  aria-label="Close Form details">
                  <i data-lucide="x" aria-hidden="true"></i>
                </button>
@@ -715,8 +712,8 @@
                <div class="row g-4">
 
                  <div class="col-12 col-lg-4">
-                   <h4 class="card-expansion__col-heading">Form v1</h4>
-                   <div class="card-expansion__info">
+                   <h4 class="card-expansion__col-heading fw-bold">Form v1</h4>
+                   <div class="card-expansion__info rounded-4">
                      <p>
                        <a href="src/htmls/form-v1.html" target="_blank">
                          src/htmls/form-v1.html
@@ -727,8 +724,8 @@
                  </div>
 
                  <div class="col-12 col-lg-4">
-                   <h4 class="card-expansion__col-heading">Form v2</h4>
-                   <div class="card-expansion__info">
+                   <h4 class="card-expansion__col-heading fw-bold">Form v2</h4>
+                   <div class="card-expansion__info rounded-4">
                      <p>
                        <a href="src/htmls/form-v2.html" target="_blank">
                          src/htmls/form-v2.html
@@ -738,10 +735,9 @@
                    </div>
                  </div>
 
-
                  <div class="col-12 col-lg-4">
-                    <h4 class="card-expansion__col-heading">Search input</h4>
-                    <div class="card-expansion__info">
+                    <h4 class="card-expansion__col-heading fw-bold">Search input</h4>
+                    <div class="card-expansion__info rounded-4">
                       <p>
                         <a href="src/htmls/search.html" target="_blank">
                           src/htmls/search.html
@@ -751,23 +747,21 @@
                     </div>
                   </div>
 
-
-
                </div>
              </div>
            </div>
 
            <!-- Hero -->
            <div id="ce-9-body"
-             class="card-expansion__body"
+             class="card-expansion__body bg-white"
              role="region"
              aria-labelledby="ce-9-body-title"
              hidden>
 
-             <div class="card-expansion__body-header">
-               <h3 class="card-expansion__body-title" id="ce-9-body-title">Hero</h3>
+             <div class="card-expansion__body-header d-flex justify-content-between align-items-start gap-3 pb-3">
+               <h3 class="card-expansion__body-title mb-0 mx-0 fw-bold" id="ce-9-body-title">Hero</h3>
                <button type="button"
-                 class="card-expansion__body-close"
+                 class="card-expansion__body-close d-inline-flex flex-shrink-0 justify-content-center align-items-center p-0 bg-transparent border-0 rounded-1"
                  aria-label="Close Hero details">
                  <i data-lucide="x" aria-hidden="true"></i>
                </button>
@@ -777,8 +771,8 @@
                <div class="row g-4">
 
                  <div class="col-12 col-lg-4">
-                   <h4 class="card-expansion__col-heading">Hero v1</h4>
-                   <div class="card-expansion__info">
+                   <h4 class="card-expansion__col-heading fw-bold">Hero v1</h4>
+                   <div class="card-expansion__info rounded-4">
                      <p>
                        <a href="src/htmls/hero-v1.html" target="_blank">
                          src/htmls/hero-v1.html
@@ -788,23 +782,21 @@
                    </div>
                  </div>
 
-
-
                </div>
              </div>
            </div>
 
            <!-- Cards -->
            <div id="ce-10-body"
-             class="card-expansion__body"
+             class="card-expansion__body bg-white"
              role="region"
              aria-labelledby="ce-10-body-title"
              hidden>
 
-             <div class="card-expansion__body-header">
-               <h3 class="card-expansion__body-title" id="ce-10-body-title">Cards</h3>
+             <div class="card-expansion__body-header d-flex justify-content-between align-items-start gap-3 pb-3">
+               <h3 class="card-expansion__body-title mb-0 mx-0 fw-bold" id="ce-10-body-title">Cards</h3>
                <button type="button"
-                 class="card-expansion__body-close"
+                 class="card-expansion__body-close d-inline-flex flex-shrink-0 justify-content-center align-items-center p-0 bg-transparent border-0 rounded-1"
                  aria-label="Close Cards details">
                  <i data-lucide="x" aria-hidden="true"></i>
                </button>
@@ -814,8 +806,8 @@
                <div class="row g-4">
 
                  <div class="col-12 col-lg-4">
-                   <h4 class="card-expansion__col-heading">Cards v1</h4>
-                   <div class="card-expansion__info">
+                   <h4 class="card-expansion__col-heading fw-bold">Cards v1</h4>
+                   <div class="card-expansion__info rounded-4">
                      <p>
                        <a href="src/htmls/cards-v1.html" target="_blank">
                          src/htmls/cards-v1.html
@@ -825,8 +817,8 @@
                    </div>
                  </div>
                  <div class="col-12 col-lg-4">
-                    <h4 class="card-expansion__col-heading">Cards v2</h4>
-                    <div class="card-expansion__info">
+                    <h4 class="card-expansion__col-heading fw-bold">Cards v2</h4>
+                    <div class="card-expansion__info rounded-4">
                       <p>
                         <a href="src/htmls/cards-v2.html" target="_blank">
                           src/htmls/cards-v2.html
@@ -836,8 +828,8 @@
                     </div>
                   </div>
                   <div class="col-12 col-lg-4">
-                    <h4 class="card-expansion__col-heading">Cards v3</h4>
-                    <div class="card-expansion__info">
+                    <h4 class="card-expansion__col-heading fw-bold">Cards v3</h4>
+                    <div class="card-expansion__info rounded-4">
                       <p>
                         <a href="src/htmls/cards-v3.html" target="_blank">
                           src/htmls/cards-v3.html
@@ -847,8 +839,8 @@
                     </div>
                   </div>
                   <div class="col-12 col-lg-4">
-                    <h4 class="card-expansion__col-heading">Cards v4</h4>
-                    <div class="card-expansion__info">
+                    <h4 class="card-expansion__col-heading fw-bold">Cards v4</h4>
+                    <div class="card-expansion__info rounded-4">
                       <p>
                         <a href="src/htmls/cards-v4.html" target="_blank">
                           src/htmls/cards-v4.html
@@ -858,23 +850,21 @@
                     </div>
                   </div>
 
-
-
                </div>
              </div>
            </div>
 
            <!-- Icon & Text -->
            <div id="ce-11-body"
-             class="card-expansion__body"
+             class="card-expansion__body bg-white"
              role="region"
              aria-labelledby="ce-11-body-title"
              hidden>
 
-             <div class="card-expansion__body-header">
-               <h3 class="card-expansion__body-title" id="ce-11-body-title">Icon &amp; Text</h3>
+             <div class="card-expansion__body-header d-flex justify-content-between align-items-start gap-3 pb-3">
+               <h3 class="card-expansion__body-title mb-0 mx-0 fw-bold" id="ce-11-body-title">Icon &amp; Text</h3>
                <button type="button"
-                 class="card-expansion__body-close"
+                 class="card-expansion__body-close d-inline-flex flex-shrink-0 justify-content-center align-items-center p-0 bg-transparent border-0 rounded-1"
                  aria-label="Close Icon and Text details">
                  <i data-lucide="x" aria-hidden="true"></i>
                </button>
@@ -884,8 +874,8 @@
                <div class="row g-4">
 
                  <div class="col-12 col-lg-4">
-                   <h4 class="card-expansion__col-heading">Icon &amp; Text v1</h4>
-                   <div class="card-expansion__info">
+                   <h4 class="card-expansion__col-heading fw-bold">Icon &amp; Text v1</h4>
+                   <div class="card-expansion__info rounded-4">
                      <p>
                        <a href="src/htmls/icon-and-text-v1.html" target="_blank">
                          src/htmls/icon-and-text-v1.html
@@ -895,23 +885,21 @@
                    </div>
                  </div>
 
-
-
                </div>
              </div>
            </div>
 
            <!-- Image & Text -->
            <div id="ce-12-body"
-             class="card-expansion__body"
+             class="card-expansion__body bg-white"
              role="region"
              aria-labelledby="ce-12-body-title"
              hidden>
 
-             <div class="card-expansion__body-header">
-               <h3 class="card-expansion__body-title" id="ce-12-body-title">Image &amp; Text</h3>
+             <div class="card-expansion__body-header d-flex justify-content-between align-items-start gap-3 pb-3">
+               <h3 class="card-expansion__body-title mb-0 mx-0 fw-bold" id="ce-12-body-title">Image &amp; Text</h3>
                <button type="button"
-                 class="card-expansion__body-close"
+                 class="card-expansion__body-close d-inline-flex flex-shrink-0 justify-content-center align-items-center p-0 bg-transparent border-0 rounded-1"
                  aria-label="Close Image and Text details">
                  <i data-lucide="x" aria-hidden="true"></i>
                </button>
@@ -921,8 +909,8 @@
                <div class="row g-4">
 
                  <div class="col-12 col-lg-4">
-                   <h4 class="card-expansion__col-heading">Image  Text v1</h4>
-                   <div class="card-expansion__info">
+                   <h4 class="card-expansion__col-heading fw-bold">Image  Text v1</h4>
+                   <div class="card-expansion__info rounded-4">
                      <p>
                        <a href="src/htmls/image-text-v1.html" target="_blank">
                          src/htmls/image-text-v1.html
@@ -932,23 +920,21 @@
                    </div>
                  </div>
 
-
-
                </div>
              </div>
            </div>
 
            <!-- Stats -->
            <div id="ce-13-body"
-             class="card-expansion__body"
+             class="card-expansion__body bg-white"
              role="region"
              aria-labelledby="ce-13-body-title"
              hidden>
 
-             <div class="card-expansion__body-header">
-               <h3 class="card-expansion__body-title" id="ce-13-body-title">Stats</h3>
+             <div class="card-expansion__body-header d-flex justify-content-between align-items-start gap-3 pb-3">
+               <h3 class="card-expansion__body-title mb-0 mx-0 fw-bold" id="ce-13-body-title">Stats</h3>
                <button type="button"
-                 class="card-expansion__body-close"
+                 class="card-expansion__body-close d-inline-flex flex-shrink-0 justify-content-center align-items-center p-0 bg-transparent border-0 rounded-1"
                  aria-label="Close Stats details">
                  <i data-lucide="x" aria-hidden="true"></i>
                </button>
@@ -958,8 +944,8 @@
                <div class="row g-4">
 
                  <div class="col-12 col-lg-4">
-                   <h4 class="card-expansion__col-heading">Stats v1</h4>
-                   <div class="card-expansion__info">
+                   <h4 class="card-expansion__col-heading fw-bold">Stats v1</h4>
+                   <div class="card-expansion__info rounded-4">
                      <p>
                        <a href="src/htmls/stats-v1.html" target="_blank">
                          src/htmls/stats-v1.html
@@ -969,24 +955,21 @@
                    </div>
                  </div>
 
-
-
                </div>
              </div>
            </div>
 
-
              <!-- banner -->
              <div id="ce-14-body"
-             class="card-expansion__body"
+             class="card-expansion__body bg-white"
              role="region"
              aria-labelledby="ce-14-body-title"
              hidden>
 
-             <div class="card-expansion__body-header">
-               <h3 class="card-expansion__body-title" id="ce-14-body-title">Banner</h3>
+             <div class="card-expansion__body-header d-flex justify-content-between align-items-start gap-3 pb-3">
+               <h3 class="card-expansion__body-title mb-0 mx-0 fw-bold" id="ce-14-body-title">Banner</h3>
                <button type="button"
-                 class="card-expansion__body-close"
+                 class="card-expansion__body-close d-inline-flex flex-shrink-0 justify-content-center align-items-center p-0 bg-transparent border-0 rounded-1"
                  aria-label="Close Banner details">
                  <i data-lucide="x" aria-hidden="true"></i>
                </button>
@@ -996,8 +979,8 @@
                <div class="row g-4">
 
                  <div class="col-12 col-lg-4">
-                   <h4 class="card-expansion__col-heading">Banner v1</h4>
-                   <div class="card-expansion__info">
+                   <h4 class="card-expansion__col-heading fw-bold">Banner v1</h4>
+                   <div class="card-expansion__info rounded-4">
                      <p>
                        <a href="src/htmls/banner-v1.html" target="_blank">
                          src/htmls/banner-v1.html
@@ -1007,23 +990,21 @@
                    </div>
                  </div>
 
-
-
                </div>
              </div>
            </div>
 
            <!-- Tabs -->
            <div id="ce-15-body"
-             class="card-expansion__body"
+             class="card-expansion__body bg-white"
              role="region"
              aria-labelledby="ce-15-body-title"
              hidden>
 
-             <div class="card-expansion__body-header">
-               <h3 class="card-expansion__body-title" id="ce-15-body-title">Tabs</h3>
+             <div class="card-expansion__body-header d-flex justify-content-between align-items-start gap-3 pb-3">
+               <h3 class="card-expansion__body-title mb-0 mx-0 fw-bold" id="ce-15-body-title">Tabs</h3>
                <button type="button"
-                 class="card-expansion__body-close"
+                 class="card-expansion__body-close d-inline-flex flex-shrink-0 justify-content-center align-items-center p-0 bg-transparent border-0 rounded-1"
                  aria-label="Close Tabs details">
                  <i data-lucide="x" aria-hidden="true"></i>
                </button>
@@ -1033,8 +1014,8 @@
                <div class="row g-4">
 
                  <div class="col-12 col-lg-4">
-                   <h4 class="card-expansion__col-heading">Tabs v1 — Pill bar + panels</h4>
-                   <div class="card-expansion__info">
+                   <h4 class="card-expansion__col-heading fw-bold">Tabs v1 — Pill bar + panels</h4>
+                   <div class="card-expansion__info rounded-4">
                      <p>
                        <a href="src/htmls/tabs-v1.html" target="_blank">
                          src/htmls/tabs-v1.html
@@ -1045,8 +1026,8 @@
                  </div>
 
                  <div class="col-12 col-lg-4">
-                   <h4 class="card-expansion__col-heading">Tabs v2 — Chevron routes</h4>
-                   <div class="card-expansion__info">
+                   <h4 class="card-expansion__col-heading fw-bold">Tabs v2 — Chevron routes</h4>
+                   <div class="card-expansion__info rounded-4">
                      <p>
                        <a href="src/htmls/tabs-v2.html" target="_blank">
                          src/htmls/tabs-v2.html
@@ -1064,203 +1045,9 @@
        </div>
      </div>
    </section>
-
-
-
-
-   <!-- <section aria-labelledby="component-heading" >
-     <ul class="row g-4 list-unstyled" role="list">
-
-         <li class="col-12 col-md-6 col-lg-4">
-
-                <div class="card p-4 h-100 shadow-sm border-0 rounded-3">
-                  <h2 class="h5 fw-semibold mb-2">
-                    Header
-                    <span class="visually-hidden">(opens in a new tab)</span>
-                  </h2>
-                  <div class="inner-wrp">
-                  <p class="text-muted mb-1" aria-hidden="true"><a href="src/htmls/header.html" target="_blank">src/htmls/header.html   <span class="visually-hidden">(opens in a new tab)</span></a></p>
-                  <p class="text-muted mb-1" aria-hidden="true"><a href="src/htmls/header-v2.html" target="_blank">src/htmls/header-v2.html   <span class="visually-hidden">(opens in a new tab)</span></a></p>
-                  <p class="text-muted mb-1" aria-hidden="true"><a href="src/htmls/header-v3.html" target="_blank">src/htmls/header-v2.html   <span class="visually-hidden">(opens in a new tab)</span></a></p>
-                </div>
-               </div>
-
-            </li>
-
-            <li class="col-12 col-md-6 col-lg-4">
-
-                <div class="card p-4 h-100 shadow-sm border-0 rounded-3">
-                  <h2 class="h5 fw-semibold mb-2">
-                    Footer
-                    <span class="visually-hidden">(opens in a new tab)</span>
-                  </h2>
-                  <p class="text-muted mb-1" aria-hidden="true"><a href="src/htmls/footer.html" target="_blank">src/htmls/footer.html   <span class="visually-hidden">(opens in a new tab)</span></a></p>
-                  <p class="text-muted mb-1" aria-hidden="true"><a href="src/htmls/footer-v2.html" target="_blank">src/htmls/footer-v2.html   <span class="visually-hidden">(opens in a new tab)</span></a></p>
-
-                </div>
-
-            </li>
-
-            <li class="col-12 col-md-6 col-lg-4">
-
-                <div class="card p-4 h-100 shadow-sm border-0 rounded-3">
-                  <h2 class="h5 fw-semibold mb-2">
-                    Calendar
-
-                  </h2>
-                  <p class="text-muted mb-1" aria-hidden="true"><a href="src/htmls/calendar.html" target="_blank">src/htmls/calendar.html   <span class="visually-hidden">(opens in a new tab)</span></a></p>
-                </div>
-
-            </li>
-
-       <li class="col-12 col-md-6 col-lg-4">
-
-           <div class="card p-4 h-100 shadow-sm border-0 rounded-3">
-             <h2 class="h5 fw-semibold mb-2">
-               Accordion
-
-             </h2>
-             <p class="text-muted mb-1" aria-hidden="true"><a href="src/htmls/accordion.html" target="_blank">src/htmls/accordion.html   <span class="visually-hidden">(opens in a new tab)</span></a></p>
-             <p class="text-muted mb-1" aria-hidden="true"><a href="src/htmls/accordion-v2.html" target="_blank">src/htmls/accordion-v2.html   <span class="visually-hidden">(opens in a new tab)</span></a></p>
-             <p class="text-muted mb-1" aria-hidden="true"><a href="src/htmls/accordions-v3.html" target="_blank">src/htmls/accordions-v3.html   <span class="visually-hidden">(opens in a new tab)</span></a></p>
-             <p class="text-muted mb-1" aria-hidden="true"><a href="src/htmls/accordions-v4.html" target="_blank">src/htmls/accordions-v4.html   <span class="visually-hidden">(opens in a new tab)</span></a></p>
-           </div>
-
-       </li>
-       <li class="col-12 col-md-6 col-lg-4">
-
-           <div class="card p-4 h-100 shadow-sm border-0 rounded-3">
-             <h2 class="h5 fw-semibold mb-2">
-               Carousel
-
-             </h2>
-             <p class="text-muted mb-1" aria-hidden="true"><a href="src/htmls/carousel-v1.html" target="_blank">src/htmls/carousel-v1.html   <span class="visually-hidden">(opens in a new tab)</span></a></p>
-             <p class="text-muted mb-1" aria-hidden="true"><a href="src/htmls/carousel-v2.html" target="_blank">src/htmls/carousel-v2.html   <span class="visually-hidden">(opens in a new tab)</span></a></p>
-             <p class="text-muted mb-1" aria-hidden="true"><a href="src/htmls/carousel-v3.html" target="_blank">src/htmls/carousel-v3.html   <span class="visually-hidden">(opens in a new tab)</span></a></p>
-             <p class="text-muted mb-1" aria-hidden="true"><a href="src/htmls/carousel-v4.html" target="_blank">src/htmls/carousel-v4.html   <span class="visually-hidden">(opens in a new tab)</span></a></p>
-             <p class="text-muted mb-1" aria-hidden="true"><a href="src/htmls/carousel-v5.html" target="_blank">src/htmls/carousel-v5.html   <span class="visually-hidden">(opens in a new tab)</span></a></p>
-         </div>
-
-       </li>
-
-       <li class="col-12 col-md-6 col-lg-4">
-
-           <div class="card p-4 h-100 shadow-sm border-0 rounded-3">
-             <h2 class="h5 fw-semibold mb-2">
-               Timeline
-               <span class="visually-hidden">(opens in a new tab)</span>
-             </h2>
-             <p class="text-muted mb-0" aria-hidden="true"><a href="src/htmls/timeline-v1.html" target="_blank">src/htmls/timeline-v1.html   <span class="visually-hidden">(opens in a new tab)</span></a></p>
-             <p class="text-muted mb-0" aria-hidden="true"><a href="src/htmls/timeline-v2.html" target="_blank">src/htmls/timeline-v2.html   <span class="visually-hidden">(opens in a new tab)</span></a></p>
-           </div>
-
-       </li>
-
-
-       <li class="col-12 col-md-6 col-lg-4">
-
-           <div class="card p-4 h-100 shadow-sm border-0 rounded-3">
-             <h2 class="h5 fw-semibold mb-2">
-               Table
-
-             </h2>
-             <p class="text-muted mb-0" aria-hidden="true"><a href="src/htmls/table.html" target="_blank">src/htmls/table.html <span class="visually-hidden">(opens in a new tab)</span></a></p>
-           </div>
-
-       </li>
-
-
-
-
-       <li class="col-12 col-md-6 col-lg-4">
-         <a href="src/htmls/form.html" target="_blank" rel="noopener noreferrer">
-           <div class="card p-4 h-100 shadow-sm border-0 rounded-3">
-             <h2 class="h5 fw-semibold mb-2">
-               Form
-
-             </h2>
-
-             <p class="text-muted mb-0" aria-hidden="true"><a href="src/htmls/form-v1.html" target="_blank">src/htmls/form-v1.html <span class="visually-hidden">(opens in a new tab)</span></a></p>
-             <p class="text-muted mb-0" aria-hidden="true"><a href="src/htmls/form-v2.html" target="_blank">src/htmls/form-v2.html <span class="visually-hidden">(opens in a new tab)</span></a></p>
-           </div>
-         </a>
-       </li>
-
-       <li class="col-12 col-md-6 col-lg-4">
-
-           <div class="card p-4 h-100 shadow-sm border-0 rounded-3">
-             <h2 class="h5 fw-semibold mb-2">
-               Hero
-             </h2>
-             <p class="text-muted mb-0" aria-hidden="true"><a href="src/htmls/form-v1.html" target="_blank">src/htmls/hero-v1.html <span class="visually-hidden">(opens in a new tab)</span></a></p>
-           </div>
-
-       </li>
-       <li class="col-12 col-md-6 col-lg-4">
-
-           <div class="card p-4 h-100 shadow-sm border-0 rounded-3">
-             <h2 class="h5 fw-semibold mb-2">
-               Cards
-
-             </h2>
-
-             <p class="text-muted mb-1" aria-hidden="true"><a href="src/htmls/cards-v1.html" target="_blank">src/htmls/cards-v1.html <span class="visually-hidden">(opens in a new tab)</span></a></p>
-             <p class="text-muted mb-1" aria-hidden="true"><a href="src/htmls/cards-v2.html" target="_blank">src/htmls/cards-v2.html <span class="visually-hidden">(opens in a new tab)</span></a></p>
-             <p class="text-muted mb-1" aria-hidden="true"><a href="src/htmls/cards-v3.html" target="_blank">src/htmls/cards-v3.html <span class="visually-hidden">(opens in a new tab)</span></a></p>
-             <p class="text-muted mb-1" aria-hidden="true"><a href="src/htmls/cards-v4.html" target="_blank">src/htmls/cards-v4.html <span class="visually-hidden">(opens in a new tab)</span></a></p>
-             <p class="text-muted mb-1" aria-hidden="true"><a href="src/htmls/cards-v4.html" target="_blank">src/htmls/cards-v4.html <span class="visually-hidden">(opens in a new tab)</span></a></p>
-             <p class="text-muted mb-1" aria-hidden="true"><a href="src/htmls/cards-v4.html" target="_blank">src/htmls/cards-v4.html <span class="visually-hidden">(opens in a new tab)</span></a></p>
-             <p class="text-muted mb-1" aria-hidden="true"><a href="src/htmls/cards-v5.html" target="_blank" > src/htmls/cards-v5.html <span class="visually-hidden">(opens in a new tab)</span></a></p>
-             <p class="text-muted mb-1" aria-hidden="true"><a href="src/htmls/cards-v6.html" target="_blank">src/htmls/cards-v6.html <span class="visually-hidden">(opens in a new tab)</span></a></p>
-             <p class="text-muted mb-1" aria-hidden="true"><a href="src/htmls/cards-v7.html" target="_blank">src/htmls/cards-v7.html <span class="visually-hidden">(opens in a new tab)</span></a></p>
-           </div>
-
-       </li>
-
-       <li class="col-12 col-md-6 col-lg-4">
-         <a href="src/htmls/icon-and-text.html" target="_blank" rel="noopener noreferrer">
-           <div class="card p-4 h-100 shadow-sm border-0 rounded-3">
-             <h2 class="h5 fw-semibold mb-2">
-               Icon &amp; Text
-
-             </h2>
-             <p class="text-muted mb-0" aria-hidden="true"></p>
-             <p class="text-muted mb-1" aria-hidden="true"><a href="src/htmls/icon-and-text.html" target="_blank">src/htmls/icon-and-text.html <span class="visually-hidden">(opens in a new tab)</span></a></p>
-           </div>
-         </a>
-       </li>
-       <li class="col-12 col-md-6 col-lg-4">
-         <a href="src/htmls/image-text.html" target="_blank" rel="noopener noreferrer">
-           <div class="card p-4 h-100 shadow-sm border-0 rounded-3">
-             <h2 class="h5 fw-semibold mb-2">
-               Image &amp; Text
-
-             </h2>
-
-             <p class="text-muted mb-1" aria-hidden="true"><a href="src/htmls/image-text.html" target="_blank">src/htmls/image-text.html <span class="visually-hidden">(opens in a new tab)</span></a></p>
-           </div>
-         </a>
-       </li>
-
-
-       <li class="col-12 col-md-6 col-lg-4">
-
-           <div class="card p-4 h-100 shadow-sm border-0 rounded-3">
-             <h2 class="h5 fw-semibold mb-2">
-               Stats
-               <span class="visually-hidden">(opens in a new tab)</span>
-             </h2>
-             <p class="text-muted mb-1" aria-hidden="true"><a href="src/htmls/stats-v1.html" target="_blank">stats-v1.html <span class="visually-hidden">(opens in a new tab)</span></a></p>
-           </div>
-
-       </li>
-
-
-
-
-     </ul>
-   </section> -->
   </main>
+
+  <script src="./src/assets/dist/main.min.js"></script>
 </body>
-<script src="./src/assets/dist/main.min.js"></script>
+
 </html>

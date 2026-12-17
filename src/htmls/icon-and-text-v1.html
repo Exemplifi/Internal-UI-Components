@@ -1,106 +1,100 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Icon and Text Component</title>
-    <link rel="stylesheet" href="../assets/dist/style.min.css">
-  </head>
-  <body>
-    <section class="icon-text-section">
-      <div class="icon-text-container">
-        <div class="icon-text-wrapper">
-          <div class="icon-text-header">
-            <div class="date-icon">
-              <div class="calendar-icon" role="img" aria-label="Calendar icon">
-                <img
-                  src="../assets/images/calender-icon.svg"
-                  alt=""
-                  class="calender-icon-img"
-                />
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Icon and text v1 — Event notice</title>
+  <link rel="stylesheet" href="../assets/dist/style.min.css">
+</head>
+<body>
+  <!--
+    Component: Icon and text v1 (expandable event notice)
+    Styles:    src/assets/scss/components/_icon-and-text.scss
+    Script:    src/assets/js/icon-with-text.js
+    Docs:      docs/components.md
+    Bootstrap: flex, responsive direction, rounded and spacing utilities
+    Usage:     Copy the <section>. "View More" toggles .content-hidden.
+  -->
+  <section class="icon-text-section">
+    <div class="icon-text-container mx-auto">
+      <div class="icon-text-wrapper">
+        <!-- Date -->
+        <div class="icon-text-header mb-3">
+          <div class="date-icon d-flex align-items-center">
+            <div class="calendar-icon position-relative d-flex justify-content-center align-items-center" role="img" aria-label="Calendar icon">
+              <img src="../assets/images/calender-icon.svg" alt="">
+            </div>
+            <span class="date fw-semibold" role="heading" aria-level="2">Sept 1</span>
+          </div>
+        </div>
+        <div class="icon-text-content bg-white">
+          <!-- Event title and "View More" toggle -->
+          <div class="content-header d-flex flex-column flex-sm-row justify-content-between align-items-end align-items-sm-center">
+            <div class="event-info d-flex align-items-center">
+              <div class="event-icon" role="img" aria-label="Document icon">
+                <img src="../assets/images/document.svg" alt="">
               </div>
-              <span class="date" role="heading" aria-level="2">Sept 1</span>
+              <h3 class="event-title m-0 fw-bold">
+                Labor Day - Northern Water Offices Closed
+              </h3>
+            </div>
+            <div class="view-more d-flex align-items-center" tabindex="0">
+              <span class="fw-semibold">View More</span>
+              <div class="arrow-circle d-flex justify-content-center align-items-center rounded-circle">
+                <img src="../assets/images/arrow-bottom.svg" alt="" aria-hidden="true">
+              </div>
             </div>
           </div>
-          <div class="icon-text-content">
-            <div class="content-header">
-              <div class="event-info">
-                <div class="event-icon" role="img" aria-label="Document icon">
-                  <img src="../assets/images/document.svg" alt="" />
-                </div>
-                <h3 class="event-title">
-                  Labor Day - Northern Water Offices Closed
-                </h3>
+
+          <!-- Time and event type -->
+          <div class="content-details d-flex flex-column flex-sm-row align-items-start align-items-sm-center">
+            <div class="time-info d-flex align-items-center">
+              <div class="time-icon" role="img" aria-label="Time icon">
+                <img src="../assets/images/time.svg" alt="">
               </div>
-              <div class="view-more" tabindex="0">
-                <span>View More</span>
-                <div class="arrow-circle">
-                  <img
-                    src="../assets/images/arrow-bottom.svg"
-                    alt=""
-                    aria-hidden="true"
-                    class=""
-                  />
-                </div>
-              </div>
+              <span class="time">12:00 AM - 12:00AM</span>
             </div>
-            <div class="content-details">
-              <div class="time-info">
-                <div class="time-icon" role="img" aria-label="Time icon">
-                  <img src="../assets/images/time.svg" alt="" />
-                </div>
-                <span class="time">12:00 AM - 12:00AM</span>
+            <div class="divider"></div>
+            <div class="event-type d-flex align-items-center">
+              <div class="time-icon" role="img" aria-label="Time icon">
+                <img src="../assets/images/holiday-icon.svg" alt="">
               </div>
-              <div class="divider"></div>
-              <div class="event-type">
-                <div class="time-icon" role="img" aria-label="Time icon">
-                  <img src="../assets/images/holiday-icon.svg" alt="" />
-                </div>
-                <span class="type">Holiday</span>
-              </div>
+              <span class="type">Holiday</span>
             </div>
-            <div class="content-hidden">
-              <div class="content-description">
-                <div class="info-icon" role="img" aria-label="Info icon">
-                  <img
-                    src="../assets/images/icon-text-info-icon.svg"
-                    alt=""
-                    class="info-icon-img"
-                  />
-                </div>
-                <p>
-                  Northern Water offices will be closed in observance of Labor
-                  Day.
-                </p>
+          </div>
+
+          <!-- Extra details, hidden until "View More" is used -->
+          <div class="content-hidden">
+            <div class="content-description d-flex align-items-center fw-medium">
+              <div class="info-icon d-flex justify-content-center align-items-center" role="img" aria-label="Info icon">
+                <img src="../assets/images/icon-text-info-icon.svg" alt="">
               </div>
-              <div class="content-location">
-                <div class="location-icon" role="img" aria-label="Location icon">
-                  <img
-                    src="../assets/images/location-icon.svg"
-                    alt=""
-                    class="info-icon-img"
-                  />
-                </div>
-                <p>
-                    Northern Water, 220 Water Ave.
-                    Berthoud, CO 80513
-                </p>
+              <p>
+                Northern Water offices will be closed in observance of Labor
+                Day.
+              </p>
+            </div>
+            <div class="content-location d-flex align-items-center fw-medium">
+              <div class="location-icon d-flex justify-content-center align-items-center" role="img" aria-label="Location icon">
+                <img src="../assets/images/location-icon.svg" alt="">
               </div>
-              <div class="content-map-link">
-                <div class="map-icon" role="img" aria-label="Map icon">
-                    <img
-                      src="../assets/images/view-map-icon.svg"
-                      alt=""
-                      class="info-icon-img"
-                    />
-                  </div>
-                  <a href="#" class="map-link">View on Google Map</a>
+              <p>
+                Northern Water, 220 Water Ave.
+                Berthoud, CO 80513
+              </p>
+            </div>
+            <div class="content-map-link d-flex align-items-center">
+              <div class="map-icon d-flex justify-content-center align-items-center" role="img" aria-label="Map icon">
+                <img src="../assets/images/view-map-icon.svg" alt="">
               </div>
+              <a class="map-link fw-medium" href="#">View on Google Map</a>
             </div>
           </div>
         </div>
       </div>
-    </section>
-    <script src="../assets/dist/main.min.js"></script>
-  </body>
+    </div>
+  </section>
+
+  <script src="../assets/dist/main.min.js"></script>
+</body>
 </html>

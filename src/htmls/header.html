@@ -1,109 +1,117 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Header Component v1</title>
-    <link rel="stylesheet" href="../assets/css/styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Header v1</title>
+  <link rel="stylesheet" href="../assets/dist/style.min.css">
 </head>
 <body>
+  <!--
+    Component: Header v1 (dropdown navigation)
+    Styles:    src/assets/scss/components/_header.scss
+    Script:    src/assets/js/header.js, Bootstrap Collapse and Dropdown
+    Docs:      docs/components.md
+    Bootstrap: navbar, dropdown, collapse, flex and spacing utilities
+    Usage:     Copy the <header>.
+  -->
+  <header class="header position-relative">
+    <nav class="navbar navbar-expand-lg p-0">
+      <div class="container">
+        <!-- Logo -->
+        <a class="header__logo" href="/" aria-label="Northern Water Home">
+          <img class="h-100 w-100 object-fit-contain" src="../assets/images/northern-water-logo.svg" alt="Northern Water Logo"
+              width="149" height="56">
+        </a>
 
-    <!-- Header Component -->
-    <header class="header">
-      <nav class="navbar navbar-expand-lg">
-        <div class="container">
-          <!-- Logo -->
-          <a href="/" class="header__logo" aria-label="Northern Water Home">
-            <img src="../assets/images/northern-water-logo.svg" alt="Northern Water Logo" width="149" height="56">
-          </a>
+        <!-- Mobile menu button -->
+        <button class="navbar-toggler header__toggle p-0 border-0" type="button" data-bs-toggle="collapse"
+            data-bs-target="#headerNavigation" aria-controls="headerNavigation" aria-expanded="false"
+            aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
 
-          <!-- Mobile Toggle Button -->
-          <button class="navbar-toggler header__toggle" type="button" data-bs-toggle="collapse" data-bs-target="#headerNavigation" aria-controls="headerNavigation" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-          </button>
-
-          <!-- Navigation -->
-          <div class="collapse navbar-collapse header__navigation" id="headerNavigation">
-            <ul class="navbar-nav header__menu">
-              <!-- Water Dropdown -->
-              <li class="nav-item dropdown header__menu-item">
-                <a class="nav-link dropdown-toggle header__menu-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                  Water
-                  <img src="../assets/images/chevron-down.svg" alt="" class="header__menu-icon" aria-hidden="true">
-                </a>
-                <ul class="dropdown-menu header__submenu">
-                  <li><a class="dropdown-item header__submenu-link" href="#">Submenu Item 1</a></li>
-                  <li><a class="dropdown-item header__submenu-link" href="#">Submenu Item 2</a></li>
-                </ul>
-              </li>
-
-              <!-- Environment Dropdown -->
-              <li class="nav-item dropdown header__menu-item">
-                <a class="nav-link dropdown-toggle header__menu-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                  Environment
-                  <img src="../assets/images/chevron-down.svg" alt="" class="header__menu-icon" aria-hidden="true">
-                </a>
-                <ul class="dropdown-menu header__submenu">
-                  <li><a class="dropdown-item header__submenu-link" href="#">Submenu Item 1</a></li>
-                  <li><a class="dropdown-item header__submenu-link" href="#">Submenu Item 2</a></li>
-                </ul>
-              </li>
-
-              <!-- Data Dropdown -->
-              <li class="nav-item dropdown header__menu-item">
-                <a class="nav-link dropdown-toggle header__menu-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                  Data
-                  <img src="../assets/images/chevron-down.svg" alt="" class="header__menu-icon" aria-hidden="true">
-                </a>
-                <ul class="dropdown-menu header__submenu">
-                  <li><a class="dropdown-item header__submenu-link" href="#">Submenu Item 1</a></li>
-                  <li><a class="dropdown-item header__submenu-link" href="#">Submenu Item 2</a></li>
-                </ul>
-              </li>
-
-              <!-- About Dropdown -->
-              <li class="nav-item dropdown header__menu-item">
-                <a class="nav-link dropdown-toggle header__menu-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                  About
-                  <img src="../assets/images/chevron-down.svg" alt="" class="header__menu-icon" aria-hidden="true">
-                </a>
-                <ul class="dropdown-menu header__submenu">
-                  <li><a class="dropdown-item header__submenu-link" href="#">Submenu Item 1</a></li>
-                  <li><a class="dropdown-item header__submenu-link" href="#">Submenu Item 2</a></li>
-                </ul>
-              </li>
-
-              <!-- News Link -->
-              <li class="nav-item header__menu-item">
-                <a class="nav-link header__menu-link" href="#">News</a>
-              </li>
-            </ul>
-
-            <!-- Right Side Actions -->
-            <div class="header__actions">
-              <!-- Search Button -->
-              <button type="button" class="header__search-btn" aria-label="Open search">
-                <img src="../assets/images/search.svg" alt="" aria-hidden="true">
-              </button>
-
-              <!-- Login Button -->
-              <a href="/login" class="btn header__login-btn">
-                Water Provider Login
-                <img src="../assets/images/arrow-right.svg" alt="" aria-hidden="true">
+        <!-- Menu and actions -->
+        <div class="collapse navbar-collapse header__navigation justify-content-lg-between align-items-center" id="headerNavigation">
+          <ul class="navbar-nav header__menu d-flex me-lg-auto">
+            <!-- Menu item 1 -->
+            <li class="nav-item dropdown position-relative">
+              <a class="nav-link dropdown-toggle header__menu-link d-flex align-items-center fw-medium" href="#" role="button"
+                  data-bs-toggle="dropdown" aria-expanded="false">
+                Water
+                <img class="header__menu-icon" src="../assets/images/chevron-down.svg" alt="" aria-hidden="true">
               </a>
-            </div>
+              <ul class="dropdown-menu header__submenu border-0">
+                <li><a class="dropdown-item header__submenu-link fw-normal" href="#">Submenu Item 1</a></li>
+                <li><a class="dropdown-item header__submenu-link fw-normal" href="#">Submenu Item 2</a></li>
+              </ul>
+            </li>
+
+            <!-- Menu item 2 -->
+            <li class="nav-item dropdown position-relative">
+              <a class="nav-link dropdown-toggle header__menu-link d-flex align-items-center fw-medium" href="#" role="button"
+                  data-bs-toggle="dropdown" aria-expanded="false">
+                Environment
+                <img class="header__menu-icon" src="../assets/images/chevron-down.svg" alt="" aria-hidden="true">
+              </a>
+              <ul class="dropdown-menu header__submenu border-0">
+                <li><a class="dropdown-item header__submenu-link fw-normal" href="#">Submenu Item 1</a></li>
+                <li><a class="dropdown-item header__submenu-link fw-normal" href="#">Submenu Item 2</a></li>
+              </ul>
+            </li>
+
+            <!-- Menu item 3 -->
+            <li class="nav-item dropdown position-relative">
+              <a class="nav-link dropdown-toggle header__menu-link d-flex align-items-center fw-medium" href="#" role="button"
+                  data-bs-toggle="dropdown" aria-expanded="false">
+                Data
+                <img class="header__menu-icon" src="../assets/images/chevron-down.svg" alt="" aria-hidden="true">
+              </a>
+              <ul class="dropdown-menu header__submenu border-0">
+                <li><a class="dropdown-item header__submenu-link fw-normal" href="#">Submenu Item 1</a></li>
+                <li><a class="dropdown-item header__submenu-link fw-normal" href="#">Submenu Item 2</a></li>
+              </ul>
+            </li>
+
+            <!-- Menu item 4 -->
+            <li class="nav-item dropdown position-relative">
+              <a class="nav-link dropdown-toggle header__menu-link d-flex align-items-center fw-medium" href="#" role="button"
+                  data-bs-toggle="dropdown" aria-expanded="false">
+                About
+                <img class="header__menu-icon" src="../assets/images/chevron-down.svg" alt="" aria-hidden="true">
+              </a>
+              <ul class="dropdown-menu header__submenu border-0">
+                <li><a class="dropdown-item header__submenu-link fw-normal" href="#">Submenu Item 1</a></li>
+                <li><a class="dropdown-item header__submenu-link fw-normal" href="#">Submenu Item 2</a></li>
+              </ul>
+            </li>
+
+            <!-- Menu item 5 -->
+            <li class="nav-item position-relative">
+              <a class="nav-link header__menu-link d-flex align-items-center fw-medium" href="#">News</a>
+            </li>
+          </ul>
+
+          <!-- Search and login -->
+          <div class="header__actions d-flex align-items-center mt-3 mt-lg-0">
+            <button class="header__search-btn d-flex justify-content-center align-items-center p-0 bg-transparent border-0"
+                type="button" aria-label="Open search">
+              <img src="../assets/images/search.svg" alt="" aria-hidden="true">
+            </button>
+
+            <a class="btn header__login-btn d-flex align-items-center fw-semibold text-decoration-none" href="/login">
+              Water Provider Login
+              <img src="../assets/images/arrow-right.svg" alt="" aria-hidden="true">
+            </a>
           </div>
         </div>
-      </nav>
+      </div>
+    </nav>
 
-      <!-- Bottom Border -->
-      <div class="header__border"></div>
-    </header>
+    <!-- Bottom border -->
+    <div class="header__border position-absolute bottom-0 w-100"></div>
+  </header>
 
-
-
-
-
-    <script src="../assets/dist/main.min.js"></script>
+  <script src="../assets/dist/main.min.js"></script>
 </body>
 </html>
